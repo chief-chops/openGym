@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A leg lift from a face-down position against a band. It trains the glutes and lower back.",
   "instructions": [
     "Lie face down with a band looped around one foot and anchored under you.",
@@ -18,5 +19,19 @@
     "Squeeze your glute at the top.",
     "Lower slowly, repeat, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "lower-back",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "lower-back": 0.8,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

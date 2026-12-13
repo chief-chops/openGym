@@ -1,6 +1,6 @@
 {
   "id": "0422",
-  "name": "dumbbell standing one arm curl (over incline bench)",
+  "name": "dumbbell standing single arm biceps curl over incline bench",
   "bodyPart": "upper arms",
   "equipment": "dumbbell",
   "target": "biceps",
@@ -16,6 +16,20 @@
     "Pause for a moment at the top, then inhale and slowly lower the dumbbell back to the starting position.",
     "Repeat for the desired number of repetitions, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "femaleVariant": "3085",
   "textSource": "exercisedb"
 }

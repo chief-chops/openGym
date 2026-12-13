@@ -11,6 +11,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Seated rowing with a band and a wide grip. It works the upper back and rear shoulders.",
   "instructions": [
     "Sit with your legs extended and loop the band around your feet.",
@@ -19,5 +20,27 @@
     "Squeeze your shoulder blades together.",
     "Return slowly with control and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "upper-back"
+    ],
+    "secondaries": [
+      "lats",
+      "rear-delts",
+      "trapezius",
+      "biceps",
+      "forearm",
+      "lower-back"
+    ],
+    "weights": {
+      "upper-back": 1,
+      "lats": 0.8,
+      "rear-delts": 0.5,
+      "trapezius": 0.4,
+      "biceps": 0.3,
+      "forearm": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

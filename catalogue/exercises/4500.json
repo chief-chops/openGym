@@ -11,6 +11,7 @@
     "calves"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Moves between a plank and downward dog. Builds core strength and opens up the hamstrings and shoulders.",
   "instructions": [
     "Start in a straight-arm plank with hands under shoulders.",
@@ -20,5 +21,23 @@
     "Return to plank with control.",
     "Keep moving smoothly for reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

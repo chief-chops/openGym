@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push-up where you lift one arm out to the side at the top. Challenges the core and shoulder stability.",
   "instructions": [
     "Start in a push-up position with your hands slightly wider than shoulder-width apart and your feet together.",
@@ -18,5 +19,23 @@
     "Push back up to the starting position, using your chest muscles to lift your body.",
     "Repeat with the other arm extended."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "exercisedb"
 }

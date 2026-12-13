@@ -18,5 +18,23 @@
     "Squeeze your glute at the top without arching your back.",
     "Return slowly and repeat, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "hamstrings"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A plyometric where you step off a box, land, and jump up immediately. It trains reactive strength in the legs.",
   "instructions": [
     "Stand on the edge of a low box with feet hip-width apart.",
@@ -18,5 +19,21 @@
     "Immediately explode upward into a jump.",
     "Land softly and reset."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

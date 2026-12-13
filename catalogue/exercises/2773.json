@@ -8,6 +8,7 @@
     "hip flexors"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Straightening the knee, which works the front of the thigh.",
   "instructions": [
     "Stand or sit tall with a relaxed posture and the joint in a neutral starting position.",
@@ -16,5 +17,14 @@
     "Squeeze your thigh at the top, then lower slowly.",
     "Repeat for 10-15 smooth reps, then switch sides if you are working one side at a time."
   ],
+  "muscleMap": {
+    "primaries": [
+      "quadriceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "quadriceps": 1
+    }
+  },
   "textSource": "opengym"
 }

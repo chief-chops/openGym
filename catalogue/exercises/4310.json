@@ -10,6 +10,7 @@
     "obliques"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "A pilates exercise where you scissor your straight legs while holding the raised one. It trains the abs and tests hamstring flexibility.",
   "instructions": [
     "Lie on your back, lift your head and shoulders off the mat.",

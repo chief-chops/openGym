@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0333",
   "description": "A one-arm triceps kickback holding a bottle. It isolates the back of the arm.",
   "instructions": [
     "Hinge forward with a flat back, upper arm parallel to the floor, bottle in hand.",
@@ -18,5 +19,14 @@
     "Squeeze your triceps.",
     "Bend slowly, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

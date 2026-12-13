@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A spinning kick where you turn your body and sweep the heel in a hook around the target. Great for balance and coordination.",
   "instructions": [
     "Stand in a fighting stance with your hands up.",

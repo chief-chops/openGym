@@ -10,6 +10,7 @@
     "glutes"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A half squat with a side bend that trains the obliques and legs while loosening the trunk.",
   "instructions": [
     "Stand with feet wider than shoulder-width.",
@@ -19,6 +20,32 @@
     "Reach to the other side.",
     "Keep your chest up."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "femaleVariant": "5937",
   "textSource": "opengym"
 }

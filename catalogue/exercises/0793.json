@@ -9,6 +9,7 @@
     "rotator cuff"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A lateral raise using a band underfoot. It builds the side delts for broader-looking shoulders.",
   "instructions": [
     "Stand on the middle of the band and hold an end in each hand.",
@@ -17,5 +18,23 @@
     "Lower slowly against the band tension.",
     "Avoid shrugging or swinging your body."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

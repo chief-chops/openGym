@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A jump where arms and legs spread wide like a star at the top. It is a full-body cardio move that raises your pulse fast.",
   "instructions": [
     "Stand with your feet shoulder-width apart and your arms by your sides.",
@@ -18,6 +19,22 @@
     "Land softly on the balls of your feet with your knees slightly bent.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "femaleVariant": "0797",
   "textSource": "exercisedb"
 }

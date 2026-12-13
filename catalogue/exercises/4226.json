@@ -19,5 +19,21 @@
     "Lower slowly to a full stretch.",
     "Keep your arms straight throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "trapezius"
+    ],
+    "secondaries": [
+      "forearm",
+      "upper-back",
+      "lower-back"
+    ],
+    "weights": {
+      "trapezius": 1,
+      "forearm": 0.4,
+      "upper-back": 0.4,
+      "lower-back": 0.3
+    }
+  },
   "textSource": "opengym"
 }

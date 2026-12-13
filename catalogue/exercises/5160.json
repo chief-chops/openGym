@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push-up with hands close together on a raised surface. The easier angle keeps the focus on your triceps.",
   "instructions": [
     "Place your hands close together on a bench or sturdy box, just under your chest.",
@@ -18,5 +19,23 @@
     "Press back up until your arms are straight.",
     "Keep your hips from sagging throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [
+      "chest",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "triceps": 1,
+      "chest": 0.8,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

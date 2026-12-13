@@ -1,6 +1,6 @@
 {
   "id": "2315",
-  "name": "lever rotary calf",
+  "name": "machine rotary calf raise",
   "bodyPart": "lower legs",
   "equipment": "leverage machine",
   "machineKind": "calf-raise",
@@ -19,6 +19,15 @@
     "Pause for a moment at the top, then slowly lower your heels back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "femaleVariant": "3105",
   "textSource": "exercisedb"
 }

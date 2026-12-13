@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "calisthenics",
+  "mergedInto": "0017",
   "description": "A pull-up with your feet on a box for light assistance. It helps you build up to full pull-ups.",
   "instructions": [
     "Place a box under a pull-up bar.",
@@ -19,5 +20,27 @@
     "Lower slowly.",
     "Keep your core tight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -12,6 +12,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "0351",
   "description": "Lie back and lower a kettlebell toward your forehead, then extend. It builds the triceps with elbows fixed.",
   "instructions": [
     "Lie on a bench holding a kettlebell above your chest.",
@@ -20,5 +21,14 @@
     "Extend your arms back to the start.",
     "Repeat with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

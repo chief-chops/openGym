@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "The classic standing curl with a band underfoot. It builds the biceps with smooth, rising resistance.",
   "instructions": [
     "Stand on the middle of the band with your feet hip-width apart and grip the ends.",
@@ -17,5 +18,19 @@
     "Pause briefly, then lower slowly until your arms are straight.",
     "Keep your wrists neutral throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

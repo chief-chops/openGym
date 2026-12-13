@@ -1,6 +1,6 @@
 {
   "id": "0423",
-  "name": "dumbbell standing one arm extension",
+  "name": "dumbbell single arm triceps extension",
   "bodyPart": "upper arms",
   "equipment": "dumbbell",
   "target": "triceps",
@@ -17,5 +17,14 @@
     "Pause for a moment, then raise the dumbbell back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "exercisedb"
 }

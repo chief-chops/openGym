@@ -10,6 +10,7 @@
     "feet"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Raise your heel on one leg while holding a support for balance, building the calf.",
   "instructions": [
     "Stand on one foot and hold a wall or rail for balance.",
@@ -18,5 +19,14 @@
     "Lower slowly below flat if you can do so comfortably.",
     "Finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

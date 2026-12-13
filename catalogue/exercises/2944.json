@@ -12,6 +12,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push-up where your hands lift off the floor and reach out at the top. It builds chest and back strength together.",
   "instructions": [
     "Lie face down with your hands under your shoulders and legs straight.",
@@ -20,5 +21,23 @@
     "Lower slowly to the floor.",
     "Repeat for smooth, controlled reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

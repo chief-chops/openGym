@@ -9,6 +9,7 @@
     "lower back"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Hip-hinge pattern with no load that warms up the hamstrings and lower back.",
   "instructions": [
     "Stand with feet hip width and hands behind your head.",
@@ -17,5 +18,23 @@
     "Drive your hips forward to stand.",
     "Keep your spine neutral."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "adductors",
+      "abs"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "adductors": 0.4,
+      "abs": 0.3
+    }
+  },
   "textSource": "opengym"
 }

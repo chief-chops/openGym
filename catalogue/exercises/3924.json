@@ -10,6 +10,7 @@
     "triceps"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A floor fly sliding hands on towels for a bodyweight chest isolation move.",
   "instructions": [
     "Kneel or get into a plank with your hands on towels.",
@@ -19,5 +20,17 @@
     "Keep your core tight.",
     "Do not let your hips sag."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

@@ -1,6 +1,6 @@
 {
   "id": "1216",
-  "name": "lever seated one leg calf raise",
+  "name": "machine seated single leg calf raise",
   "bodyPart": "lower legs",
   "equipment": "leverage machine",
   "machineKind": "calf-raise",
@@ -18,5 +18,14 @@
     "Press up as high as you can onto your toes.",
     "Pause, lower slowly, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

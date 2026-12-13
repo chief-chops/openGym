@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "Side to side hopping that swings your legs like a pendulum, training balance and leg power.",
   "instructions": [
     "Stand on one leg with a slight knee bend.",

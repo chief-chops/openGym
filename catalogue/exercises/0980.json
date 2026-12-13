@@ -9,6 +9,7 @@
     "lower back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A bent-over hip extension with a band, kicking one leg back. It trains the glutes.",
   "instructions": [
     "Attach the band to a sturdy anchor point at ankle height.",
@@ -19,6 +20,20 @@
     "Lower your right leg back down and repeat with the left leg.",
     "Continue alternating legs for the desired number of repetitions."
   ],
-  "textSource": "exercisedb",
-  "maleVariant": "4035"
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.4,
+      "lower-back": 0.2
+    }
+  },
+  "maleVariant": "4035",
+  "textSource": "exercisedb"
 }

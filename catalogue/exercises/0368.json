@@ -9,6 +9,7 @@
     "brachialis"
   ],
   "category": "strength",
+  "mergedInto": "0385",
   "description": "Forearms over a bench with palms down, you lift the dumbbells with your wrists. It strengthens the top of the forearms.",
   "instructions": [
     "Sit on a bench with your feet flat on the ground and hold a dumbbell in each hand, palms facing down.",
@@ -17,6 +18,15 @@
     "Pause for a moment at the top, then slowly lower the dumbbells back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "femaleVariant": "2630",
   "textSource": "exercisedb"
 }

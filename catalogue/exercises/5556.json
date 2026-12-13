@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Push-up focusing on the slow lowering phase to build strength for full reps.",
   "instructions": [
     "Start at the top of a push-up with straight arms.",
@@ -18,5 +19,23 @@
     "Drop to your knees or reset at the bottom.",
     "Return to the top and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Lying over a foam roller, you gently arch the upper back to open up the thoracic spine.",
   "instructions": [
     "Lie on your back with the roller under your upper back.",

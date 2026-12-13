@@ -9,6 +9,7 @@
     "triceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A chest squeeze press holding a plate between the palms and pushing it forward. It trains the inner chest and shoulders.",
   "instructions": [
     "Stand with your feet shoulder-width apart and hold a weight plate in front of your chest with both hands.",
@@ -17,6 +18,18 @@
     "Pause for a moment at the end of the movement, then slowly bring the weight plate back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "femaleVariant": "3426",
   "textSource": "exercisedb"
 }

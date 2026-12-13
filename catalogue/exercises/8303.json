@@ -8,6 +8,7 @@
     "core"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A seated trunk twist done tall on a chair. It loosens the spine and works the obliques gently.",
   "instructions": [
     "Sit tall with feet flat and arms crossed over your chest.",
@@ -16,5 +17,19 @@
     "Rotate to the other side.",
     "Keep your hips still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

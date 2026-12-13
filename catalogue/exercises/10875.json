@@ -9,6 +9,7 @@
     "lower back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A side bend holding a plate, done with the body at a 45 degree angle. It works the obliques.",
   "instructions": [
     "Set up on a 45 degree bench or hyperextension frame, side-on, feet secured.",
@@ -17,6 +18,20 @@
     "Bend back up until your body is in a straight line.",
     "Avoid twisting. Finish your reps and switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "femaleVariant": "10876",
   "textSource": "opengym"
 }

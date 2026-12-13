@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "calisthenics",
+  "mergedInto": "0431",
   "description": "Stepping onto a bench or box one leg at a time. It builds leg strength and single-leg control.",
   "instructions": [
     "Stand facing a sturdy step or bench.",
@@ -18,5 +19,21 @@
     "Lower back down slowly.",
     "Finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

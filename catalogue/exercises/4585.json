@@ -11,6 +11,7 @@
     "calves"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A straight front kick thrown low at a bag, training leg power and balance.",
   "instructions": [
     "Stand in a fighting stance facing the bag with hands up.",

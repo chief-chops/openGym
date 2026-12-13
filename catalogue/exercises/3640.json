@@ -8,6 +8,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A crunch where the opposite hand reaches toward the knee on each rep. It trains the abs and obliques.",
   "instructions": [
     "Lie flat on your back with your knees bent and feet flat on the ground.",
@@ -16,6 +17,18 @@
     "Return to the starting position and repeat, this time reaching your left hand towards your right knee.",
     "Continue alternating sides for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "femaleVariant": "4269",
   "textSource": "exercisedb"
 }

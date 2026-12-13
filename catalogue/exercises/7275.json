@@ -11,6 +11,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "hidden": true,
   "description": "Front plank with feet in straps, making the hold wobbly and demanding for the whole core.",
   "instructions": [
     "Set your feet in the straps and place your forearms or hands on the floor.",
@@ -19,6 +20,24 @@
     "Hold without letting your hips sag or rise.",
     "Keep breathing steadily for the whole hold."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "femaleVariant": "1114",
   "textSource": "opengym"
 }

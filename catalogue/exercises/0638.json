@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "An advanced pull-up using only one arm. Builds big lat and biceps strength and takes lots of practice.",
   "instructions": [
     "Stand facing a pull-up bar with your feet shoulder-width apart.",
@@ -20,13 +21,25 @@
   ],
   "muscleMap": {
     "primaries": [
-      "lats"
+      "lats",
+      "upper-back"
     ],
     "secondaries": [
       "biceps",
+      "abs",
       "rear-delts",
+      "trapezius",
       "forearm"
-    ]
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.6,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
   },
   "textSource": "exercisedb"
 }

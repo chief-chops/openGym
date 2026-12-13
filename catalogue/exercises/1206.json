@@ -18,5 +18,21 @@
     "Drive your hips forward and squeeze your glutes to stand tall.",
     "Keep your back flat throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back",
+      "forearm"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.8,
+      "lower-back": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

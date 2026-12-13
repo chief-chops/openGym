@@ -12,6 +12,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A plank sequence combining a push-up and a row. It trains the chest, back and core in one flowing move.",
   "instructions": [
     "Start in a plank with a dumbbell in each hand and your feet wide.",
@@ -20,5 +21,23 @@
     "Lower it and row the other side.",
     "Repeat the sequence with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

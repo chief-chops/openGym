@@ -9,6 +9,7 @@
     "quadriceps"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lying down, you lift legs in opposite directions at the same time. It works the lower abs and hips.",
   "instructions": [
     "Lie on your back with your arms by your sides.",
@@ -18,5 +19,16 @@
     "Press your lower back into the floor.",
     "Move at a controlled pace."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

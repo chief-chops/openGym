@@ -14,6 +14,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "0073",
   "description": "Hold a barbell overhead behind you while lying on a bench. It builds lat and chest control in the stretched position.",
   "instructions": [
     "Lie on a bench holding a light barbell above your chest with arms nearly straight.",
@@ -22,5 +23,23 @@
     "Hold the position for 15-30 seconds without letting the bar drift.",
     "Return the bar over your chest with control and set it down safely."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "lats"
+    ],
+    "secondaries": [
+      "abs",
+      "triceps",
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "lats": 1,
+      "abs": 0.4,
+      "triceps": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

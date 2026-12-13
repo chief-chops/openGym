@@ -1,6 +1,6 @@
 {
   "id": "9512",
-  "name": "box single leg assisted pull up",
+  "name": "box single leg assisted pull-up",
   "bodyPart": "back",
   "equipment": "body weight",
   "target": "lats",
@@ -19,5 +19,27 @@
     "Lower slowly.",
     "Switch the assisting leg on the next set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

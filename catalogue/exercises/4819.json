@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lying on your back with heels in the rings, you bridge up and curl your feet in. It hits the hamstrings hard.",
   "instructions": [
     "Lie on your back with your heels in the ring straps and legs extended.",
@@ -18,5 +19,21 @@
     "Keep your hips high the whole time.",
     "Extend your legs slowly to return."
   ],
+  "muscleMap": {
+    "primaries": [
+      "hamstring"
+    ],
+    "secondaries": [
+      "calves",
+      "gluteal",
+      "lower-back"
+    ],
+    "weights": {
+      "hamstring": 1,
+      "calves": 0.4,
+      "gluteal": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

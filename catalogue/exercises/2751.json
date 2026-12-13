@@ -1,6 +1,6 @@
 {
   "id": "2751",
-  "name": "kettlebell dumbbell sumo squat off stepbox",
+  "name": "elevated kettlebell dumbbell sumo squat",
   "bodyPart": "upper legs",
   "equipment": "kettlebell",
   "target": "glutes",
@@ -19,5 +19,31 @@
     "Lower as far as comfortable.",
     "Push through your feet to stand."
   ],
+  "muscleMap": {
+    "primaries": [
+      "adductors",
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back",
+      "abs",
+      "upper-back",
+      "calves",
+      "obliques"
+    ],
+    "weights": {
+      "adductors": 1,
+      "gluteal": 1,
+      "quadriceps": 1,
+      "hamstring": 0.5,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "upper-back": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

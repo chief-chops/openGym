@@ -1,6 +1,6 @@
 {
   "id": "1858",
-  "name": "lever decline sit up",
+  "name": "machine decline sit-up",
   "bodyPart": "waist",
   "equipment": "leverage machine",
   "machineKind": "ab-machine",
@@ -18,5 +18,16 @@
     "Squeeze your abs at the top.",
     "Lower back slowly under control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

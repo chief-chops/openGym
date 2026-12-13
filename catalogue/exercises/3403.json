@@ -9,6 +9,7 @@
     "rhomboids"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Raise your arms into a Y shape to strengthen the lower traps and shoulder stabilisers.",
   "instructions": [
     "Stand tall with arms by your sides, thumbs pointing up.",
@@ -17,5 +18,21 @@
     "Pause briefly, then lower slowly.",
     "Keep your neck long and avoid shrugging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts",
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "side-delts": 1,
+      "trapezius": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

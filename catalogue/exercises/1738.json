@@ -1,6 +1,6 @@
 {
   "id": "1738",
-  "name": "dumbbell seated reverse grip one arm overhead tricep extension",
+  "name": "dumbbell seated supinated grip single arm overhead triceps extension",
   "bodyPart": "upper arms",
   "equipment": "dumbbell",
   "target": "triceps",
@@ -16,5 +16,14 @@
     "Pause for a moment, then extend your arm back up to the starting position.",
     "Repeat for the desired number of repetitions, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push-up that starts from lying flat on the floor each rep, so every rep begins from a dead stop and builds pressing strength.",
   "instructions": [
     "Lie face down with your hands under your shoulders.",
@@ -18,6 +19,24 @@
     "Lower yourself all the way down until your chest rests on the floor.",
     "Relax briefly, then push up again."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "femaleVariant": "6029",
   "textSource": "opengym"
 }

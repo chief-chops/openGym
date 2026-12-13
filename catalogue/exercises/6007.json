@@ -10,6 +10,7 @@
     "groin"
   ],
   "category": "stretching",
+  "hidden": true,
   "description": "A deep lunge stretch that opens the hip flexors and quads.",
   "instructions": [
     "Step one foot forward into a lunge and lower your back knee.",
@@ -18,6 +19,32 @@
     "Reach your arms overhead if you like.",
     "Hold for 20-30 seconds, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "femaleVariant": "5893",
   "textSource": "opengym"
 }

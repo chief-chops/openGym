@@ -18,5 +18,14 @@
     "Return slowly.",
     "Keep your elbows near your sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

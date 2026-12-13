@@ -9,6 +9,7 @@
     "lower abs"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A crunch with your legs pointing straight up so you reach toward your toes. It works the abs with less hip flexor pull.",
   "instructions": [
     "Lie on your back with your legs straight up toward the ceiling.",
@@ -18,5 +19,17 @@
     "Lower slowly.",
     "Keep your legs still and your neck relaxed."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

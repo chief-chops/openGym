@@ -1,6 +1,6 @@
 {
   "id": "0455",
-  "name": "finger curls",
+  "name": "finger curl",
   "bodyPart": "lower arms",
   "equipment": "barbell",
   "target": "forearms",
@@ -17,5 +17,14 @@
     "Hold the contraction for a moment, then slowly release your fingers back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "exercisedb"
 }

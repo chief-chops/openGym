@@ -8,6 +8,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A side crunch holding a weight to load the obliques. It builds strength along the sides of the waist.",
   "instructions": [
     "Lie on your side with knees bent and hold a weight against your chest.",
@@ -17,5 +18,17 @@
     "Lower slowly without losing tension.",
     "Complete all reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

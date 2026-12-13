@@ -11,6 +11,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "mergedInto": "3102",
   "description": "A plate-loaded seated row with a narrow grip, one arm at a time for balanced back strength.",
   "instructions": [
     "Sit with your chest against the pad and grab the narrow handles.",
@@ -19,5 +20,27 @@
     "Return slowly and pull with the other arm.",
     "Alternate sides and keep your torso still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "forearm",
+      "lower-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

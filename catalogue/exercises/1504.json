@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A lying triceps extension using a band for resistance. It isolates the back of the upper arm.",
   "instructions": [
     "Anchor the band behind your head and lie on your back holding the ends.",
@@ -17,5 +18,14 @@
     "Extend your arms back up against the band.",
     "Keep your upper arms still throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

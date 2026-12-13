@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Crunch where opposite arm and leg move toward each other. It hits the abs and obliques together.",
   "instructions": [
     "Lie on your back with hands lightly behind your head.",
@@ -17,5 +18,17 @@
     "Lower slowly with control.",
     "Alternate sides on each rep."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "upper back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A one-arm upright row with a band. It works the shoulders and traps.",
   "instructions": [
     "Stand on the band and hold the other end in one hand at your thigh.",
@@ -18,5 +19,25 @@
     "Pause at the top.",
     "Lower slowly, then repeat and switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts",
+      "trapezius"
+    ],
+    "secondaries": [
+      "biceps",
+      "front-delts",
+      "forearm",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 1,
+      "biceps": 0.3,
+      "front-delts": 0.3,
+      "forearm": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

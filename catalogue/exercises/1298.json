@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "5093",
   "description": "Lying on the floor, press a kettlebell straight up with one arm. The floor limits the range, which is gentle on the shoulder while building the chest and triceps.",
   "instructions": [
     "Lie flat on your back on the floor with your knees bent and feet flat on the ground.",
@@ -17,5 +18,21 @@
     "Pause for a moment when the kettlebell is just above your chest, then push it back up to the starting position by extending your elbow.",
     "Repeat for the desired number of repetitions, then switch to the other arm."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

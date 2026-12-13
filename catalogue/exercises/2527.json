@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A lunge with the front foot on a vibrating plate for added stability work.",
   "instructions": [
     "Place one foot on the vibrating plate and step the other back.",
@@ -19,5 +20,31 @@
     "Push up to return.",
     "Finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push up with a rotation at the top. It trains the chest and arms and adds core work.",
   "instructions": [
     "Start in a high plank with hands under your shoulders.",
@@ -18,5 +19,23 @@
     "Return the hand to the floor.",
     "Alternate sides each rep."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "olympic",
+  "hidden": true,
   "description": "A snatch where you drop into a split stance as the kettlebell goes overhead. It trains hip power, shoulder stability and coordination.",
   "instructions": [
     "Stand over a kettlebell in a hip hinge with a flat back.",
@@ -20,5 +21,43 @@
     "Stand up, bring your feet together and lower the bell to a swing.",
     "Switch arms after your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts",
+      "gluteal",
+      "hamstring",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "trapezius",
+      "lower-back",
+      "abs",
+      "adductors",
+      "rear-delts",
+      "side-delts",
+      "triceps",
+      "upper-back",
+      "calves",
+      "forearm",
+      "obliques"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "gluteal": 1,
+      "hamstring": 1,
+      "quadriceps": 1,
+      "trapezius": 0.7,
+      "lower-back": 0.6,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "rear-delts": 0.4,
+      "side-delts": 0.4,
+      "triceps": 0.4,
+      "upper-back": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

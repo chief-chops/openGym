@@ -1,6 +1,6 @@
 {
   "id": "2293",
-  "name": "dumbbell standing zottman preacher curl",
+  "name": "dumbbell preacher zottman curl",
   "bodyPart": "upper arms",
   "equipment": "dumbbell",
   "target": "biceps",
@@ -17,5 +17,19 @@
     "Slowly lower the dumbbells back to the starting position, rotating your wrists back to the starting position as well.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

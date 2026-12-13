@@ -1,6 +1,6 @@
 {
   "id": "0581",
-  "name": "lever high row",
+  "name": "machine high row",
   "bodyPart": "back",
   "equipment": "leverage machine",
   "machineKind": "lat-pulldown",
@@ -21,6 +21,28 @@
     "Pause for a moment at the peak of the movement, then slowly release the handles back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "femaleVariant": "3100",
   "textSource": "exercisedb"
 }

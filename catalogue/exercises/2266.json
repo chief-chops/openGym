@@ -10,6 +10,7 @@
     "hamstrings"
   ],
   "category": "strength",
+  "mergedInto": "0573",
   "description": "A machine back extension that strengthens the muscles along the lower back with support from the pad.",
   "instructions": [
     "Adjust the machine and sit with your back against the pad.",
@@ -19,6 +20,20 @@
     "Return slowly to the start.",
     "Repeat for the planned reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lower-back"
+    ],
+    "secondaries": [
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lower-back": 1,
+      "gluteal": 0.6,
+      "hamstring": 0.6
+    }
+  },
   "femaleVariant": "5184",
   "textSource": "opengym"
 }

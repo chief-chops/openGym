@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "A running style move that gets your heart rate up. Keep a steady pace for as long as you like.",
   "instructions": [
     "Start by standing upright with your feet hip-width apart.",

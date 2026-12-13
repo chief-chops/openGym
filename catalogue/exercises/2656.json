@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0190",
   "description": "A one-arm curl using a cable for constant tension, great for working each biceps on its own.",
   "instructions": [
     "Stand facing the cable with the handle at low height and grip it with one hand, palm up.",
@@ -17,6 +18,20 @@
     "Lower slowly until the arm is nearly straight.",
     "Finish all reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "femaleVariant": "2657",
   "textSource": "opengym"
 }

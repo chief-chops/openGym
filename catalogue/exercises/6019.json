@@ -10,6 +10,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "hidden": true,
   "description": "A prone hold that lifts the chest and legs, building lower back endurance.",
   "instructions": [
     "Lie face down with your arms extended.",
@@ -18,6 +19,20 @@
     "Squeeze your glutes and hold for 15-30 seconds.",
     "Lower slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "lower-back",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "lower-back": 0.8,
+      "hamstring": 0.4
+    }
+  },
   "femaleVariant": "6018",
   "textSource": "opengym"
 }

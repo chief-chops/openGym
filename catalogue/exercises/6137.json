@@ -10,6 +10,7 @@
     "rear delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A standing drill where you squeeze your shoulder blades together with no weight. It wakes up the mid back and helps posture.",
   "instructions": [
     "Stand tall with your arms out in front or at your sides.",
@@ -19,5 +20,27 @@
     "Release slowly.",
     "Avoid shrugging your shoulders to your ears."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

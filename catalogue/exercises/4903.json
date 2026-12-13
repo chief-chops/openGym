@@ -9,6 +9,7 @@
     "glutes"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated hamstring curl using a resistance band anchored in front of you. It isolates the back of the thigh.",
   "instructions": [
     "Anchor the band at foot height and sit facing it.",
@@ -18,5 +19,21 @@
     "Squeeze the hamstrings at the end.",
     "Return slowly without letting the band snap."
   ],
+  "muscleMap": {
+    "primaries": [
+      "hamstring"
+    ],
+    "secondaries": [
+      "calves",
+      "gluteal",
+      "lower-back"
+    ],
+    "weights": {
+      "hamstring": 1,
+      "calves": 0.4,
+      "gluteal": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

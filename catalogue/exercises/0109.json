@@ -8,6 +8,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "1749",
   "description": "A standing overhead triceps extension with the barbell. Isolates the triceps.",
   "instructions": [
     "Stand with your feet shoulder-width apart and hold a barbell with an overhand grip.",
@@ -16,6 +17,15 @@
     "Pause for a moment, then raise the barbell back to the starting position by extending your arms.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "2605",
   "textSource": "exercisedb"
 }

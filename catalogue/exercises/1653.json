@@ -8,6 +8,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0294",
   "description": "A dumbbell curl while balancing on one leg in a stork stance. It trains the biceps and balance.",
   "instructions": [
     "Stand with your feet shoulder-width apart and hold a dumbbell in each hand, palms facing forward.",
@@ -18,5 +19,19 @@
     "Inhale and slowly begin to lower the dumbbells back to the starting position.",
     "Repeat for the desired number of repetitions, then switch legs and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

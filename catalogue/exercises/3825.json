@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A lateral raise where you turn your palms over at the top. It works the side of your shoulders from two angles.",
   "instructions": [
     "Stand with a light dumbbell in each hand at your sides.",
@@ -18,5 +19,23 @@
     "Lower the weights slowly.",
     "Keep your elbows slightly bent."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

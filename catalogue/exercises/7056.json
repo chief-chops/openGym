@@ -10,6 +10,7 @@
     "wrist extensors"
   ],
   "category": "strength",
+  "mergedInto": "0382",
   "description": "A standing reverse curl that ends with a forearm rotation. It targets the forearms and brachialis.",
   "instructions": [
     "Stand holding dumbbells with an overhand grip at your thighs.",
@@ -18,5 +19,19 @@
     "Rotate back and lower slowly.",
     "Keep your wrists strong and avoid swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

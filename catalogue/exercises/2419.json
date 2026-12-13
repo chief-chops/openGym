@@ -9,6 +9,7 @@
     "lower back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A leg lift against band tension that trains the glutes and hips.",
   "instructions": [
     "Place a loop band around your ankles or thighs.",
@@ -18,5 +19,16 @@
     "Lower slowly without arching your back.",
     "Finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

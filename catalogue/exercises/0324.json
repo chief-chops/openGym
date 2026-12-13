@@ -9,6 +9,7 @@
     "triceps"
   ],
   "category": "strength",
+  "mergedInto": "0321",
   "description": "An incline dumbbell press with the palms facing in. It works the upper chest and the front shoulders.",
   "instructions": [
     "Set up an incline bench at a 45-degree angle.",
@@ -19,6 +20,22 @@
     "Pause for a moment at the top, then slowly lower the dumbbells back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.5,
+      "abs": 0.2
+    }
+  },
   "femaleVariant": "2505",
   "textSource": "exercisedb"
 }

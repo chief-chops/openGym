@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "mergedInto": "1489",
   "description": "A standing squat where your knees travel forward as you lean back, strongly working the quads.",
   "instructions": [
     "Stand holding a support, feet hip-width apart.",
@@ -18,5 +19,31 @@
     "Lower as far as you can control.",
     "Press back up."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

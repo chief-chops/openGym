@@ -1,6 +1,6 @@
 {
   "id": "10672",
-  "name": "lever stack seated single arm chest press",
+  "name": "machine seated single arm chest press",
   "bodyPart": "chest",
   "equipment": "leverage machine",
   "machineKind": "chest-press",
@@ -20,5 +20,21 @@
     "Keep your shoulder down.",
     "Do the reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

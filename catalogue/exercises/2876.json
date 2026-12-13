@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "An advanced Pilates sequence of rolling and balancing that tests core control.",
   "instructions": [
     "Sit tall with legs extended and crossed at the ankles.",

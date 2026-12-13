@@ -11,6 +11,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "mergedInto": "0463",
   "description": "A forearm plank with your elbows on a stability ball. The wobbly surface makes your abs and shoulders work harder to hold a straight line.",
   "instructions": [
     "Kneel behind a stability ball and place your forearms on it.",
@@ -19,5 +20,23 @@
     "Keep your neck neutral and your hips from sagging or rising.",
     "Hold for 20-40 seconds, then lower to the floor."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

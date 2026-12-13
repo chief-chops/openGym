@@ -1,6 +1,6 @@
 {
   "id": "3363",
-  "name": "cable standing close press",
+  "name": "cable standing close grip chest press",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "triceps",
@@ -18,5 +18,21 @@
     "Keep your elbows tucked in.",
     "Return slowly to the start."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [
+      "chest",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "triceps": 1,
+      "chest": 0.8,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

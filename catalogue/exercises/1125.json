@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push-up with feet in the straps and one hand lifted, building chest strength and total-body stability.",
   "instructions": [
     "Put your feet in the straps and set a plank with one hand on the floor.",
@@ -19,5 +20,23 @@
     "Press back up.",
     "Complete your reps, then switch hands."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "triceps"
   ],
   "category": "strength",
+  "mergedInto": "0171",
   "description": "Cable crossovers aimed at the upper chest. It trains the upper pecs.",
   "instructions": [
     "Attach the handles to the cables at chest height.",
@@ -25,9 +26,12 @@
       "chest"
     ],
     "secondaries": [
-      "upper-back",
-      "trapezius"
-    ]
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
   },
   "femaleVariant": "2442",
   "textSource": "exercisedb"

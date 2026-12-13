@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0333",
   "description": "A kickback done in a kneeling position, with one hand on a bench for support.",
   "instructions": [
     "Kneel beside a bench with one hand and the same-side knee on it.",
@@ -19,5 +20,14 @@
     "Lower slowly.",
     "Finish all reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

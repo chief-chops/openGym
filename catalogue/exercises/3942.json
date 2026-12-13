@@ -9,6 +9,7 @@
     "lower back"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A sit up done with your legs supported on a chair, which keeps the movement strict. It trains the abs and hip flexors.",
   "instructions": [
     "Sit on the floor and rest your lower legs on a chair or bench, knees bent.",
@@ -17,5 +18,16 @@
     "Lower slowly back to the floor.",
     "Do not pull on your neck."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

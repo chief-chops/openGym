@@ -8,6 +8,7 @@
     "hip flexors"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated knee extension with a light weight on the ankle. It adds load to build thigh strength.",
   "instructions": [
     "Strap a light ankle weight on and sit tall on a chair.",
@@ -16,5 +17,14 @@
     "Hold for a second and squeeze your thigh.",
     "Lower slowly, then switch legs after your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "quadriceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "quadriceps": 1
+    }
+  },
   "textSource": "opengym"
 }

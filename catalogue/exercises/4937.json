@@ -18,5 +18,19 @@
     "Stop when your body is in a straight line.",
     "Avoid overarching your lower back."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.4,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

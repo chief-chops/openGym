@@ -1,6 +1,6 @@
 {
   "id": "0574",
-  "name": "lever bent over row",
+  "name": "machine bent over row",
   "bodyPart": "back",
   "equipment": "barbell",
   "target": "upper back",
@@ -18,6 +18,32 @@
     "Pause for a moment at the top, then slowly lower the barbell back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm",
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2,
+      "gluteal": 0.2,
+      "hamstring": 0.2
+    }
+  },
   "femaleVariant": "3097",
   "textSource": "exercisedb"
 }

@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "2146",
   "description": "A machine hip thrust with the feet raised on a step box, for a deeper glute contraction.",
   "instructions": [
     "Sit in the machine with your feet on the step box and the pad across your hips.",
@@ -19,5 +20,21 @@
     "Squeeze your glutes at the top.",
     "Lower slowly to the start."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

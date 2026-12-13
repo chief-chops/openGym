@@ -10,6 +10,7 @@
     "feet"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "Quick lateral hops powered by the calves. They improve ankle strength and foot speed.",
   "instructions": [
     "Stand tall with feet together and knees slightly soft.",
@@ -19,5 +20,21 @@
     "Keep your chest up and hips level.",
     "Continue alternating for the set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

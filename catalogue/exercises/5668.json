@@ -11,6 +11,7 @@
     "trapezius"
   ],
   "category": "strength",
+  "mergedInto": "1751",
   "description": "A standing overhead press starting from a dead stop on safety pins. Without the stretch reflex, it builds pressing strength out of the bottom position.",
   "instructions": [
     "Set the bar on safety pins at about shoulder height in a rack.",
@@ -19,5 +20,25 @@
     "Press the bar overhead, moving your head slightly back then through.",
     "Lower the bar to rest on the pins, pause, and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "opengym"
 }

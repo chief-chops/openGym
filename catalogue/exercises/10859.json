@@ -9,6 +9,7 @@
     "ankles"
   ],
   "category": "calisthenics",
+  "mergedInto": "9803",
   "description": "Standing with your back against a wall, you lift your toes off the floor. It strengthens the muscles on the front of the shin.",
   "instructions": [
     "Stand with your back and hips against a wall, feet a little way out in front.",
@@ -17,5 +18,14 @@
     "Pause briefly at the top.",
     "Lower your toes slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "tibialis"
+    ],
+    "secondaries": [],
+    "weights": {
+      "tibialis": 1
+    }
+  },
   "textSource": "opengym"
 }

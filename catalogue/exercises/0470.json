@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A crunch where you bring a hand toward the opposite knee. It works the abs and the obliques.",
   "instructions": [
     "Lie on your back with your knees bent and your hands behind your head.",
@@ -18,5 +19,17 @@
     "Keep your lower back on the floor.",
     "Do not pull on your neck."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

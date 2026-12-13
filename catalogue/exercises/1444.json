@@ -14,6 +14,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "4326",
   "description": "Holding a dumbbell over your chest with bent arms in a pullover position. It keeps the chest and lats under tension.",
   "instructions": [
     "Lie on a bench holding a dumbbell with both hands over your chest.",
@@ -22,5 +23,23 @@
     "Hold the position with your core tight.",
     "Hold for 15-30 seconds, then lift it back up."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "lats"
+    ],
+    "secondaries": [
+      "abs",
+      "triceps",
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "lats": 1,
+      "abs": 0.4,
+      "triceps": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

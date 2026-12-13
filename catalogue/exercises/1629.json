@@ -8,6 +8,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0113",
   "description": "A standing barbell curl with a wide grip. It puts more load on the inner biceps.",
   "instructions": [
     "Stand with your feet shoulder-width apart and hold a barbell with an underhand grip, hands wider than shoulder-width apart.",
@@ -17,5 +18,19 @@
     "Inhale and slowly lower the barbell back to the starting position, fully extending your arms.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

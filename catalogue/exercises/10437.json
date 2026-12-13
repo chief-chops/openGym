@@ -1,6 +1,6 @@
 {
   "id": "10437",
-  "name": "cable single arm low row (with rope)",
+  "name": "cable single arm low row rope attachment",
   "bodyPart": "back",
   "equipment": "cable",
   "target": "upper back",
@@ -20,5 +20,27 @@
     "Pause, then let the arm extend slowly.",
     "Finish all reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "4115",
   "description": "Overhead cable extension with a neutral grip that loads the long head of the triceps through a deep stretch.",
   "instructions": [
     "Attach a rope or neutral handle to a low pulley and face away from the stack.",
@@ -17,6 +18,15 @@
     "Extend your elbows until your arms are straight overhead.",
     "Lower slowly back to a deep stretch and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "11435",
   "textSource": "opengym"
 }

@@ -11,6 +11,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "hidden": true,
   "description": "Holding the top of a pull-up with your chin above the bar. It builds strength and grip in the finish position.",
   "instructions": [
     "Grab a pull-up bar and pull yourself up.",
@@ -20,5 +21,27 @@
     "Lower yourself slowly.",
     "Keep your body still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

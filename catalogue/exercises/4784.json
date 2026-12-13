@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A seated pull-up on a low bar. It reduces the load compared with a full pull-up, which is good for building strength.",
   "instructions": [
     "Set a bar low and sit beneath it.",
@@ -18,5 +19,27 @@
     "Pull your chest to the bar.",
     "Lower under control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

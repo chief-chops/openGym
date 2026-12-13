@@ -12,6 +12,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "An inverted row on suspension straps with added weight on your body. Builds the back and biceps.",
   "instructions": [
     "Hold the suspension handles and lean back with your body in a straight line, with weight on your torso.",
@@ -20,6 +21,28 @@
     "Pause briefly at the top.",
     "Lower slowly to full arm extension."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "femaleVariant": "2833",
   "textSource": "opengym"
 }

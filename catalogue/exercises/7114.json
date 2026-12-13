@@ -11,6 +11,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0120",
   "description": "A vertical pull with an EZ bar that builds the side shoulders and upper traps.",
   "instructions": [
     "Stand tall holding the EZ bar with a shoulder-width grip.",
@@ -20,5 +21,25 @@
     "Lower the bar slowly to the start.",
     "Keep your torso upright throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts",
+      "trapezius"
+    ],
+    "secondaries": [
+      "biceps",
+      "front-delts",
+      "forearm",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 1,
+      "biceps": 0.3,
+      "front-delts": 0.3,
+      "forearm": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

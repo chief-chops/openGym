@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated leg extension done by alternating legs, working the thighs without equipment.",
   "instructions": [
     "Sit tall near the front of a sturdy chair with your feet flat on the floor.",
@@ -17,5 +18,14 @@
     "Squeeze your thigh, then lower slowly.",
     "Switch legs and keep alternating."
   ],
+  "muscleMap": {
+    "primaries": [
+      "quadriceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "quadriceps": 1
+    }
+  },
   "textSource": "opengym"
 }

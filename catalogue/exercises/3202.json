@@ -8,6 +8,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A sit-up that stops at roughly half height, keeping constant tension on the abs. A gentle way to train the midsection.",
   "instructions": [
     "Lie flat on your back with your knees bent and feet flat on the ground.",
@@ -16,5 +17,16 @@
     "Pause for a moment at the top, then slowly lower your upper body back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "exercisedb"
 }

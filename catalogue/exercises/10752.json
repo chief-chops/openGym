@@ -10,6 +10,7 @@
     "upper back"
   ],
   "category": "mobility",
+  "mergedInto": "7329",
   "description": "A slow forward bend that rolls through the spine one segment at a time. It builds back and hamstring mobility.",
   "instructions": [
     "Stand tall with feet hip-width apart.",
@@ -19,5 +20,21 @@
     "Reverse slowly to stand.",
     "Move with control and keep the load light."
   ],
+  "muscleMap": {
+    "primaries": [
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "gluteal",
+      "upper-back"
+    ],
+    "weights": {
+      "hamstring": 1,
+      "lower-back": 1,
+      "gluteal": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

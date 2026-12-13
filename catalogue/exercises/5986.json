@@ -11,6 +11,7 @@
     "glutes"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A cone run that builds acceleration, cutting speed and agility.",
   "instructions": [
     "Place several cones in a pattern a few yards apart.",

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A kick that thrusts the heel out to the side, using hip strength and balance.",
   "instructions": [
     "Stand sideways in a fighting stance with your hands up.",

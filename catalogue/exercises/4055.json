@@ -10,6 +10,7 @@
     "upper back"
   ],
   "category": "strength",
+  "mergedInto": "0334",
   "description": "Seated side raise performed on a stability ball. It trains the side delts and trunk balance.",
   "instructions": [
     "Sit upright on a stability ball with a dumbbell in each hand at your sides.",
@@ -18,5 +19,23 @@
     "Pause briefly.",
     "Lower slowly without swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

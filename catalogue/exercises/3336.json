@@ -10,6 +10,7 @@
     "obliques"
   ],
   "category": "strength",
+  "mergedInto": "3622",
   "description": "A v up while holding a dumbbell, raising your arms and legs together to challenge the abs.",
   "instructions": [
     "Lie flat with legs straight and a dumbbell held in both hands overhead.",
@@ -18,6 +19,17 @@
     "Touch the dumbbell near your shins.",
     "Lower back down slowly without dropping your legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "femaleVariant": "3446",
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A bodyweight bench pull-up variation hanging beneath a bar. Works the lats and biceps.",
   "instructions": [
     "Position yourself under a bar or a sturdy horizontal surface that is at chest height.",
@@ -19,6 +20,28 @@
     "Lower yourself back down to the starting position with control.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "femaleVariant": "3020",
   "textSource": "exercisedb"
 }

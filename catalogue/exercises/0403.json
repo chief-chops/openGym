@@ -1,6 +1,6 @@
 {
   "id": "0403",
-  "name": "dumbbell seated revers grip concentration curl",
+  "name": "dumbbell seated pronated grip concentration curl",
   "bodyPart": "upper arms",
   "equipment": "dumbbell",
   "target": "biceps",
@@ -16,5 +16,19 @@
     "Pause at the top.",
     "Lower slowly, finish the reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

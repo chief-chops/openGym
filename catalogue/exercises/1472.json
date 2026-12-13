@@ -10,6 +10,7 @@
     "glutes"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A bodyweight jump forward with a soft landing. It builds explosive power in the quads and glutes.",
   "instructions": [
     "Stand with your feet shoulder-width apart.",
@@ -19,5 +20,21 @@
     "Land softly on the balls of your feet and immediately go into the next jump.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -1,6 +1,6 @@
 {
   "id": "0077",
-  "name": "barbell rear lunge v. 2",
+  "name": "barbell reverse lunge",
   "bodyPart": "upper legs",
   "equipment": "barbell",
   "target": "glutes",
@@ -18,5 +18,31 @@
     "Push through your left heel to return to the starting position.",
     "Repeat with the other leg."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Small alternating leg kicks while lying down. They fire up the lower abs and hip flexors.",
   "instructions": [
     "Lie on your back with your legs straight and hands under your hips.",
@@ -18,6 +19,17 @@
     "Keep your lower back pressed to the floor.",
     "Continue for a set time and breathe steadily."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "femaleVariant": "4643",
   "textSource": "opengym"
 }

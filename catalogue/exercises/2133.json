@@ -19,5 +19,23 @@
     "Continue walking for the desired distance or time.",
     "To finish, stop walking and carefully lower the dumbbells to your sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm",
+      "trapezius"
+    ],
+    "secondaries": [
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "forearm": 1,
+      "trapezius": 1,
+      "abs": 0.4,
+      "obliques": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "exercisedb"
 }

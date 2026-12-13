@@ -11,6 +11,7 @@
     "glutes"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "A run on a self-powered curved treadmill where your effort sets the speed. It is a hard cardio workout for the legs and lungs.",
   "instructions": [
     "Step onto the curved treadmill and hold the handles.",

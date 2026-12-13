@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated overhead extension with added weight that isolates the triceps.",
   "instructions": [
     "Sit upright on a bench and hold the weight overhead with both hands.",
@@ -17,5 +18,14 @@
     "Extend your arms to straighten them fully.",
     "Keep your back straight and core tight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "brachialis"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A bicep curl using a bed sheet and your own opposing arm for resistance.",
   "instructions": [
     "Hold a bed sheet with both hands, one arm pulling down, the other curling up.",
@@ -17,5 +18,19 @@
     "Lower slowly.",
     "Finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

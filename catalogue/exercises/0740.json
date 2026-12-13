@@ -1,6 +1,6 @@
 {
   "id": "0740",
-  "name": "sled 45° leg wide press",
+  "name": "sled 45 degree wide stance leg press",
   "bodyPart": "upper legs",
   "equipment": "sled machine",
   "machineKind": "leg-press",
@@ -22,14 +22,27 @@
   ],
   "muscleMap": {
     "primaries": [
-      "quadriceps",
+      "adductors",
       "gluteal",
-      "adductors"
+      "quadriceps"
     ],
     "secondaries": [
       "hamstring",
-      "calves"
-    ]
+      "lower-back",
+      "calves",
+      "obliques",
+      "abs"
+    ],
+    "weights": {
+      "adductors": 1,
+      "gluteal": 1,
+      "quadriceps": 1,
+      "hamstring": 0.5,
+      "lower-back": 0.4,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "abs": 0.1
+    }
   },
   "textSource": "exercisedb"
 }

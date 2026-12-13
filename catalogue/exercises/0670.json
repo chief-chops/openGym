@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A pull-up where you pull toward the back of your neck. Challenges the upper back and shoulders, so keep it controlled.",
   "instructions": [
     "Grab the pull-up bar with an overhand grip, slightly wider than shoulder-width apart.",
@@ -18,5 +19,27 @@
     "Pause for a moment at the top, then slowly lower your body back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Lifts the hips while the upper back is supported, teaching the glutes to extend the hip through a full range.",
   "instructions": [
     "Lie on your back with knees bent and feet flat on the floor.",
@@ -19,5 +20,19 @@
     "Lower the hips back down with control.",
     "Repeat for 10-12 reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.4,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

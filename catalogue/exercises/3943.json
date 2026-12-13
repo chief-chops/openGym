@@ -1,6 +1,6 @@
 {
   "id": "3943",
-  "name": "cable seated rear delt fly with chest support",
+  "name": "cable seated rear delt fly chest supported",
   "bodyPart": "shoulders",
   "equipment": "cable",
   "target": "rear delts",
@@ -17,5 +17,19 @@
     "Pause, then return slowly.",
     "Keep your neck relaxed."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

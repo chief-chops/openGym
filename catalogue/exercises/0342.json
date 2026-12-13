@@ -1,6 +1,6 @@
 {
   "id": "0342",
-  "name": "dumbbell lying one arm press v. 2",
+  "name": "dumbbell single arm bench press",
   "bodyPart": "chest",
   "equipment": "dumbbell",
   "target": "pectorals",
@@ -21,5 +21,21 @@
     "Pause for a moment at the bottom, then push the dumbbell back up to the starting position.",
     "Repeat for the desired number of repetitions, then switch to the other arm."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

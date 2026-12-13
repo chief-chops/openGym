@@ -19,5 +19,19 @@
     "Avoid letting your lower back sag.",
     "Alternate sides for the full set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lower-back"
+    ],
+    "secondaries": [
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lower-back": 1,
+      "gluteal": 0.6,
+      "hamstring": 0.6
+    }
+  },
   "textSource": "opengym"
 }

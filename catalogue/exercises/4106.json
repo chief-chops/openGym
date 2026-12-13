@@ -18,5 +18,21 @@
     "Hold for a second without letting your torso twist.",
     "Return the handle to your chest, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "front-delts",
+      "rear-delts"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "front-delts": 0.4,
+      "rear-delts": 0.4
+    }
+  },
   "textSource": "opengym"
 }

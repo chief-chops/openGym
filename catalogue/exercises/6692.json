@@ -12,6 +12,7 @@
     "trapezius"
   ],
   "category": "strength",
+  "mergedInto": "0032",
   "description": "The classic barbell deadlift shown from the side to check form. It trains the whole posterior chain.",
   "instructions": [
     "Stand with the bar over mid-foot and grip it just outside your legs.",
@@ -20,5 +21,37 @@
     "Lock out the hips without leaning back.",
     "Hinge at the hips and lower the bar under control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back",
+      "abs",
+      "adductors",
+      "quadriceps",
+      "calves",
+      "forearm",
+      "lats",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "trapezius": 0.7,
+      "upper-back": 0.5,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "quadriceps": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "lats": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

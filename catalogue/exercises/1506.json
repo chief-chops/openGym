@@ -1,6 +1,6 @@
 {
   "id": "1506",
-  "name": "band ez barbell close grip curl",
+  "name": "ez-barbell banded close grip biceps curl",
   "bodyPart": "upper arms",
   "equipment": "ez barbell",
   "target": "biceps",
@@ -17,5 +17,19 @@
     "Squeeze at the top without swinging.",
     "Lower slowly until your arms are straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

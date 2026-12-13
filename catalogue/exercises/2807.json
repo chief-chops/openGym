@@ -11,6 +11,7 @@
     "lower back"
   ],
   "category": "strength",
+  "mergedInto": "2808",
   "description": "A wide stance hinge where a dumbbell swings between the legs. Trains glutes, inner thighs and hamstrings.",
   "instructions": [
     "Stand with feet wide and toes turned out, holding one dumbbell with both hands.",
@@ -19,6 +20,22 @@
     "Drive your hips forward and stand tall, swinging the dumbbell to hip height.",
     "Squeeze your glutes at the top."
   ],
-  "textSource": "opengym",
-  "femaleVariant": "2808"
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back",
+      "forearm"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.8,
+      "lower-back": 0.3,
+      "forearm": 0.2
+    }
+  },
+  "femaleVariant": "2808",
+  "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "mergedInto": "0348",
   "description": "Prone swing with dumbbells to target the rear delts.",
   "instructions": [
     "Lie face down on an incline bench with dumbbells hanging.",
@@ -17,5 +18,19 @@
     "Lower slowly.",
     "Keep your torso still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

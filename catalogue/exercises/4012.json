@@ -17,5 +17,17 @@
     "Pause.",
     "Return slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

@@ -11,6 +11,7 @@
     "lower back"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A face-down raise with the arms out to form a T. It strengthens the muscles between the shoulder blades.",
   "instructions": [
     "Lie face down with your arms out to the sides in a T.",
@@ -19,5 +20,23 @@
     "Hold for a second at the top.",
     "Lower with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

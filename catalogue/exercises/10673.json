@@ -11,6 +11,7 @@
     "adductors"
   ],
   "category": "strength",
+  "mergedInto": "1760",
   "description": "A squat holding a kettlebell at your chest. The weight in front helps you stay upright and use your legs.",
   "instructions": [
     "Hold a kettlebell by the horns at your chest.",
@@ -20,5 +21,31 @@
     "Push through your heels to stand.",
     "Keep your elbows close to your body."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

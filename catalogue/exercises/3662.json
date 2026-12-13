@@ -11,6 +11,7 @@
     "triceps"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push-up flow that moves from pike position down and through to a cobra. It trains the shoulders, chest and spine mobility.",
   "instructions": [
     "Start in a push-up position with your hands slightly wider than shoulder-width apart and your feet together.",
@@ -22,5 +23,23 @@
     "Continue the movement by lowering your hips back down towards the ground, returning to the starting push-up position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -12,6 +12,7 @@
     "hamstrings"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lying face down, lift your body and move your arms from a W to a Y. It trains the whole back side.",
   "instructions": [
     "Lie face down, arms in a W with elbows bent.",
@@ -20,5 +21,19 @@
     "Return to the W while keeping the lift.",
     "Lower fully after your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lower-back"
+    ],
+    "secondaries": [
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lower-back": 1,
+      "gluteal": 0.6,
+      "hamstring": 0.6
+    }
+  },
   "textSource": "opengym"
 }

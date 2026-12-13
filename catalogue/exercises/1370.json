@@ -8,6 +8,7 @@
     "hamstrings"
   ],
   "category": "strength",
+  "mergedInto": "0108",
   "description": "Stand with a barbell across your back and raise onto your toes from the floor. It works the calves, with the full range limited to flat ground.",
   "instructions": [
     "Place a barbell on the floor in front of you.",
@@ -17,5 +18,14 @@
     "Pause for a moment at the top, then slowly lower your heels back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -1,6 +1,6 @@
 {
   "id": "4864",
-  "name": "barbell sumo deadlift from deficit",
+  "name": "barbell sumo deadlift deficit",
   "bodyPart": "upper legs",
   "equipment": "barbell",
   "target": "glutes",
@@ -19,5 +19,37 @@
     "Lock your hips out.",
     "Lower the bar under control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "adductors",
+      "trapezius",
+      "quadriceps",
+      "upper-back",
+      "abs",
+      "calves",
+      "forearm",
+      "lats",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "adductors": 0.8,
+      "trapezius": 0.7,
+      "quadriceps": 0.5,
+      "upper-back": 0.5,
+      "abs": 0.4,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "lats": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

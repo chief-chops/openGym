@@ -10,6 +10,7 @@
     "feet"
   ],
   "category": "strength",
+  "mergedInto": "0417",
   "description": "Walk forward while rising high onto your toes with each step, holding dumbbells. It builds calf strength and ankle stability.",
   "instructions": [
     "Hold a dumbbell in each hand at your sides.",
@@ -18,5 +19,14 @@
     "Alternate steps, keeping your heels lifted.",
     "Walk for the set distance, then lower your heels."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

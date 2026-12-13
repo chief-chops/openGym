@@ -1,6 +1,6 @@
 {
   "id": "0463",
-  "name": "front plank",
+  "name": "plank",
   "bodyPart": "waist",
   "equipment": "body weight",
   "target": "abs",
@@ -20,6 +20,24 @@
     "Hold for 20-60 seconds while breathing steadily.",
     "Don't let your hips sag or pike up."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "femaleVariant": "0465",
   "textSource": "opengym"
 }

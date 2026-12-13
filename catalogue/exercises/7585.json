@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A floor core move that combines a twist with a leg or torso lift. It works the abs and obliques through rotation.",
   "instructions": [
     "Lie on your back with your knees bent and arms extended.",
@@ -17,5 +18,19 @@
     "Turn back through the centre and lift again.",
     "Repeat to the other side, keeping the movement smooth and controlled."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

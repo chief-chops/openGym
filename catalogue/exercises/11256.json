@@ -10,6 +10,7 @@
     "upper chest"
   ],
   "category": "strength",
+  "mergedInto": "0151",
   "description": "A bench press using cables. The steady tension gives your chest and triceps constant work.",
   "instructions": [
     "Lie on a bench between two low pulleys and hold a handle in each hand at chest level.",
@@ -18,5 +19,21 @@
     "Squeeze your chest at the top.",
     "Lower slowly until you feel a stretch."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

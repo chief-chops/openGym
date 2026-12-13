@@ -9,6 +9,7 @@
     "upper back"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Rotating the shoulder against a wall. It gives gentle mobility and awareness.",
   "instructions": [
     "Stand facing a wall and place your forearm against it.",
@@ -17,5 +18,17 @@
     "Keep your shoulder relaxed.",
     "Switch arms after your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

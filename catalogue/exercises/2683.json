@@ -9,6 +9,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "mergedInto": "0079",
   "description": "A wrist curl with an overhand grip that builds the muscles on top of the forearm.",
   "instructions": [
     "Sit and rest your forearms on your thighs or a bench, palms down, holding a barbell.",
@@ -17,5 +18,14 @@
     "Pause briefly at the top.",
     "Lower slowly and keep your forearms still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

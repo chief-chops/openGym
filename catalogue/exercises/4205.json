@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "calisthenics",
+  "mergedInto": "0251",
   "description": "Dips with a band looped around the bars to take some of your weight. It builds triceps and chest strength while you work toward unassisted dips.",
   "instructions": [
     "Loop a band around the dip bars and set your knees or feet in it.",
@@ -18,5 +19,23 @@
     "Press back up until your arms are straight.",
     "Use a thinner band as you get stronger."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "triceps"
+    ],
+    "secondaries": [
+      "front-delts",
+      "abs",
+      "upper-back"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 1,
+      "front-delts": 0.5,
+      "abs": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

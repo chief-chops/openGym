@@ -10,6 +10,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "mergedInto": "0861",
   "description": "Seated cable row set up to emphasise the lats with a pull toward the hips.",
   "instructions": [
     "Sit at the cable row with feet on the platform and knees slightly bent.",
@@ -18,5 +19,27 @@
     "Squeeze your lats, then extend slowly.",
     "Keep your chest up."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "rear-delts",
+      "biceps",
+      "trapezius",
+      "forearm",
+      "lower-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "rear-delts": 0.5,
+      "biceps": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

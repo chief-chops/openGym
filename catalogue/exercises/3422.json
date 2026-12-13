@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "strength",
+  "mergedInto": "0832",
   "description": "A crunch holding a medicine ball to add resistance for the abs.",
   "instructions": [
     "Lie on your back with knees bent and hold a medicine ball on your chest.",
@@ -18,6 +19,18 @@
     "Keep your chin off your chest.",
     "Breathe out as you crunch up."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "femaleVariant": "3423",
   "textSource": "opengym"
 }

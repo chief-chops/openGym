@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A sit-up on a glute ham developer with your arms extended. The longer range makes your abs work harder.",
   "instructions": [
     "Set up on the GHD with your feet secured and hips on the pad.",
@@ -18,5 +19,16 @@
     "Reach your torso over your knees.",
     "Lower slowly with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -1,6 +1,6 @@
 {
   "id": "0765",
-  "name": "smith seated shoulder press",
+  "name": "smith machine seated shoulder press",
   "bodyPart": "shoulders",
   "equipment": "smith machine",
   "machineKind": "smith",
@@ -26,12 +26,18 @@
       "front-delts"
     ],
     "secondaries": [
-      "chest",
       "triceps",
+      "side-delts",
       "trapezius",
-      "serratus",
-      "side-delts"
-    ]
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
   },
   "femaleVariant": "3620",
   "textSource": "exercisedb"

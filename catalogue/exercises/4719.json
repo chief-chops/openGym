@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "calisthenics",
+  "mergedInto": "0251",
   "description": "A dip with a band under your knees to help with the load while building triceps and chest strength.",
   "instructions": [
     "Loop a band across dip bars and place your knees in it.",
@@ -17,5 +18,23 @@
     "Press back up.",
     "Keep your shoulders away from your ears."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "triceps"
+    ],
+    "secondaries": [
+      "front-delts",
+      "abs",
+      "upper-back"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 1,
+      "front-delts": 0.5,
+      "abs": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

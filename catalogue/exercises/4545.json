@@ -1,6 +1,6 @@
 {
   "id": "4545",
-  "name": "cable bent over single arm kickback",
+  "name": "cable bent over single arm triceps kickback",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "triceps",
@@ -18,5 +18,14 @@
     "Return slowly to the start.",
     "Finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

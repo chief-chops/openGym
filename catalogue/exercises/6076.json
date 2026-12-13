@@ -12,6 +12,7 @@
     "side delts"
   ],
   "category": "strength",
+  "mergedInto": "0426",
   "description": "An overhead press with a bottle in each hand. It builds shoulders and triceps.",
   "instructions": [
     "Hold a bottle in each hand at shoulder height.",
@@ -20,5 +21,25 @@
     "Lower back to shoulder height.",
     "Do not arch your lower back."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "opengym"
 }

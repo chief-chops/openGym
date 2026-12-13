@@ -10,6 +10,7 @@
     "ankles"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "One-legged sideways hop that builds power and ankle stability.",
   "instructions": [
     "Stand on one leg with a slight knee bend.",

@@ -1,6 +1,6 @@
 {
   "id": "4752",
-  "name": "dumbbell side bench squat",
+  "name": "dumbbell side box squat",
   "bodyPart": "upper legs",
   "equipment": "dumbbell",
   "target": "quads",
@@ -19,5 +19,31 @@
     "Keep the other leg straight.",
     "Drive up through your heel and repeat, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

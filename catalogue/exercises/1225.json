@@ -1,6 +1,6 @@
 {
   "id": "1225",
-  "name": "standing plate presses",
+  "name": "weight plate svend press",
   "bodyPart": "shoulders",
   "equipment": "weight plate",
   "target": "front delts",
@@ -18,5 +18,17 @@
     "Lower it slowly to your chest.",
     "Keep your ribs down and avoid arching."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "Jump rope with higher jumps to add power and intensity.",
   "instructions": [
     "Hold the rope handles and stand tall.",
@@ -18,5 +19,21 @@
     "Land softly with bent knees.",
     "Keep your rhythm."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

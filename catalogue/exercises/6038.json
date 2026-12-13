@@ -1,6 +1,6 @@
 {
   "id": "6038",
-  "name": "smith donkey kick",
+  "name": "smith machine donkey kick",
   "bodyPart": "upper legs",
   "equipment": "smith machine",
   "machineKind": "smith",
@@ -18,5 +18,23 @@
     "Squeeze your glute at the top.",
     "Lower slowly and repeat before switching legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

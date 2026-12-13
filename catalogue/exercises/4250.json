@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "3622",
   "description": "A V-up holding a dumbbell, raising your torso and legs together. It trains the whole abdominal wall.",
   "instructions": [
     "Lie on your back with your legs straight, holding a dumbbell overhead.",
@@ -19,5 +20,16 @@
     "Lower slowly with control.",
     "Keep your lower back pressed down."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

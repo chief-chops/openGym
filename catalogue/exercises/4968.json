@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A hamstring curl from hands and knees position. It works the back of the thigh.",
   "instructions": [
     "Get on all fours with your hands under your shoulders.",
@@ -19,5 +20,21 @@
     "Lower slowly.",
     "Finish reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "hamstring"
+    ],
+    "secondaries": [
+      "calves",
+      "gluteal",
+      "lower-back"
+    ],
+    "weights": {
+      "hamstring": 1,
+      "calves": 0.4,
+      "gluteal": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "mergedInto": "4948",
   "description": "Kneeling one-arm lat pulldown for a stretch and strong contraction on each side.",
   "instructions": [
     "Kneel facing a high cable with a single handle in one hand.",
@@ -18,5 +19,25 @@
     "Squeeze your lat at the bottom.",
     "Return slowly and switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

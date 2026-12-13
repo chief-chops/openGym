@@ -1,6 +1,6 @@
 {
   "id": "1566",
-  "name": "kettlebell one arm overhead squat (thighs)",
+  "name": "kettlebell single arm overhead squat thighs",
   "bodyPart": "upper legs",
   "equipment": "kettlebell",
   "target": "quads",
@@ -19,5 +19,37 @@
     "Go as low as you can with good control.",
     "Drive up through your heels, then switch arms after your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "upper-back",
+      "calves",
+      "front-delts",
+      "obliques",
+      "side-delts",
+      "trapezius"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "upper-back": 0.3,
+      "calves": 0.2,
+      "front-delts": 0.2,
+      "obliques": 0.2,
+      "side-delts": 0.2,
+      "trapezius": 0.2
+    }
+  },
   "textSource": "opengym"
 }

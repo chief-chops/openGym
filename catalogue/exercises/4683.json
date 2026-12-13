@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A squat with band resistance. It builds the thighs and glutes.",
   "instructions": [
     "Stand on the band with your feet shoulder-width apart and hold the ends at your shoulders.",
@@ -19,5 +20,31 @@
     "Go to at least parallel without letting your knees cave in.",
     "Drive up through your heels and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

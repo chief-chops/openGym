@@ -1,6 +1,6 @@
 {
   "id": "1636",
-  "name": "cable overhead curl",
+  "name": "cable overhead biceps curl",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "biceps",
@@ -17,5 +17,19 @@
     "Squeeze your biceps.",
     "Straighten your arms slowly back out to the sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

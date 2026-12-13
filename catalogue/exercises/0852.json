@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "strength",
+  "mergedInto": "1760",
   "description": "A squat with weight held at the chest or shoulders. It builds the glutes and thighs.",
   "instructions": [
     "Stand with your feet shoulder-width apart, toes pointing slightly outward.",
@@ -21,17 +22,29 @@
   ],
   "muscleMap": {
     "primaries": [
-      "quadriceps",
       "gluteal",
-      "adductors"
+      "quadriceps"
     ],
     "secondaries": [
+      "adductors",
       "hamstring",
-      "calves",
       "lower-back",
       "abs",
-      "obliques"
-    ]
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
   },
   "textSource": "exercisedb"
 }

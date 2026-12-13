@@ -10,6 +10,7 @@
     "chest"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A sit-up that includes a ball throw to a wall. It builds the abs with an explosive finish.",
   "instructions": [
     "Sit on the floor facing a wall, knees bent, holding a medicine ball.",
@@ -19,5 +20,16 @@
     "Lower back down with control.",
     "Repeat for reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "Fast alternating knee drives with arms pumping overhead, a fun cardio drill.",
   "instructions": [
     "Stand tall with your feet hip-width apart.",

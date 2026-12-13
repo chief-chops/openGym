@@ -1,6 +1,6 @@
 {
   "id": "7231",
-  "name": "dumbbell incline single arm y raise",
+  "name": "dumbbell incline single arm y-raise",
   "bodyPart": "shoulders",
   "equipment": "dumbbell",
   "target": "rear delts",
@@ -17,5 +17,21 @@
     "Squeeze at the top.",
     "Lower slowly and switch arms after your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts",
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "side-delts": 1,
+      "trapezius": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

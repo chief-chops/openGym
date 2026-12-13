@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0868",
   "description": "Standing cable curl using a V bar, giving constant tension on the biceps.",
   "instructions": [
     "Attach a multipurpose V bar to a low pulley and grip it with palms up.",
@@ -17,5 +18,19 @@
     "Squeeze your biceps at the top.",
     "Lower slowly without letting your elbows drift."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

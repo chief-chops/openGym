@@ -17,6 +17,15 @@
     "Pause for a moment at the bottom, then slowly raise the barbell back up by extending your wrists.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "femaleVariant": "2681",
   "textSource": "exercisedb"
 }

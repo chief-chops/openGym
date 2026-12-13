@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "Steady pedalling on a stationary bike at a pace that suits you. Builds endurance and leg conditioning.",
   "instructions": [
     "Adjust the seat height and position to ensure proper alignment.",

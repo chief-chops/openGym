@@ -1,6 +1,6 @@
 {
   "id": "0331",
-  "name": "dumbbell incline twisted flyes",
+  "name": "dumbbell incline twist fly",
   "bodyPart": "chest",
   "equipment": "dumbbell",
   "target": "pectorals",
@@ -18,5 +18,17 @@
     "Reverse the motion and bring the dumbbells back up to the starting position, squeezing your chest muscles together at the top.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "exercisedb"
 }

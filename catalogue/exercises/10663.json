@@ -11,6 +11,7 @@
     "biceps"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A gymnastic move where you rotate backward through the rings. It builds shoulder mobility and control.",
   "instructions": [
     "Hang from the rings with a firm grip.",

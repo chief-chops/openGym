@@ -9,6 +9,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A squat paired with a pulling motion on a sturdy anchor or suspension trainer. It trains the legs and upper back in one flowing movement.",
   "instructions": [
     "Stand with your feet shoulder-width apart, holding onto a sturdy object or suspension trainer with your arms extended.",
@@ -17,6 +18,32 @@
     "Pause for a moment at the top, then slowly lower your body back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "femaleVariant": "3170",
   "textSource": "exercisedb"
 }

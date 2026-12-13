@@ -11,6 +11,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A one-arm push-up from the knees, a stepping stone toward the full single-arm version. It builds chest and trunk strength.",
   "instructions": [
     "Kneel and place one hand under your shoulder, with the other arm behind your back.",
@@ -20,5 +21,23 @@
     "Press back up without twisting your hips.",
     "Switch arms and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

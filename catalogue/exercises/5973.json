@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A sideways run through an agility ladder to build lateral speed and foot coordination.",
   "instructions": [
     "Stand sideways at the start of an agility ladder.",

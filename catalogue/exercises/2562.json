@@ -10,6 +10,7 @@
     "hamstrings"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A side-on step with a jump that trains power in the legs.",
   "instructions": [
     "Stand beside a low step.",
@@ -19,5 +20,21 @@
     "Step down with control.",
     "Finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "lower abs"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Raise both straight legs from the floor to work the lower abs and hip flexors.",
   "instructions": [
     "Lie on your back with legs straight and hands under your hips or by your sides.",
@@ -17,5 +18,16 @@
     "Lower them slowly, stopping just above the floor.",
     "Keep your legs straight and do not let your back arch."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

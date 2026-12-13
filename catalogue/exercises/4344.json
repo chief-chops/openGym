@@ -1,6 +1,6 @@
 {
   "id": "4344",
-  "name": "barbell incline triceps extension skull crusher",
+  "name": "barbell incline skullcrusher",
   "bodyPart": "upper arms",
   "equipment": "barbell",
   "target": "triceps",
@@ -17,5 +17,14 @@
     "Extend your arms to return to the start.",
     "Keep your elbows pointing forward."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

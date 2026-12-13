@@ -10,6 +10,7 @@
     "hamstrings"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "A controlled move where the legs travel overhead and back, challenging the abs.",
   "instructions": [
     "Lie on your back with legs raised.",

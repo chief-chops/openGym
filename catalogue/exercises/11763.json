@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "1645",
   "description": "A curl on an incline seat with cable resistance for a deep, constant-tension biceps stretch.",
   "instructions": [
     "Set a bench to incline and place a low pulley behind you.",
@@ -17,5 +18,19 @@
     "Squeeze the biceps at the top.",
     "Lower slowly to a full stretch."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

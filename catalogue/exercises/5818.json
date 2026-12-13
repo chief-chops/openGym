@@ -10,6 +10,7 @@
     "trapezius"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Raise light weights in front at a diagonal with thumbs up. It trains the shoulder muscles that lift the arm.",
   "instructions": [
     "Hold a light weight in each hand with thumbs pointing up.",
@@ -18,5 +19,21 @@
     "Pause briefly.",
     "Lower slowly with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts",
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "side-delts": 1,
+      "trapezius": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A standing Pallof press with a resistance band anchored at chest height. It trains your core to resist rotation.",
   "instructions": [
     "Anchor a band at chest height and stand sideways to it.",
@@ -19,5 +20,21 @@
     "Hold for a second without twisting, then bring them back.",
     "Complete your reps and switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "front-delts",
+      "rear-delts"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "front-delts": 0.4,
+      "rear-delts": 0.4
+    }
+  },
   "textSource": "opengym"
 }

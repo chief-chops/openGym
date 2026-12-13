@@ -1,6 +1,6 @@
 {
   "id": "11253",
-  "name": "cable kneeling pulldown v. 3",
+  "name": "cable kneeling pulldown",
   "bodyPart": "back",
   "equipment": "cable",
   "target": "lats",
@@ -19,5 +19,25 @@
     "Squeeze your lats at the bottom.",
     "Let the handle rise back slowly to a full stretch."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

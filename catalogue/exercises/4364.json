@@ -10,6 +10,7 @@
     "glutes"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A floor dip with one leg raised for extra challenge. It targets the triceps and core balance.",
   "instructions": [
     "Sit on the floor with hands behind you and knees bent.",
@@ -18,5 +19,23 @@
     "Press back up.",
     "Switch legs after your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "triceps"
+    ],
+    "secondaries": [
+      "front-delts",
+      "abs",
+      "upper-back"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 1,
+      "front-delts": 0.5,
+      "abs": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

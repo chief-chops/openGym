@@ -8,6 +8,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "4338",
   "description": "A spider curl with an EZ bar, lying chest down on an incline bench. It isolates the biceps with no swing.",
   "instructions": [
     "Lie chest down on an incline bench with your feet on the floor.",
@@ -16,5 +17,19 @@
     "Squeeze at the top.",
     "Lower slowly until your arms are straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

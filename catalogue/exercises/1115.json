@@ -10,6 +10,7 @@
     "side delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "An advanced inverted press with hands on the straps, working the triceps and shoulders strongly.",
   "instructions": [
     "Set the straps low and place your hands in the handles in a pike position.",
@@ -19,5 +20,23 @@
     "Keep your body steady, using a wall or spotter if needed.",
     "Come down carefully when finished."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

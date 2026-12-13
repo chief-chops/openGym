@@ -14,6 +14,7 @@
   "needs": [
     "bench"
   ],
+  "hidden": true,
   "description": "Lying face down, you lift your head against a light load. It strengthens the muscles at the back of the neck.",
   "instructions": [
     "Lie face down on a bench with your head past the edge and a light weight on the back of your head.",
@@ -22,5 +23,14 @@
     "Pause briefly, then lower with control.",
     "Keep the load light and the motion smooth."
   ],
+  "muscleMap": {
+    "primaries": [
+      "trapezius"
+    ],
+    "secondaries": [],
+    "weights": {
+      "trapezius": 1
+    }
+  },
   "textSource": "opengym"
 }

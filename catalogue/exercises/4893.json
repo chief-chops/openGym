@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A kneeling cable triceps extension done in a short range at the lockout. It isolates the triceps.",
   "instructions": [
     "Kneel facing the cable stack and hold the attachment with elbows bent.",
@@ -18,5 +19,14 @@
     "Let the hands rise only halfway, keeping tension.",
     "Keep your upper arms still throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

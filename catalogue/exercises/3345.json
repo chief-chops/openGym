@@ -18,5 +18,14 @@
     "Hold briefly at full squeeze.",
     "Release slowly, finish your reps, then switch hands."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

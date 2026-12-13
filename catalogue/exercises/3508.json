@@ -9,6 +9,7 @@
     "glutes"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated leg curl with a band around the foot. It isolates the hamstrings.",
   "instructions": [
     "Sit on the floor with a band anchored in front and looped around one foot.",
@@ -18,5 +19,21 @@
     "Return with control.",
     "Complete your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "hamstring"
+    ],
+    "secondaries": [
+      "calves",
+      "gluteal",
+      "lower-back"
+    ],
+    "weights": {
+      "hamstring": 1,
+      "calves": 0.4,
+      "gluteal": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

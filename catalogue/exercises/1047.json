@@ -1,6 +1,6 @@
 {
   "id": "1047",
-  "name": "cable close grip front lat pulldown",
+  "name": "cable close grip pulldown",
   "bodyPart": "back",
   "equipment": "cable",
   "target": "lats",
@@ -19,6 +19,26 @@
     "Drive your elbows down and squeeze your lats.",
     "Let the bar rise slowly until your arms are straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "femaleVariant": "3754",
   "textSource": "opengym"
 }

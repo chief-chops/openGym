@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A powerful straight punch from the rear hand, driven by the hips and thrown at a bag.",
   "instructions": [
     "Stand in a boxing stance facing the bag.",

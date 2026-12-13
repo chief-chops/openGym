@@ -9,6 +9,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A side-lying leg lift done on the floor. It works the outer hip and glutes.",
   "instructions": [
     "Lie on your side with your legs straight and stacked.",
@@ -18,5 +19,16 @@
     "Lower slowly without touching the other leg.",
     "Finish all reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

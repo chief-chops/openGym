@@ -1,6 +1,6 @@
 {
   "id": "4340",
-  "name": "barbell wide pullover",
+  "name": "barbell wide grip pullover",
   "bodyPart": "back",
   "equipment": "barbell",
   "target": "lats",
@@ -21,5 +21,23 @@
     "Pull the bar back over your chest.",
     "Maintain a stable core and avoid arching your back."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "lats"
+    ],
+    "secondaries": [
+      "abs",
+      "triceps",
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "lats": 1,
+      "abs": 0.4,
+      "triceps": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

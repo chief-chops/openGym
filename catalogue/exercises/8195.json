@@ -8,6 +8,7 @@
     "core"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A gentle seated side bend that works the obliques and loosens the sides. Easy to do at a desk.",
   "instructions": [
     "Sit tall on a chair with feet flat.",
@@ -16,6 +17,20 @@
     "Return to upright using your side muscles.",
     "Repeat on the other side."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "femaleVariant": "9161",
   "textSource": "opengym"
 }

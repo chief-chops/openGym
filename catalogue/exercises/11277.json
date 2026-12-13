@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0162",
   "description": "A front raise using a low cable. It builds the front of the shoulders with steady tension.",
   "instructions": [
     "Stand facing away from a low pulley, holding the handle between your legs.",
@@ -17,5 +18,25 @@
     "Pause briefly.",
     "Lower slowly, finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "side-delts",
+      "chest",
+      "trapezius",
+      "biceps",
+      "rear-delts"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "side-delts": 0.4,
+      "chest": 0.3,
+      "trapezius": 0.3,
+      "biceps": 0.2,
+      "rear-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

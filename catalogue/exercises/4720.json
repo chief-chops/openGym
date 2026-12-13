@@ -9,6 +9,7 @@
     "obliques"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A kneeling crunch against band resistance. It strengthens the abs through a loaded crunch.",
   "instructions": [
     "Anchor the band overhead and kneel facing it.",
@@ -17,5 +18,17 @@
     "Round your spine and tighten your abs.",
     "Return slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

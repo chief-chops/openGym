@@ -1,6 +1,6 @@
 {
   "id": "11879",
-  "name": "smith step up",
+  "name": "smith machine step-up",
   "bodyPart": "upper legs",
   "equipment": "smith machine",
   "machineKind": "smith",
@@ -19,5 +19,21 @@
     "Step back down under control.",
     "Complete your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

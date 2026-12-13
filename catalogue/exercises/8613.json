@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "0372",
   "description": "A preacher curl with a little controlled swing to push past the sticking point.",
   "instructions": [
     "Rest your upper arms on a preacher pad and hold dumbbells with an underhand grip.",
@@ -18,5 +19,19 @@
     "Squeeze at the top.",
     "Lower slowly until your arms are almost straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

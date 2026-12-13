@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A band version of the triceps pushdown that isolates the back of the arm.",
   "instructions": [
     "Anchor the band high and hold the ends with your elbows at your sides.",
@@ -17,6 +18,15 @@
     "Pause and squeeze your triceps.",
     "Return slowly while keeping your elbows pinned to your sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "0916",
   "textSource": "opengym"
 }

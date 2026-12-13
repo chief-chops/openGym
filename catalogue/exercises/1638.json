@@ -1,6 +1,6 @@
 {
   "id": "1638",
-  "name": "cable pulldown bicep curl",
+  "name": "cable pulldown biceps curl",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "biceps",
@@ -19,6 +19,20 @@
     "Inhale and slowly return the bar to the starting position, fully extending your arms.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "femaleVariant": "3057",
   "textSource": "exercisedb"
 }

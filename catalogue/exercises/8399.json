@@ -10,6 +10,7 @@
     "glutes"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A plank where you tap a hand to the floor at the side, challenging the obliques and anti-rotation control.",
   "instructions": [
     "Start in a high plank with hands under shoulders and feet wide.",
@@ -18,5 +19,23 @@
     "Return it and tap with the other hand.",
     "Keep the pace steady and controlled."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

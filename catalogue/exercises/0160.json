@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0218",
   "description": "A wide-grip cable row seated on the floor. Targets the upper back.",
   "instructions": [
     "Sit on the floor with your legs extended and your back straight.",
@@ -19,5 +20,27 @@
     "Pause for a moment at the top of the movement, then slowly release the handle back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "upper-back"
+    ],
+    "secondaries": [
+      "lats",
+      "rear-delts",
+      "trapezius",
+      "biceps",
+      "forearm",
+      "lower-back"
+    ],
+    "weights": {
+      "upper-back": 1,
+      "lats": 0.8,
+      "rear-delts": 0.5,
+      "trapezius": 0.4,
+      "biceps": 0.3,
+      "forearm": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

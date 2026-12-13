@@ -10,6 +10,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "You curl yourself up with one arm holding a single strap, a tough unilateral biceps move.",
   "instructions": [
     "Hold one handle palm up and lean back at an angle.",
@@ -19,5 +20,19 @@
     "Lower slowly to a straight arm.",
     "Finish your reps and switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

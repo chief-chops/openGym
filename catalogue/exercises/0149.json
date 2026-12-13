@@ -17,6 +17,15 @@
     "Repeat with your left arm.",
     "Continue alternating arms for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "3039",
   "textSource": "exercisedb"
 }

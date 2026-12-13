@@ -1,6 +1,6 @@
 {
   "id": "9509",
-  "name": "lever sitting toe raise",
+  "name": "machine seated tibialis raise",
   "bodyPart": "lower legs",
   "equipment": "leverage machine",
   "machineKind": "calf-raise",
@@ -19,5 +19,14 @@
     "Pause briefly at the top.",
     "Lower slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "tibialis"
+    ],
+    "secondaries": [],
+    "weights": {
+      "tibialis": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "From all fours, you extend one straight leg back and up. It isolates the glutes and hamstrings.",
   "instructions": [
     "Start on hands and knees with a flat back.",
@@ -19,6 +20,24 @@
     "Lower without letting your back arch.",
     "Finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "obliques": 0.4
+    }
+  },
   "femaleVariant": "1477",
   "textSource": "opengym"
 }

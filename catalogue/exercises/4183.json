@@ -9,6 +9,7 @@
     "upper back"
   ],
   "category": "strength",
+  "mergedInto": "0299",
   "description": "A seated move combining an upright row, rotation and press. It strengthens shoulders and rotator cuff.",
   "instructions": [
     "Sit tall holding dumbbells at your thighs.",
@@ -18,5 +19,25 @@
     "Reverse the path slowly.",
     "Use light weights."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts",
+      "triceps"
+    ],
+    "secondaries": [
+      "front-delts",
+      "rear-delts",
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "triceps": 1,
+      "front-delts": 0.6,
+      "rear-delts": 0.6,
+      "trapezius": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "mergedInto": "0697",
   "description": "A bodyweight Nordic-style leg curl where you lower yourself and use your hands to help back up. It builds strong hamstrings.",
   "instructions": [
     "Kneel with your ankles anchored under something stable.",
@@ -19,5 +20,21 @@
     "Push off lightly and use your hamstrings to return.",
     "Keep your hips extended."
   ],
+  "muscleMap": {
+    "primaries": [
+      "hamstring"
+    ],
+    "secondaries": [
+      "calves",
+      "gluteal",
+      "lower-back"
+    ],
+    "weights": {
+      "hamstring": 1,
+      "calves": 0.4,
+      "gluteal": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

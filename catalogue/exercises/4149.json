@@ -19,5 +19,17 @@
     "Squeeze your chest to bring the dumbbells back together above you.",
     "Move slowly and keep your wrists stacked over your elbows."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

@@ -1,6 +1,6 @@
 {
   "id": "3184",
-  "name": "barbell squat (with hanging band technique)",
+  "name": "barbell squat hang-bands",
   "bodyPart": "upper legs",
   "equipment": "barbell",
   "target": "quads",
@@ -20,5 +20,31 @@
     "Drive up through your feet.",
     "Use a lighter load and move slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

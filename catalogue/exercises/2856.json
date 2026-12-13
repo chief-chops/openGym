@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "A balance and rolling move with the legs open in a V shape.",
   "instructions": [
     "Sit and hold your ankles with your legs in a V.",

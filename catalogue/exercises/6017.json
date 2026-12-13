@@ -10,6 +10,7 @@
     "quadriceps"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A step back with a downward arm pull that fires up the lats and legs.",
   "instructions": [
     "Stand tall with your arms overhead.",
@@ -18,6 +19,26 @@
     "Return your arms and foot to start.",
     "Alternate legs at a steady pace."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "femaleVariant": "5766",
   "textSource": "opengym"
 }

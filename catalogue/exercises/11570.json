@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Standing, you extend one leg behind you against band tension to work the glutes.",
   "instructions": [
     "Loop the band around your ankles or secure it low, and stand tall.",
@@ -19,5 +20,19 @@
     "Squeeze the glute at the end.",
     "Return slowly, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.4,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

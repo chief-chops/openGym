@@ -10,6 +10,7 @@
     "hip flexors"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "Hold a forearm plank and jump your feet apart and together. It trains the core while raising your heart rate.",
   "instructions": [
     "Get into a forearm plank with your elbows under your shoulders.",
@@ -18,5 +19,23 @@
     "Jump them back together.",
     "Keep your hips level and continue for 20-40 seconds."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -1,6 +1,6 @@
 {
   "id": "4193",
-  "name": "cable half kneeling pallof press",
+  "name": "cable kneeling pallof press",
   "bodyPart": "waist",
   "equipment": "cable",
   "target": "abs",
@@ -19,6 +19,22 @@
     "Bring it back.",
     "Switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "front-delts",
+      "rear-delts"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "front-delts": 0.4,
+      "rear-delts": 0.4
+    }
+  },
   "femaleVariant": "10441",
   "textSource": "opengym"
 }

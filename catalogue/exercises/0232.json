@@ -9,6 +9,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "mergedInto": "0198",
   "description": "A standing rope pulldown from a high pulley, pulling toward the thighs. It trains the arms and the lats.",
   "instructions": [
     "Attach a rope to the cable machine at the highest setting.",
@@ -19,5 +20,25 @@
     "Pause for a moment at the bottom, then slowly release the rope back up.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

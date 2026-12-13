@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A quick footwork drill that builds agility and coordination with fast, light steps.",
   "instructions": [
     "Stand in an athletic stance with knees slightly bent.",

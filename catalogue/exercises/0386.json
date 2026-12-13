@@ -9,6 +9,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "mergedInto": "2487",
   "description": "A reverse fly with a rotation of the arms at the top. It works the rear shoulders, rotator cuff and upper back.",
   "instructions": [
     "Stand with your feet shoulder-width apart and hold a dumbbell in each hand, palms facing inwards.",
@@ -18,5 +19,19 @@
     "Slowly lower your arms back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "exercisedb"
 }

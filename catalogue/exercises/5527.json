@@ -10,6 +10,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "mergedInto": "0602",
   "description": "Machine rear-delt fly where you lean forward and sweep your arms back.",
   "instructions": [
     "Sit on the machine with your chest on the pad and grip the handles.",
@@ -18,5 +19,19 @@
     "Pause, then return slowly.",
     "Do not shrug."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

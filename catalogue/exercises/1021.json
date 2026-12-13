@@ -10,6 +10,7 @@
     "glutes"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Raise a leg forward against a band loop. It targets the hip flexors and front thigh.",
   "instructions": [
     "Loop a band around your ankles or one ankle and anchor it.",
@@ -18,5 +19,16 @@
     "Lower slowly.",
     "Complete reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -11,6 +11,7 @@
     "side delts"
   ],
   "category": "strength",
+  "mergedInto": "4577",
   "description": "A kneeling one-arm press where the opposite knee is down, adding core and hip stability to the shoulder work.",
   "instructions": [
     "Kneel on one knee and hold a dumbbell at shoulder height in the hand opposite the raised knee.",
@@ -19,5 +20,25 @@
     "Lower under control to your shoulder.",
     "Finish the reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "opengym"
 }

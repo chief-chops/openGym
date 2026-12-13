@@ -11,6 +11,7 @@
     "feet"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "Skipping rope with a jump on each turn. It builds stamina, coordination and calf strength.",
   "instructions": [
     "Hold the rope handles at hip height with elbows near your sides.",
@@ -19,5 +20,21 @@
     "Land softly on the balls of your feet.",
     "Keep a steady rhythm for 30-60 seconds, rest, and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

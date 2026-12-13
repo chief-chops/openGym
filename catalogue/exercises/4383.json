@@ -11,6 +11,7 @@
     "quadriceps"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "An explosive rotational throw that starts with a step behind. It builds power through the hips and trunk.",
   "instructions": [
     "Stand sideways to a wall, holding a medicine ball at hip height.",

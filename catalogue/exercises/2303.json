@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A straight forward kick aimed low with the toes or the instep, practising speed and hip flexor power.",
   "instructions": [
     "Stand in a fighting stance with your hands up.",

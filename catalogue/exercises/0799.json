@@ -10,6 +10,7 @@
     "obliques"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "A step up where you cross a knee or foot over your body. It raises your heart rate and works the legs and trunk.",
   "instructions": [
     "Stand facing a sturdy step or box.",
@@ -18,5 +19,21 @@
     "Keep your chest tall and core tight.",
     "Alternate sides at a steady pace."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

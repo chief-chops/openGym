@@ -9,6 +9,7 @@
     "upper chest"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A chest fly with the band at mid-chest height. It works the pecs through a sweeping motion.",
   "instructions": [
     "Anchor the band at chest height and stand facing away.",
@@ -17,5 +18,17 @@
     "Squeeze your pecs.",
     "Return slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

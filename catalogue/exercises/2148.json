@@ -1,6 +1,6 @@
 {
   "id": "2148",
-  "name": "lever single leg hip thrust",
+  "name": "machine single leg hip thrust",
   "bodyPart": "upper legs",
   "equipment": "leverage machine",
   "machineKind": "hip-thrust",
@@ -19,5 +19,21 @@
     "Squeeze your glute at the top, keeping your hips level.",
     "Lower with control, finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

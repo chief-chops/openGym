@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0175",
   "description": "A kneeling cable crunch that loads the abs. You curl your spine to bring your elbows toward your knees.",
   "instructions": [
     "Kneel under a high pulley and hold the rope beside your head.",
@@ -18,5 +19,17 @@
     "Squeeze your abs at the bottom.",
     "Return slowly to the upright start."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

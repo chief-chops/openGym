@@ -1,6 +1,6 @@
 {
   "id": "3871",
-  "name": "barbell front chest squat with resistance band",
+  "name": "barbell front squat resistance band",
   "bodyPart": "upper legs",
   "equipment": "barbell",
   "target": "quads",
@@ -20,5 +20,31 @@
     "Drive up through your heels against the band tension.",
     "Keep your chest tall throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "abs",
+      "hamstring",
+      "lower-back",
+      "obliques",
+      "upper-back",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "abs": 0.3,
+      "hamstring": 0.3,
+      "lower-back": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.3,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

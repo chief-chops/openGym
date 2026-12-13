@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A clean followed by an overhead press with one kettlebell. It links hip power with shoulder strength.",
   "instructions": [
     "Hinge and swing the kettlebell back, then clean it to your shoulder.",
@@ -19,5 +20,41 @@
     "Lock out your elbow with your biceps near your ear.",
     "Lower it to your shoulder, then to the floor. Switch arms after your set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts",
+      "gluteal",
+      "hamstring",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "trapezius",
+      "triceps",
+      "lower-back",
+      "abs",
+      "adductors",
+      "side-delts",
+      "upper-back",
+      "calves",
+      "forearm",
+      "obliques"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "gluteal": 1,
+      "hamstring": 1,
+      "quadriceps": 1,
+      "trapezius": 0.7,
+      "triceps": 0.7,
+      "lower-back": 0.6,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "side-delts": 0.4,
+      "upper-back": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

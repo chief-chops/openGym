@@ -9,6 +9,7 @@
     "ankles"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A seated one-leg calf raise that mainly hits the soleus using only your body weight.",
   "instructions": [
     "Sit on a chair with one foot flat on the floor, knee bent to 90 degrees.",
@@ -17,5 +18,14 @@
     "Pause at the top, then lower slowly.",
     "Complete your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

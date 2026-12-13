@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A lying leg raise with a hip twist. Works the abs and obliques.",
   "instructions": [
     "Lie flat on your back with your legs extended and your arms by your sides.",
@@ -18,6 +19,20 @@
     "Repeat the movement, this time twisting your hips to the other side.",
     "Continue alternating sides for the desired number of repetitions."
   ],
-  "textSource": "exercisedb",
-  "maleVariant": "2802"
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1,
+      "obliques": 0.4
+    }
+  },
+  "maleVariant": "2802",
+  "textSource": "exercisedb"
 }

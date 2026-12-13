@@ -11,6 +11,7 @@
     "rhomboids"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lie face down and raise your arms into a Y shape. It strengthens the lower traps and shoulder stabilizers.",
   "instructions": [
     "Lie face down with your arms extended overhead in a Y.",
@@ -19,5 +20,21 @@
     "Hold briefly at the top.",
     "Lower with control and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts",
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "side-delts": 1,
+      "trapezius": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

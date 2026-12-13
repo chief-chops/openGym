@@ -1,6 +1,6 @@
 {
   "id": "11764",
-  "name": "cable standing single arm supinated grip chest press",
+  "name": "cable standing single arm neutral grip chest press",
   "bodyPart": "chest",
   "equipment": "cable",
   "target": "pectorals",
@@ -19,5 +19,21 @@
     "Keep your torso still and resist twisting.",
     "Return slowly and switch arms after your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -8,6 +8,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "0423",
   "description": "With one arm supported on a bench, you extend the other arm to work the back of the upper arm. A strict triceps isolation move.",
   "instructions": [
     "Sit on a bench with your back straight and feet flat on the ground.",
@@ -17,6 +18,15 @@
     "Extend your arm back up to the starting position, fully straightening your elbow.",
     "Repeat for the desired number of repetitions, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "2601",
   "textSource": "exercisedb"
 }

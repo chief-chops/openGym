@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "strength",
+  "mergedInto": "0098",
   "description": "A side split squat with the bar on your back, sinking toward one leg. Works the quads and adductors.",
   "instructions": [
     "Stand with your feet wider than shoulder-width apart, toes pointing slightly outwards.",
@@ -20,5 +21,31 @@
     "Repeat on the other side, stepping out with your left foot.",
     "Continue alternating sides for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

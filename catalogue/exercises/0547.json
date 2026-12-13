@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0426",
   "description": "You press one kettlebell up while the other lowers, like a seesaw. Works the shoulders and triceps with a steady rhythm.",
   "instructions": [
     "Stand with your feet shoulder-width apart, holding a kettlebell in each hand at shoulder height.",
@@ -17,5 +18,25 @@
     "Continue alternating the pressing motion, creating a seesaw-like movement.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -1,6 +1,6 @@
 {
   "id": "5261",
-  "name": "dumbbell incline shoulders press",
+  "name": "dumbbell incline shoulder press",
   "bodyPart": "shoulders",
   "equipment": "dumbbell",
   "target": "front delts",
@@ -17,6 +17,26 @@
     "Lower slowly to shoulder level.",
     "Keep your back against the pad."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "femaleVariant": "11438",
   "textSource": "opengym"
 }

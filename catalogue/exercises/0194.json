@@ -1,6 +1,6 @@
 {
   "id": "0194",
-  "name": "cable overhead triceps extension (rope attachment)",
+  "name": "cable overhead triceps extension rope attachment",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "triceps",
@@ -18,6 +18,15 @@
     "Pause for a moment, then extend your arms back up to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "2248",
   "textSource": "exercisedb"
 }

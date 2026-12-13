@@ -1,6 +1,6 @@
 {
   "id": "0540",
-  "name": "kettlebell one arm push press",
+  "name": "kettlebell single arm push press",
   "bodyPart": "shoulders",
   "equipment": "kettlebell",
   "target": "front delts",
@@ -18,5 +18,21 @@
     "Lower the kettlebell back to the starting position by bending your knees and bringing the kettlebell back to your shoulder.",
     "Repeat for the desired number of repetitions, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts",
+      "triceps"
+    ],
+    "secondaries": [
+      "side-delts",
+      "abs"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 1,
+      "side-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

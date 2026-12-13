@@ -1,6 +1,6 @@
 {
   "id": "0727",
-  "name": "single leg calf raise (on a dumbbell)",
+  "name": "single leg calf raise on a dumbbell",
   "bodyPart": "lower legs",
   "equipment": "dumbbell",
   "target": "calves",
@@ -17,5 +17,14 @@
     "Rise as high as you can onto the ball of your foot.",
     "Lower slowly, finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "exercisedb"
 }

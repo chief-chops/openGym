@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A pull-up with a staggered, side-on grip that you pull to alternating sides of the bar. It builds lats, arms and grip.",
   "instructions": [
     "Grab the bar with one hand in front of the other, palms facing each other, and hang with arms straight.",
@@ -19,6 +20,28 @@
     "Lower under control to a full hang.",
     "Switch which side your head passes on each rep, or each set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "femaleVariant": "5270",
   "textSource": "opengym"
 }

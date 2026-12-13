@@ -12,6 +12,7 @@
     "side delts"
   ],
   "category": "strength",
+  "mergedInto": "0405",
   "description": "An overhead press on a stability ball. The unstable seat makes your core work along with the shoulders.",
   "instructions": [
     "Sit on a stability ball with your feet wide and a dumbbell in each hand at shoulder height.",
@@ -20,5 +21,23 @@
     "Lower them back to shoulder height with control.",
     "Keep your ribs down and avoid leaning back."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "opengym"
 }

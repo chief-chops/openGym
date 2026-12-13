@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A glute bridge with a band around the knees, pressing out to light up the side glutes.",
   "instructions": [
     "Lie on your back with your knees bent and the band just above your knees.",
@@ -19,5 +20,21 @@
     "Lower your hips slowly.",
     "Repeat for the planned reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

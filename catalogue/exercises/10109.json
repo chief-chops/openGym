@@ -11,6 +11,7 @@
     "quadriceps"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A backward throw of a medicine ball over the head from a squat. It builds hip and back power.",
   "instructions": [
     "Stand holding a medicine ball in front of your thighs.",

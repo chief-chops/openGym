@@ -9,6 +9,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "mergedInto": "0210",
   "description": "An overhand wrist curl on a low cable that works the top of your forearms with constant tension.",
   "instructions": [
     "Face a low cable and grab the handle with an overhand grip.",
@@ -17,5 +18,14 @@
     "Hold for a second.",
     "Lower under control and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "1760",
   "description": "A simple squat holding a dumbbell in each hand. It is a solid all-round leg builder that is easy to load.",
   "instructions": [
     "Stand with feet shoulder-width apart, holding a dumbbell in each hand at your sides.",
@@ -19,5 +20,31 @@
     "Keep your chest up and your heels planted.",
     "Press through your feet to stand back up."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

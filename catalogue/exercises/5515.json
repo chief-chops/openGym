@@ -9,6 +9,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Sit-up on a decline bench that increases the range and load on the abs.",
   "instructions": [
     "Hook your feet under the pads on a decline bench and lie back.",
@@ -17,5 +18,16 @@
     "Lower back slowly without dropping.",
     "Keep your neck relaxed."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

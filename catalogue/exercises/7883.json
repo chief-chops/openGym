@@ -21,5 +21,37 @@
     "Lower the bar under control.",
     "Repeat for the planned reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back",
+      "abs",
+      "adductors",
+      "quadriceps",
+      "calves",
+      "forearm",
+      "lats",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "trapezius": 0.7,
+      "upper-back": 0.5,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "quadriceps": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "lats": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

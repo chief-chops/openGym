@@ -1,6 +1,6 @@
 {
   "id": "1227",
-  "name": "cable standing one arm triceps pushdown (overhand grip)",
+  "name": "cable single arm triceps pushdown",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "triceps",
@@ -17,5 +17,14 @@
     "Squeeze your triceps, then let the handle rise slowly.",
     "Finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

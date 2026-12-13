@@ -1,6 +1,6 @@
 {
   "id": "6799",
-  "name": "dumbbell lying oblique v up",
+  "name": "dumbbell lying oblique v-up",
   "bodyPart": "waist",
   "equipment": "dumbbell",
   "target": "obliques",
@@ -17,5 +17,16 @@
     "Lower back down slowly.",
     "Alternate sides each rep."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

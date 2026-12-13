@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Move the EZ bar in an arc with a twist. It trains the obliques.",
   "instructions": [
     "Stand holding the EZ bar in front of you.",
@@ -18,5 +19,19 @@
     "Alternate sides.",
     "Move with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

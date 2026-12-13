@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A push-up variation performed with the hands on dumbbells in a reverse hand position. It focuses on the triceps.",
   "instructions": [
     "Place two dumbbells on the floor and grip them.",
@@ -19,5 +20,23 @@
     "Press back up to the start.",
     "Keep your body in a straight line."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

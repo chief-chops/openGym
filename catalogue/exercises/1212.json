@@ -11,6 +11,7 @@
     "obliques"
   ],
   "category": "strength",
+  "mergedInto": "5090",
   "description": "A standing cable row where you turn your torso as you pull. It works the back with some added core rotation.",
   "instructions": [
     "Set a cable at mid height and stand facing it, holding the handle with one hand.",
@@ -19,5 +20,27 @@
     "Squeeze your shoulder blade at the end.",
     "Return slowly, finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

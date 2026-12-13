@@ -8,6 +8,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A one-arm seated dumbbell curl on an exercise ball. It trains the biceps and your balance.",
   "instructions": [
     "Sit on an exercise ball with your feet flat on the ground and your back straight.",
@@ -16,5 +17,19 @@
     "Pause for a moment at the top, then slowly lower the dumbbell back to the starting position.",
     "Repeat for the desired number of repetitions, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

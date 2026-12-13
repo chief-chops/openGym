@@ -9,6 +9,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "mergedInto": "0341",
   "description": "A rear delt raise performed lying face down on the floor. Targets the rear shoulders and upper back.",
   "instructions": [
     "Lie face down on the floor with a dumbbell in each hand, palms facing each other.",
@@ -17,5 +18,19 @@
     "Pause for a moment at the top, then slowly lower your arms back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -9,6 +9,7 @@
     "glutes"
   ],
   "category": "strength",
+  "mergedInto": "0400",
   "description": "A one-leg seated calf raise with a dumbbell held with your palm up. It works the soleus under the calf one side at a time.",
   "instructions": [
     "Sit on a bench or chair with your back straight and your feet flat on the ground.",
@@ -18,5 +19,14 @@
     "Pause for a moment at the top, then slowly lower your heel back down.",
     "Repeat for the desired number of repetitions, then switch legs and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "exercisedb"
 }

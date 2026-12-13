@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A single-arm dumbbell press lying with your upper back on a stability ball. Balance and core control are part of every rep.",
   "instructions": [
     "Sit on a stability ball with a dumbbell, then walk your feet forward until your upper back rests on the ball.",
@@ -18,5 +19,21 @@
     "Press it straight up until your arm is extended.",
     "Lower slowly, finish the reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

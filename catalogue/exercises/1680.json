@@ -8,6 +8,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0422",
   "description": "A standing one-arm curl with your chest over an incline bench. It isolates the biceps.",
   "instructions": [
     "Stand with your feet shoulder-width apart, holding a dumbbell in one hand.",
@@ -16,5 +17,19 @@
     "Pause for a moment at the top, then slowly lower the dumbbell back to the starting position.",
     "Repeat for the desired number of repetitions, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Swings the legs up behind you against a band to train the glutes and the muscles along the lower back.",
   "instructions": [
     "Lie face down over a bench or box with a band anchored near your feet.",
@@ -19,5 +20,19 @@
     "Lower the legs slowly.",
     "Repeat for the planned reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "lower-back",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "lower-back": 0.8,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

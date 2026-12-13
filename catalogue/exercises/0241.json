@@ -1,6 +1,6 @@
 {
   "id": "0241",
-  "name": "cable triceps pushdown (v-bar)",
+  "name": "cable triceps pushdown v-bar",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "triceps",
@@ -19,5 +19,14 @@
     "Inhale as you slowly return the v-bar to the starting position, maintaining control.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "exercisedb"
 }

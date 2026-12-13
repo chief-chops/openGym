@@ -9,6 +9,7 @@
     "upper back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Rotates the arm outward against band tension to strengthen the small muscles that stabilise the shoulder.",
   "instructions": [
     "Anchor a band at elbow height and stand sideways to it.",
@@ -18,5 +19,17 @@
     "Return slowly to the start.",
     "Finish the reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

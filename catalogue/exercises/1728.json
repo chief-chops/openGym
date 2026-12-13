@@ -8,6 +8,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "0860",
   "description": "A two-arm triceps kickback with cables. It gives constant tension to the triceps.",
   "instructions": [
     "Stand with your feet shoulder-width apart and knees slightly bent.",
@@ -16,6 +17,15 @@
     "Pause for a moment, then slowly return to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "3070",
   "textSource": "exercisedb"
 }

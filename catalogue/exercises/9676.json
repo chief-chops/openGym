@@ -10,6 +10,7 @@
     "glutes"
   ],
   "category": "strength",
+  "mergedInto": "0586",
   "description": "The classic lying leg curl on a machine, isolating the hamstrings.",
   "instructions": [
     "Lie face down on the machine with the pad above your heels.",
@@ -18,5 +19,21 @@
     "Squeeze at the top.",
     "Lower slowly back to the start."
   ],
+  "muscleMap": {
+    "primaries": [
+      "hamstring"
+    ],
+    "secondaries": [
+      "calves",
+      "gluteal",
+      "lower-back"
+    ],
+    "weights": {
+      "hamstring": 1,
+      "calves": 0.4,
+      "gluteal": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

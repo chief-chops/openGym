@@ -16,6 +16,15 @@
     "Pause, then let them tilt down as far as is comfortable.",
     "Move only at the wrists."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "femaleVariant": "2628",
   "textSource": "exercisedb"
 }

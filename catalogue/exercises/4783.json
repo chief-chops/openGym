@@ -11,6 +11,7 @@
     "forearms"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A seated pull-up with your feet raised on a bench, which increases the load. It builds the back and arms.",
   "instructions": [
     "Place your feet on a bench and sit under a bar.",
@@ -19,5 +20,27 @@
     "Squeeze your shoulder blades at the top.",
     "Lower slowly to straight arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

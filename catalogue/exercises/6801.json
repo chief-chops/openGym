@@ -11,6 +11,7 @@
     "lower abs"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated overhead press combined with in and out leg movements. It works the shoulders and the lower abs together.",
   "instructions": [
     "Sit on the floor leaning back slightly, dumbbells at your shoulders.",
@@ -19,5 +20,16 @@
     "Lower the dumbbells to your shoulders.",
     "Repeat, keeping your back long and core braced."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

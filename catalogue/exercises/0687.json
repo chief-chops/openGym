@@ -18,6 +18,20 @@
     "Pause for a moment, then twist your torso to the left, bringing your hands or weight towards the left side of your body.",
     "Continue alternating sides for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "femaleVariant": "2538",
   "textSource": "exercisedb"
 }

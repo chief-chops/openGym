@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A straight-leg raise forward while standing with a band. It works the hip flexors and quads.",
   "instructions": [
     "Loop the band around your ankle and anchor it behind you.",
@@ -17,5 +18,16 @@
     "Lower slowly.",
     "Finish reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "mergedInto": "0204",
   "description": "Hinged forward at about 45 degrees, you pull the cable handles apart in a wide arc. It targets the rear shoulders and upper back.",
   "instructions": [
     "Set two cable handles at a low or mid height and grab them crossed over.",
@@ -18,5 +19,19 @@
     "Squeeze your shoulder blades gently at the end.",
     "Return slowly and keep your torso still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

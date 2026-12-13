@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "mergedInto": "4742",
   "description": "A glute-focused bridge with the upper back on a bench, lifting the hips to build strong glutes.",
   "instructions": [
     "Sit on the floor with your upper back against a bench and knees bent.",
@@ -17,6 +18,22 @@
     "Squeeze your glutes at the top.",
     "Lower slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "femaleVariant": "2145",
   "textSource": "opengym"
 }

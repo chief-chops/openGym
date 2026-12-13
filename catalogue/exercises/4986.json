@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "strength",
+  "mergedInto": "0431",
   "description": "Step up onto a bench or box holding dumbbells. It trains your legs and glutes one side at a time.",
   "instructions": [
     "Hold a dumbbell in each hand and stand facing a sturdy bench.",
@@ -18,5 +19,21 @@
     "Lower your trailing foot back down under control.",
     "Finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

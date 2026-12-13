@@ -9,6 +9,7 @@
     "upper back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A one-arm band move that pulls the arm out and back to the side. It works the shoulder and the muscles behind it.",
   "instructions": [
     "Anchor the band at about waist height and stand sideways to it.",
@@ -18,5 +19,19 @@
     "Return slowly to the start without letting the band snap.",
     "Complete all reps, then turn around and switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "upper chest"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A floor chest press using a resistance band. It trains the chest and triceps with tension that increases at the top.",
   "instructions": [
     "Lie on your back with the band under your upper back and a handle in each hand.",
@@ -18,5 +19,21 @@
     "Squeeze your chest.",
     "Lower slowly back to the start."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

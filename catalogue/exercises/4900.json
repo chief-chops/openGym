@@ -9,6 +9,7 @@
     "ankles"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A seated calf raise with the balls of the feet on a raised surface for a deeper stretch. It targets the lower calf muscle.",
   "instructions": [
     "Sit on a bench with the balls of your feet on a raised step.",
@@ -18,5 +19,14 @@
     "Pause briefly at the top.",
     "Lower slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

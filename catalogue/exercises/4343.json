@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0423",
   "description": "A single-arm overhead extension with a dumbbell. It isolates the triceps and builds arm strength.",
   "instructions": [
     "Hold a dumbbell in one hand and press it overhead.",
@@ -17,5 +18,14 @@
     "Extend the elbow to press the weight back up.",
     "Finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

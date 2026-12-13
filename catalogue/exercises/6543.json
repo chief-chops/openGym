@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0162",
   "description": "A front raise using a rope on a low cable. The cable keeps tension on the front shoulder through the whole lift.",
   "instructions": [
     "Attach a rope to a low pulley and face away from the machine.",
@@ -18,5 +19,25 @@
     "Lower slowly without letting the stack rest.",
     "Keep your torso still, no swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "side-delts",
+      "chest",
+      "trapezius",
+      "biceps",
+      "rear-delts"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "side-delts": 0.4,
+      "chest": 0.3,
+      "trapezius": 0.3,
+      "biceps": 0.2,
+      "rear-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0592",
   "description": "A preacher curl on a lever machine, version 2. The pad locks your upper arms in place so the biceps do the work.",
   "instructions": [
     "Adjust the seat height and position yourself on the machine with your upper arms resting on the pad and your chest against the support.",
@@ -23,8 +24,14 @@
       "biceps"
     ],
     "secondaries": [
-      "forearm"
-    ]
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
   },
   "femaleVariant": "2819",
   "textSource": "exercisedb"

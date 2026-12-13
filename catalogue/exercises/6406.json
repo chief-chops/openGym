@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0070",
   "description": "Curling an EZ bar over a preacher pad, which keeps your upper arms still so your biceps do the work.",
   "instructions": [
     "Sit at a preacher bench with your upper arms resting on the pad.",
@@ -17,5 +18,19 @@
     "Squeeze your biceps at the top.",
     "Lower slowly until your arms are almost straight and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

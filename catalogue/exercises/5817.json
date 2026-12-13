@@ -1,6 +1,6 @@
 {
   "id": "5817",
-  "name": "dumbbell side lying external rotation (on a bench)",
+  "name": "dumbbell side lying external shoulder rotation on a bench",
   "bodyPart": "shoulders",
   "equipment": "dumbbell",
   "target": "rear delts",
@@ -16,5 +16,17 @@
     "Pause at the top.",
     "Lower slowly and switch sides after your set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

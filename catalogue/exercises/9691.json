@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "mergedInto": "9690",
   "description": "A bodyweight squat with your heels raised. It shifts the work to the quads and allows a deeper position.",
   "instructions": [
     "Place your heels on a low plate or wedge.",
@@ -18,5 +19,31 @@
     "Keep your knees tracking over your toes.",
     "Press up to stand and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "abs",
+      "hamstring",
+      "lower-back",
+      "obliques",
+      "upper-back",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "abs": 0.3,
+      "hamstring": 0.3,
+      "lower-back": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.3,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

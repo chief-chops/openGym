@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A single-arm cable fly done in a braced, staggered stance, working the chest and keeping the trunk steady.",
   "instructions": [
     "Set a cable at chest height and stand with a staggered stance.",
@@ -19,5 +20,17 @@
     "Return slowly to the start.",
     "Finish reps and switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

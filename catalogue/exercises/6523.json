@@ -11,6 +11,7 @@
     "calves"
   ],
   "category": "strength",
+  "mergedInto": "5516",
   "description": "A hack squat on a linear lever machine that loads your thighs and glutes along a fixed path.",
   "instructions": [
     "Stand on the platform with your back against the pad and shoulders under the supports.",
@@ -21,20 +22,26 @@
   ],
   "muscleMap": {
     "primaries": [
-      "quadriceps",
       "gluteal",
-      "adductors"
+      "quadriceps"
     ],
     "secondaries": [
+      "adductors",
       "hamstring",
-      "calves"
+      "calves",
+      "lower-back",
+      "obliques",
+      "abs"
     ],
     "weights": {
-      "quadriceps": 1,
       "gluteal": 1,
-      "adductors": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
       "hamstring": 0.4,
-      "calves": 0
+      "calves": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2,
+      "abs": 0.1
     }
   },
   "textSource": "opengym"

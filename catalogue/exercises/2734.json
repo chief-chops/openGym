@@ -13,6 +13,7 @@
   ],
   "category": "strength",
   "track": "distance",
+  "hidden": true,
   "description": "Walking while carrying a heavy loaded bar at your sides. Builds grip strength, upper back and trunk stability.",
   "instructions": [
     "Stand inside the loaded bar and grip the handle, then lift it to hang at your sides.",
@@ -20,5 +21,23 @@
     "Walk forward with short, quick steps for a set distance.",
     "Stop, lower the weights to the floor with a flat back, and rest."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm",
+      "trapezius"
+    ],
+    "secondaries": [
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "forearm": 1,
+      "trapezius": 1,
+      "abs": 0.4,
+      "obliques": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

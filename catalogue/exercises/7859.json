@@ -11,6 +11,7 @@
     "hip flexors"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A plank with fast, powerful movements from the hands or feet. It builds core strength and shoulder stability.",
   "instructions": [
     "Start in a high plank, hands under shoulders.",
@@ -19,5 +20,23 @@
     "Keep your hips level and avoid sagging.",
     "Rest when your form slips."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

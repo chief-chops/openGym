@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Self-massage with a foam roller to ease tightness in the glutes. Good before training or on rest days to loosen up.",
   "instructions": [
     "Lie on your back with the roller under one glute.",
@@ -18,6 +19,20 @@
     "Keep your core braced and avoid rolling over joints or bone.",
     "Roll for 30-60 seconds, then switch sides if needed."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "femaleVariant": "5429",
   "textSource": "opengym"
 }

@@ -8,6 +8,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A side-lying clam-style move with a band around the knees that fires up the outer hip and glute muscles.",
   "instructions": [
     "Lie on your side with knees bent and a loop band around your thighs just above the knees.",
@@ -17,6 +18,15 @@
     "Lower slowly and repeat, then switch sides.",
     "Keep your pelvis still so the movement comes from the hip."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [],
+    "weights": {
+      "gluteal": 1
+    }
+  },
   "femaleVariant": "3022",
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "upper back"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Passing a stick overhead and around the body. It opens up the shoulders.",
   "instructions": [
     "Hold a stick with a wide grip in front of your thighs.",
@@ -18,5 +19,17 @@
     "Return along the same path.",
     "Narrow your grip over time."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

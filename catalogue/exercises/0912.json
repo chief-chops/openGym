@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A lying leg raise against a band. It works the hip muscles.",
   "instructions": [
     "Lie on your back with the band around your legs.",
@@ -17,5 +18,16 @@
     "Lower slowly.",
     "Alternate sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

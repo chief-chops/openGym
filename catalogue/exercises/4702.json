@@ -10,6 +10,7 @@
     "hamstrings"
   ],
   "category": "calisthenics",
+  "mergedInto": "3454",
   "description": "A face-down lift of opposite arm and leg to strengthen the lower back and glutes.",
   "instructions": [
     "Lie face down with arms extended in front.",
@@ -18,5 +19,19 @@
     "Lower and switch to the other side.",
     "Keep your neck neutral and move with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lower-back"
+    ],
+    "secondaries": [
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lower-back": 1,
+      "gluteal": 0.6,
+      "hamstring": 0.6
+    }
+  },
   "textSource": "opengym"
 }

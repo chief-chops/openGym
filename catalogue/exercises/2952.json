@@ -11,6 +11,7 @@
     "quadriceps"
   ],
   "category": "strength",
+  "mergedInto": "1183",
   "description": "A kneeling glute kick using a Smith machine with a partner helping. It works the glutes with a steady guided path.",
   "instructions": [
     "Get on all fours and place the sole of one foot on the Smith bar, with your partner steadying you if needed.",
@@ -19,5 +20,23 @@
     "Squeeze your glute at the top.",
     "Lower slowly, finish the reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

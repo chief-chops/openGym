@@ -1,6 +1,6 @@
 {
   "id": "2925",
-  "name": "dumbbell single leg step up",
+  "name": "dumbbell single leg step-up",
   "bodyPart": "upper legs",
   "equipment": "dumbbell",
   "target": "glutes",
@@ -19,5 +19,21 @@
     "Lower back down under control without bouncing off the floor foot.",
     "Finish the reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

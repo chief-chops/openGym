@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0431",
   "description": "A step-up with a kettlebell, held in a different position, to train the quads and glutes unilaterally.",
   "instructions": [
     "Stand facing a bench or box holding a kettlebell.",
@@ -19,5 +20,21 @@
     "Lower back down slowly.",
     "Finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

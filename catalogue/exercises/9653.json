@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A dynamic standing twist where your arms swing with the rotation. It loosens up the spine and obliques.",
   "instructions": [
     "Stand with feet shoulder-width apart and arms relaxed.",
@@ -18,5 +19,19 @@
     "Rotate smoothly to the other side.",
     "Continue at an easy rhythm for 30 seconds."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

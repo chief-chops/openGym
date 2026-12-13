@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A biceps curl using a power sled as the resistance. Adds a unique load for arm strength.",
   "instructions": [
     "Stand facing the sled and grip the handle or strap with an underhand grip.",
@@ -18,5 +19,19 @@
     "Squeeze your biceps at the top.",
     "Lower slowly and keep your torso still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

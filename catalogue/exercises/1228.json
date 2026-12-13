@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0294",
   "description": "A standing dumbbell curl with the elbows turned slightly out to emphasise the inner head of the biceps.",
   "instructions": [
     "Stand tall with a dumbbell in each hand, elbows slightly out from your sides.",
@@ -17,5 +18,19 @@
     "Lower them slowly to the start.",
     "Keep your upper arms still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

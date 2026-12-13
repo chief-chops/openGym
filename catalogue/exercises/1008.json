@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A step-up with a band around the thighs. It trains the glutes and quads.",
   "instructions": [
     "Place a band around your thighs, just above your knees.",
@@ -20,5 +21,21 @@
     "Repeat with your left foot stepping up onto the platform.",
     "Continue alternating legs for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

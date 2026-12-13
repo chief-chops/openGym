@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A glute bridge with the heels on towels, sliding the feet in and out. It strongly works the hamstrings and glutes.",
   "instructions": [
     "Lie on your back with your heels on towels on a smooth floor.",
@@ -19,5 +20,21 @@
     "Keep your hips high throughout.",
     "Lower your hips to finish the set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "hamstring"
+    ],
+    "secondaries": [
+      "calves",
+      "gluteal",
+      "lower-back"
+    ],
+    "weights": {
+      "hamstring": 1,
+      "calves": 0.4,
+      "gluteal": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

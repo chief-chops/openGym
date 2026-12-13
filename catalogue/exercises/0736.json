@@ -9,6 +9,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "The classic sit up, curling your torso from the floor to upright. It builds strength in the abs and hip flexors.",
   "instructions": [
     "Lie on your back with knees bent and feet flat.",
@@ -17,5 +18,16 @@
     "Lower slowly back to the floor with control.",
     "Avoid yanking on your neck; lead with your chest."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "An explosive overhead throw behind you that trains the hips and posterior chain.",
   "instructions": [
     "Stand with a medicine ball held between your legs.",

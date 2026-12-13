@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A hip raise done lying on an incline. It trains the lower abs by curling your pelvis toward your ribs.",
   "instructions": [
     "Lie back on an incline surface and hold the top with your hands.",
@@ -18,5 +19,17 @@
     "Lower your hips slowly.",
     "Avoid swinging your legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "hip-flexors"
+    ],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 0.4
+    }
+  },
   "textSource": "opengym"
 }

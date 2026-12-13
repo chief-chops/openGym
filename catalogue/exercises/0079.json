@@ -1,6 +1,6 @@
 {
   "id": "0079",
-  "name": "barbell revers wrist curl v. 2",
+  "name": "barbell wrist extension",
   "bodyPart": "lower arms",
   "equipment": "barbell",
   "target": "forearms",
@@ -18,5 +18,14 @@
     "Hold the contracted position for a brief pause, then inhale and slowly lower the barbell back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "exercisedb"
 }

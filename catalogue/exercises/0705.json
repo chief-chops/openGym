@@ -10,6 +10,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "hidden": true,
   "description": "Lying on your side, you hold your hips up off the floor on your forearm. Works the obliques and core.",
   "instructions": [
     "Lie on your side with your legs extended and stacked on top of each other.",
@@ -19,5 +20,23 @@
     "Lower your hips back down to the starting position.",
     "Repeat on the other side."
   ],
+  "muscleMap": {
+    "primaries": [
+      "obliques"
+    ],
+    "secondaries": [
+      "abs",
+      "gluteal",
+      "lower-back",
+      "front-delts"
+    ],
+    "weights": {
+      "obliques": 1,
+      "abs": 0.6,
+      "gluteal": 0.4,
+      "lower-back": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

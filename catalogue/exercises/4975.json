@@ -9,6 +9,7 @@
     "lower abs"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Raising your legs while lying on your back. It works the lower abs and the hip flexors.",
   "instructions": [
     "Lie on your back with legs straight and arms by your sides.",
@@ -18,5 +19,16 @@
     "Keep your legs as straight as you comfortably can.",
     "Breathe steadily through each rep."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

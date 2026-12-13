@@ -11,6 +11,7 @@
     "front delts"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A lying throw and catch that sends a medicine ball overhead and back. It trains explosive lat and core strength.",
   "instructions": [
     "Lie on your back with knees bent, holding a medicine ball overhead.",
@@ -20,5 +21,23 @@
     "Keep your lower back pressed to the floor.",
     "Repeat at a steady rhythm."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "lats"
+    ],
+    "secondaries": [
+      "abs",
+      "triceps",
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "lats": 1,
+      "abs": 0.4,
+      "triceps": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

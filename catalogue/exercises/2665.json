@@ -1,6 +1,6 @@
 {
   "id": "2665",
-  "name": "lever lateral wide pulldown",
+  "name": "machine wide grip pulldown",
   "bodyPart": "back",
   "equipment": "leverage machine",
   "machineKind": "lat-pulldown",
@@ -19,5 +19,25 @@
     "Squeeze the lats, then let the handles rise slowly.",
     "Avoid leaning far back or using momentum."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "rear-delts",
+      "biceps",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "rear-delts": 0.4,
+      "biceps": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

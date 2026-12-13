@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "mergedInto": "1858",
   "description": "A decline sit-up with the arms extended overhead. The long lever makes it a tougher core exercise.",
   "instructions": [
     "Lie on a decline bench with your feet secured.",
@@ -18,5 +19,16 @@
     "Lower slowly back down.",
     "Keep your arms reaching forward the whole time."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

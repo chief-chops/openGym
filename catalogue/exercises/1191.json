@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A triceps extension lying with your head off the bench edge for an extra stretch.",
   "instructions": [
     "Lie on a bench with your head just past the end, holding a weight overhead.",
@@ -17,5 +18,14 @@
     "Extend your arms to straight.",
     "Keep your elbows tucked in."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

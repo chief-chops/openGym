@@ -1,6 +1,6 @@
 {
   "id": "6964",
-  "name": "dumbbell standing t spine press",
+  "name": "dumbbell behind the neck tate press",
   "bodyPart": "back",
   "equipment": "dumbbell",
   "target": "upper back",
@@ -20,5 +20,14 @@
     "Lower to your shoulders with control.",
     "Repeat for the planned reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

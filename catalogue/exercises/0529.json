@@ -11,6 +11,7 @@
     "side delts"
   ],
   "category": "olympic",
+  "hidden": true,
   "description": "You swing two kettlebells from the floor to overhead in one motion. It builds the hips, shoulders and grip.",
   "instructions": [
     "Stand with your feet shoulder-width apart, holding a kettlebell in each hand at arm's length in front of your thighs.",
@@ -22,21 +23,41 @@
   "muscleMap": {
     "bodyPart": "full body",
     "primaries": [
-      "quadriceps",
+      "front-delts",
       "gluteal",
       "hamstring",
-      "trapezius",
-      "front-delts"
+      "quadriceps"
     ],
     "secondaries": [
-      "calves",
-      "forearm",
-      "triceps",
+      "trapezius",
       "lower-back",
       "abs",
-      "obliques",
-      "side-delts"
-    ]
+      "adductors",
+      "rear-delts",
+      "side-delts",
+      "triceps",
+      "upper-back",
+      "calves",
+      "forearm",
+      "obliques"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "gluteal": 1,
+      "hamstring": 1,
+      "quadriceps": 1,
+      "trapezius": 0.7,
+      "lower-back": 0.6,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "rear-delts": 0.4,
+      "side-delts": 0.4,
+      "triceps": 0.4,
+      "upper-back": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "obliques": 0.2
+    }
   },
   "textSource": "exercisedb"
 }

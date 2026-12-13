@@ -11,6 +11,7 @@
     "adductors"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A barbell squat focused on bracing your core hard through the lift. It builds leg strength and trunk stability.",
   "instructions": [
     "Rest a barbell on your upper back and stand with feet shoulder width apart.",
@@ -20,5 +21,31 @@
     "Drive through your feet to stand back up.",
     "Exhale at the top and reset your brace each rep."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

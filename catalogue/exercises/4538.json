@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "4326",
   "description": "A floor pullover with a kettlebell and bent knees. It stretches and works the lats and chest.",
   "instructions": [
     "Lie on your back with your knees bent and feet flat.",
@@ -18,5 +19,23 @@
     "Keep your lower back close to the floor.",
     "Pull it back over your chest and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "lats"
+    ],
+    "secondaries": [
+      "abs",
+      "triceps",
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "lats": 1,
+      "abs": 0.4,
+      "triceps": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

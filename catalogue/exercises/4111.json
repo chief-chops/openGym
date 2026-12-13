@@ -1,6 +1,6 @@
 {
   "id": "4111",
-  "name": "cable seated horizontal shrug",
+  "name": "cable seated kelso shrug",
   "bodyPart": "back",
   "equipment": "cable",
   "target": "upper back",
@@ -17,5 +17,21 @@
     "Squeeze your traps at the end.",
     "Return slowly to the start."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts",
+      "trapezius",
+      "upper-back"
+    ],
+    "secondaries": [
+      "forearm"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 1,
+      "upper-back": 1,
+      "forearm": 0.4
+    }
+  },
   "textSource": "opengym"
 }

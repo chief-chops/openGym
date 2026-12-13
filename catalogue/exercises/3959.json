@@ -10,6 +10,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Walk forward in a front plank, stepping hands and feet to challenge the core and shoulders.",
   "instructions": [
     "Start in a high plank.",
@@ -18,5 +19,23 @@
     "Keep your hips level.",
     "Walk forward a few steps, then back."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

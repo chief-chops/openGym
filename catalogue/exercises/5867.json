@@ -12,6 +12,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A bent over kettlebell row with a rotation as you pull. It trains the back and challenges the core.",
   "instructions": [
     "Hinge forward with a flat back holding a kettlebell in each hand.",
@@ -20,5 +21,31 @@
     "Lower the weight and repeat on the other side.",
     "Alternate sides for the set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm",
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2,
+      "gluteal": 0.2,
+      "hamstring": 0.2
+    }
+  },
   "textSource": "opengym"
 }

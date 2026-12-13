@@ -8,6 +8,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0868",
   "description": "A curl you perform in a squat position with a cable. The legs hold you low while the biceps curl.",
   "instructions": [
     "Attach a cable handle to the lowest setting on a cable machine.",
@@ -19,6 +20,20 @@
     "Slowly lower the cable handle back to the starting position, fully extending your arms.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "femaleVariant": "3067",
   "textSource": "exercisedb"
 }

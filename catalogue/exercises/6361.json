@@ -9,6 +9,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "mergedInto": "0079",
   "description": "Reverse wrist curls with an EZ bar, an overhand movement that trains the top of your forearms.",
   "instructions": [
     "Stand holding an EZ bar with an overhand grip, arms hanging in front.",
@@ -17,5 +18,14 @@
     "Hold briefly at the top.",
     "Lower slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A strap-based pull-up variation that builds the lats and arms, with an angled body you can adjust.",
   "instructions": [
     "Hold the handles overhead and hang with arms straight.",
@@ -19,5 +20,27 @@
     "Lower slowly to full extension.",
     "Bend your knees or lean back to make it easier."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

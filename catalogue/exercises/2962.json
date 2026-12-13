@@ -1,6 +1,6 @@
 {
   "id": "2962",
-  "name": "lever seated hammer grip shoulder press",
+  "name": "machine seated neutral grip shoulder press",
   "bodyPart": "shoulders",
   "equipment": "leverage machine",
   "machineKind": "shoulder-press",
@@ -20,5 +20,23 @@
     "Pause briefly.",
     "Lower slowly to shoulder height and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "opengym"
 }

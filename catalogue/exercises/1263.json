@@ -9,6 +9,7 @@
     "triceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A one-arm cable fly seated on an exercise ball. It trains the chest and core.",
   "instructions": [
     "Sit on an exercise ball with your feet flat on the ground and your back straight.",
@@ -18,5 +19,17 @@
     "Pause for a moment at the end of the movement, then slowly return to the starting position.",
     "Repeat for the desired number of repetitions, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "exercisedb"
 }

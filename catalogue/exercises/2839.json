@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "A curl up with a twist that trains the abs and obliques.",
   "instructions": [
     "Lie on your back with knees bent and hands behind your head.",

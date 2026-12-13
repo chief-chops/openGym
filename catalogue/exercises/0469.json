@@ -9,6 +9,7 @@
     "inner thighs"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A crunch that brings the knees and chest together. It targets the abs and the hip flexors.",
   "instructions": [
     "Lie flat on your back with your knees bent and feet flat on the ground.",
@@ -17,6 +18,18 @@
     "Pause for a moment at the top, then slowly lower your legs back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "femaleVariant": "3089",
   "textSource": "exercisedb"
 }

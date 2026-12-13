@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "1757",
   "description": "A one-legged deadlift where a wall helps you balance while the hamstrings and glutes do the work.",
   "instructions": [
     "Stand near a wall, holding a dumbbell and resting one hand on it for balance.",
@@ -18,5 +19,37 @@
     "Keep your back flat.",
     "Squeeze your glute to stand tall, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back",
+      "abs",
+      "adductors",
+      "quadriceps",
+      "calves",
+      "forearm",
+      "lats",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "trapezius": 0.7,
+      "upper-back": 0.5,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "quadriceps": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "lats": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

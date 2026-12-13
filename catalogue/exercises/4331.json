@@ -10,6 +10,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A crunch where one leg lifts as you curl up. It adds a lower-abs challenge to the basic crunch.",
   "instructions": [
     "Lie on your back with knees bent and hands behind your head.",
@@ -18,5 +19,17 @@
     "Lower slowly, then repeat.",
     "Switch legs halfway through or alternate each rep."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

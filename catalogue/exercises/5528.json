@@ -1,6 +1,6 @@
 {
   "id": "5528",
-  "name": "cable standing crossover overhead tricep extension",
+  "name": "cable crossover overhead triceps extension",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "triceps",
@@ -17,5 +17,14 @@
     "Pause, then return slowly.",
     "Keep your elbows pointing forward."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

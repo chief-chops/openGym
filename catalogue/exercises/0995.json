@@ -8,6 +8,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated hip rotation with a band for resistance, working the glutes and deep hip rotators.",
   "instructions": [
     "Sit on a bench or chair with a band looped around your knees or thighs.",
@@ -17,5 +18,14 @@
     "Bring your knees back together slowly.",
     "Keep your torso still and avoid leaning."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [],
+    "weights": {
+      "gluteal": 1
+    }
+  },
   "textSource": "opengym"
 }

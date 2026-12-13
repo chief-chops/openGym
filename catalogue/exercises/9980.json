@@ -11,6 +11,7 @@
     "triceps"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A shoulder mobility drill where a stick helps one arm lift forward and overhead. The other hand guides the movement.",
   "instructions": [
     "Stand tall holding a stick with both hands at hip level, palms down.",

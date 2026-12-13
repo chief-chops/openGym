@@ -8,6 +8,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A side-lying crunch with the arms crossed over the chest. It works the obliques along the side of the trunk.",
   "instructions": [
     "Lie on your side with knees slightly bent and arms crossed over your chest.",
@@ -17,5 +18,17 @@
     "Keep the movement small and controlled, without pulling on your neck.",
     "Complete your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A kneeling kickback with a band that isolates the glutes by pressing the bent leg up and back.",
   "instructions": [
     "Anchor the band low and loop it around one foot, then get on all fours.",
@@ -17,5 +18,23 @@
     "Squeeze your glute at the top without arching your lower back.",
     "Lower slowly, finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

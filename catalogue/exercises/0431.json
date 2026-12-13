@@ -19,6 +19,22 @@
     "Step back down with your left foot, followed by your right foot, returning to the starting position.",
     "Repeat for the desired number of repetitions, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "femaleVariant": "2221",
   "textSource": "exercisedb"
 }

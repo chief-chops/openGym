@@ -10,6 +10,7 @@
     "side delts"
   ],
   "category": "olympic",
+  "hidden": true,
   "description": "You clean a kettlebell to your shoulder, then dip and drive it overhead with one arm. A full body power move for legs, shoulders and core.",
   "instructions": [
     "Stand with your feet shoulder-width apart, holding a kettlebell in one hand with an overhand grip.",
@@ -21,21 +22,39 @@
   "muscleMap": {
     "bodyPart": "full body",
     "primaries": [
-      "quadriceps",
+      "front-delts",
       "gluteal",
       "hamstring",
-      "trapezius",
-      "front-delts",
-      "triceps"
+      "quadriceps"
     ],
     "secondaries": [
-      "calves",
-      "forearm",
+      "trapezius",
+      "triceps",
       "lower-back",
       "abs",
-      "obliques",
-      "side-delts"
-    ]
+      "adductors",
+      "side-delts",
+      "upper-back",
+      "calves",
+      "forearm",
+      "obliques"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "gluteal": 1,
+      "hamstring": 1,
+      "quadriceps": 1,
+      "trapezius": 0.7,
+      "triceps": 0.7,
+      "lower-back": 0.6,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "side-delts": 0.4,
+      "upper-back": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "obliques": 0.2
+    }
   },
   "textSource": "exercisedb"
 }

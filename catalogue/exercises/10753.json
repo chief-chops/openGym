@@ -9,6 +9,7 @@
     "quadriceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Seated knee raise against band tension. It works the hip flexors and lower abs.",
   "instructions": [
     "Sit tall on a bench or chair with a band looped around your foot and anchored low.",
@@ -18,5 +19,16 @@
     "Lower the foot slowly with control.",
     "Finish all reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

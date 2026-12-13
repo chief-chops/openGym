@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "1636",
   "description": "A seated curl at a high cable stack with your arms overhead. It stresses the biceps in a different way.",
   "instructions": [
     "Set both pulleys high with a handle on each and place a bench in the middle.",
@@ -17,6 +18,20 @@
     "Squeeze your biceps.",
     "Straighten your arms slowly back out to the sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "femaleVariant": "3065",
   "textSource": "exercisedb"
 }

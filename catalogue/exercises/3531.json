@@ -11,6 +11,7 @@
     "obliques"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "Alternating punches at a steady pace to raise the heart rate.",
   "instructions": [
     "Stand with a staggered stance and fists up.",

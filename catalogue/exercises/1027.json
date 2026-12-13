@@ -1,6 +1,6 @@
 {
   "id": "1027",
-  "name": "assisted single leg press",
+  "name": "assisted single leg leg press",
   "bodyPart": "upper legs",
   "equipment": "leverage machine",
   "machineKind": "leg-press",
@@ -21,20 +21,26 @@
   ],
   "muscleMap": {
     "primaries": [
-      "quadriceps",
       "gluteal",
-      "adductors"
+      "quadriceps"
     ],
     "secondaries": [
+      "adductors",
+      "calves",
       "hamstring",
-      "calves"
+      "obliques",
+      "abs",
+      "lower-back"
     ],
     "weights": {
-      "quadriceps": 1,
       "gluteal": 1,
-      "adductors": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
       "hamstring": 0.4,
-      "calves": 0
+      "obliques": 0.3,
+      "abs": 0.2,
+      "lower-back": 0.2
     }
   },
   "textSource": "opengym"

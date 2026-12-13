@@ -12,6 +12,7 @@
     "core"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "Steady rowing on an indoor machine for full-body cardio conditioning.",
   "instructions": [
     "Sit on the machine, strap in your feet and grab the handle with straight arms.",

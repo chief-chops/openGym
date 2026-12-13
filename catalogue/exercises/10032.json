@@ -9,6 +9,7 @@
     "wrist extensors"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A simple thumb movement where you lift the thumb away from the palm to improve hand mobility.",
   "instructions": [
     "Rest your hand on a table with the palm facing up.",

@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A one arm overhead band extension to isolate each triceps.",
   "instructions": [
     "Stand on the band and hold the other end overhead with one hand.",
@@ -17,5 +18,14 @@
     "Keep your upper arm still.",
     "Switch arms after your set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

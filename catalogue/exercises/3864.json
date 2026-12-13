@@ -12,6 +12,7 @@
     "glutes"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "A burpee that adds a kettlebell for extra load, giving you a hard full-body conditioning move.",
   "instructions": [
     "Stand with a kettlebell on the floor between your feet.",

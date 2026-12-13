@@ -10,6 +10,7 @@
     "side delts"
   ],
   "category": "strength",
+  "mergedInto": "2137",
   "description": "A seated Arnold press variation. You rotate the palms as you press, working all heads of the shoulder.",
   "instructions": [
     "Sit on a bench with back support and hold a dumbbell in each hand at shoulder level, palms facing your body and elbows bent.",
@@ -18,5 +19,25 @@
     "Pause for a moment at the top, then slowly lower the dumbbells back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

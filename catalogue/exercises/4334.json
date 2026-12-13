@@ -10,6 +10,7 @@
     "glutes"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A side plank with a knee-to-elbow crunch. It trains the obliques and shoulder stability together.",
   "instructions": [
     "Set up in a side plank on one forearm, feet stacked or staggered.",
@@ -18,5 +19,17 @@
     "Extend back to the side plank position.",
     "Complete your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

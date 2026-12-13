@@ -26,8 +26,23 @@
     "secondaries": [
       "biceps",
       "rear-delts",
-      "forearm"
-    ]
+      "trapezius",
+      "abs",
+      "forearm",
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2,
+      "gluteal": 0.2,
+      "hamstring": 0.2
+    }
   },
   "femaleVariant": "2242",
   "textSource": "exercisedb"

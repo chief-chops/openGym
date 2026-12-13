@@ -10,6 +10,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A floor back extension with band resistance for the lower back and glutes.",
   "instructions": [
     "Lie face down and anchor a band under your hands or around your upper back.",
@@ -19,5 +20,19 @@
     "Lower slowly to the floor.",
     "Repeat without overarching."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "lower-back",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "lower-back": 0.8,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

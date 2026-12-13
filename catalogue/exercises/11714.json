@@ -1,6 +1,6 @@
 {
   "id": "11714",
-  "name": "bodyweight rope pull up",
+  "name": "bodyweight rope attachment pull-up",
   "bodyPart": "back",
   "equipment": "rope",
   "target": "lats",
@@ -19,5 +19,27 @@
     "Keep your elbows pointing down and close.",
     "Lower under control to a full hang."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

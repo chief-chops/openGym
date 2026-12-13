@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Open your arms wide against the straps. It stretches and works the chest.",
   "instructions": [
     "Face away from the anchor, hands at chest level.",
@@ -17,5 +18,17 @@
     "Pull back together.",
     "Keep your elbows slightly bent."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

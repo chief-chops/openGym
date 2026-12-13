@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A dumbbell pullover on a stability ball combined with a hip lift. It trains the chest and lats while the glutes and core hold your body steady.",
   "instructions": [
     "Sit on an exercise ball with your feet flat on the ground and the dumbbell resting on your thighs.",
@@ -21,5 +22,19 @@
     "Lower your hips back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.4,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -11,6 +11,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "mergedInto": "0579",
   "description": "Pulling the handles down from overhead on an outdoor lever machine to build your lats and upper back.",
   "instructions": [
     "Sit down and grab the handles overhead.",
@@ -19,5 +20,25 @@
     "Squeeze your back at the bottom.",
     "Let your arms rise slowly until fully stretched, then repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

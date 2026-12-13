@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A bench dip variation that bends the elbows to lower the hips. It trains the triceps and the front of the shoulders.",
   "instructions": [
     "Sit on the edge of a bench or chair with your hands gripping the edge next to your hips.",
@@ -17,5 +18,23 @@
     "Pause for a moment at the bottom, then push through your hands to straighten your arms and lift your body back up to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "triceps"
+    ],
+    "secondaries": [
+      "front-delts",
+      "abs",
+      "upper-back"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 1,
+      "front-delts": 0.5,
+      "abs": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

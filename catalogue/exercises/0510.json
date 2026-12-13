@@ -12,6 +12,7 @@
     "front delts"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A jumping lunge that finishes with a jumping jack. It is a high-intensity move for legs and conditioning.",
   "instructions": [
     "Start standing tall with feet together.",
@@ -21,5 +22,31 @@
     "Jump the feet back together and return to the start.",
     "Land softly and keep your chest up."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -8,6 +8,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "1227",
   "description": "A one-arm triceps pushdown on a cable. It isolates the triceps on one side at a time.",
   "instructions": [
     "Stand facing a cable machine with a straight bar attachment at chest height.",
@@ -19,5 +20,14 @@
     "Pause for a moment, then inhale and slowly return to the starting position.",
     "Repeat for the desired number of repetitions, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "exercisedb"
 }

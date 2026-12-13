@@ -1,6 +1,6 @@
 {
   "id": "3854",
-  "name": "front plank walkout",
+  "name": "plank walkout",
   "bodyPart": "waist",
   "equipment": "body weight",
   "target": "abs",
@@ -19,5 +19,23 @@
     "Hold briefly with your hips level.",
     "Walk your hands back and stand up."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

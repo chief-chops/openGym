@@ -9,6 +9,7 @@
     "lower back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A reverse hyperextension over a ball at the edge of a bench for glutes and lower back.",
   "instructions": [
     "Lie face down with your hips over the ball and hands on the floor.",
@@ -17,5 +18,19 @@
     "Squeeze your glutes at the top.",
     "Lower with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "lower-back",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "lower-back": 0.8,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

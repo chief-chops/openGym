@@ -9,6 +9,7 @@
     "biceps"
   ],
   "category": "strength",
+  "mergedInto": "0120",
   "description": "An upright row with the barbell pulled toward the chin. Works the delts and traps.",
   "instructions": [
     "Stand with your feet shoulder-width apart and hold a barbell with an overhand grip, hands slightly wider than shoulder-width apart.",
@@ -17,5 +18,25 @@
     "Pause for a moment at the top, then inhale as you slowly lower the barbell back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts",
+      "trapezius"
+    ],
+    "secondaries": [
+      "biceps",
+      "front-delts",
+      "forearm",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 1,
+      "biceps": 0.3,
+      "front-delts": 0.3,
+      "forearm": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -1,6 +1,6 @@
 {
   "id": "3735",
-  "name": "kettlebell pullover 3 month position",
+  "name": "kettlebell floor pullover",
   "bodyPart": "back",
   "equipment": "kettlebell",
   "target": "lats",
@@ -18,5 +18,23 @@
     "Stop when you feel a stretch in your lats.",
     "Pull it back over your chest."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "lats"
+    ],
+    "secondaries": [
+      "abs",
+      "triceps",
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "lats": 1,
+      "abs": 0.4,
+      "triceps": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

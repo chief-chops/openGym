@@ -1,6 +1,6 @@
 {
   "id": "3693",
-  "name": "dumbbell bench supported external rotation",
+  "name": "dumbbell bench supported external shoulder rotation",
   "bodyPart": "shoulders",
   "equipment": "dumbbell",
   "target": "rear delts",
@@ -16,5 +16,17 @@
     "Lower it slowly back to the start.",
     "Finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

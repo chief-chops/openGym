@@ -12,6 +12,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A dumbbell chest press done lying in a glute bridge. It works the chest and triceps while the glutes hold your hips up.",
   "instructions": [
     "Lie on your back holding dumbbells at chest level, knees bent.",
@@ -20,5 +21,21 @@
     "Lower with control while holding your hips high.",
     "Finish your reps, then lower your hips."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

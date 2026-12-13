@@ -9,6 +9,7 @@
     "triceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated chest press using a resistance band. Builds the chest, shoulders and triceps.",
   "instructions": [
     "Sit on a chair or bench with your back straight and feet flat on the ground.",
@@ -17,6 +18,22 @@
     "Pause for a moment at the end of the movement, then slowly return to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "femaleVariant": "3135",
   "textSource": "exercisedb"
 }

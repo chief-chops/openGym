@@ -9,6 +9,7 @@
     "calves"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Lie on your back with your heels on a stability ball and curl one leg toward you while kicking diagonally. It works the hamstrings, glutes and core.",
   "instructions": [
     "Start by lying on your back with your legs extended and your heels resting on top of the stability ball.",
@@ -19,6 +20,22 @@
     "Slowly return your right leg to the starting position, maintaining control and stability.",
     "Repeat the movement with your left leg, alternating sides for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "hamstring"
+    ],
+    "secondaries": [
+      "calves",
+      "gluteal",
+      "lower-back"
+    ],
+    "weights": {
+      "hamstring": 1,
+      "calves": 0.4,
+      "gluteal": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "femaleVariant": "2825",
   "textSource": "exercisedb"
 }

@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A glute bridge held with a band while stepping sideways. It targets glutes and outer hips.",
   "instructions": [
     "Lie on your back with a band above your knees and feet flat.",
@@ -18,5 +19,21 @@
     "Keep your hips high.",
     "Lower after the set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

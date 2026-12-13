@@ -1,6 +1,6 @@
 {
   "id": "11054",
-  "name": "lever staggered stance hip thrust (plate loaded)",
+  "name": "plate loaded machine b-stance hip thrust",
   "bodyPart": "upper legs",
   "equipment": "leverage machine",
   "machineKind": "hip-thrust",
@@ -19,5 +19,21 @@
     "Squeeze your glutes.",
     "Lower slowly and switch the stance."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

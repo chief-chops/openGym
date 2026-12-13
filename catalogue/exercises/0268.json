@@ -10,6 +10,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A crunch combined with a leg lift so the lower abs work along with the upper. It is a compact full-abs move.",
   "instructions": [
     "Lie on your back with your hands by your head and your legs up.",
@@ -19,5 +20,17 @@
     "Lift your legs slightly higher at the top for extra work.",
     "Keep your lower back pressed down."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

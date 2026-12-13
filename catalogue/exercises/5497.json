@@ -11,6 +11,7 @@
     "triceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Plank variation where you pass a dumbbell under your body from hand to hand, challenging core stability.",
   "instructions": [
     "Start in a high plank with a dumbbell beside one hand and feet wide.",
@@ -19,5 +20,23 @@
     "Pass it across to the other side and place it down.",
     "Repeat, alternating sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

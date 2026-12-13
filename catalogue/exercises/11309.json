@@ -1,6 +1,6 @@
 {
   "id": "11309",
-  "name": "lever single arm reverse grip lateral pulldown (plate loaded)",
+  "name": "plate loaded machine single arm supinated grip pulldown",
   "bodyPart": "back",
   "equipment": "leverage machine",
   "machineKind": "lat-pulldown",
@@ -19,6 +19,26 @@
     "Squeeze your lat at the bottom.",
     "Return slowly, finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "femaleVariant": "11308",
   "textSource": "opengym"
 }

@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "3691",
   "description": "A stationary lunge holding bottles at your sides. It builds single-leg strength in the quads and glutes.",
   "instructions": [
     "Hold a bottle in each hand and step into a long split stance.",
@@ -19,5 +20,31 @@
     "Press through the front heel to rise.",
     "Complete your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

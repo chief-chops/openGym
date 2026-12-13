@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Standing band kickback that isolates the glutes.",
   "instructions": [
     "Loop a band around your ankles or anchor it low and loop it on one foot.",
@@ -18,6 +19,24 @@
     "Squeeze your glute at the top without arching your back.",
     "Return slowly, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "obliques": 0.4
+    }
+  },
   "femaleVariant": "2156",
   "textSource": "opengym"
 }

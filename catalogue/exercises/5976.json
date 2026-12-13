@@ -12,6 +12,7 @@
     "adductors"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A cone drill in a T shape that trains sprinting, side shuffling and backpedaling.",
   "instructions": [
     "Set four cones in a T with the top cones 5 yards apart.",

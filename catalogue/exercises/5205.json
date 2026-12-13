@@ -11,6 +11,7 @@
     "side delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A two-handed overhead press using a resistance band. It is an easy way to train the shoulders anywhere.",
   "instructions": [
     "Stand on the middle of the band and hold a handle in each hand at your shoulders.",
@@ -19,5 +20,25 @@
     "Pause briefly.",
     "Lower slowly back to shoulder height."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "opengym"
 }

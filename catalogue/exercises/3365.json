@@ -10,6 +10,7 @@
     "adductors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A deep bodyweight squat variation that builds leg strength and hip mobility.",
   "instructions": [
     "Stand with feet slightly wider than your shoulders and toes turned out.",
@@ -18,5 +19,31 @@
     "Pause at the bottom without rounding your back.",
     "Drive through your feet to stand up."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

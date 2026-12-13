@@ -11,6 +11,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A rowing movement with small pulses at the top of the pull. It builds endurance in your upper back.",
   "instructions": [
     "Hinge forward at the hips with a flat back and arms hanging.",
@@ -19,6 +20,28 @@
     "Lower your arms under control.",
     "Keep your neck neutral."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "femaleVariant": "2923",
   "textSource": "opengym"
 }

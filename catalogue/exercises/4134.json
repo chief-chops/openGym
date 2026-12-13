@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "2925",
   "description": "A step up holding a kettlebell, training each leg separately.",
   "instructions": [
     "Hold a kettlebell and stand facing a box.",
@@ -18,5 +19,21 @@
     "Lower slowly.",
     "Finish all reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

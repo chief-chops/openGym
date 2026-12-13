@@ -14,6 +14,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "0375",
   "description": "A straight-arm pullover with knees bent to 90 degrees on a bench. It works the chest and lats and keeps the trunk braced.",
   "instructions": [
     "Lie on a bench with your feet up and knees at 90 degrees.",
@@ -23,5 +24,23 @@
     "Pull it back over your chest.",
     "Keep your ribs down and your back flat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "lats"
+    ],
+    "secondaries": [
+      "abs",
+      "triceps",
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "lats": 1,
+      "abs": 0.4,
+      "triceps": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

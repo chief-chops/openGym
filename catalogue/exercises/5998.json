@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A lying leg lift that trains the inner thigh of the left leg.",
   "instructions": [
     "Lie on your left side with your legs straight.",
@@ -18,6 +19,24 @@
     "Pause at the top.",
     "Lower slowly and repeat, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "adductors"
+    ],
+    "secondaries": [
+      "quadriceps",
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "adductors": 1,
+      "quadriceps": 0.3,
+      "gluteal": 0.2,
+      "hamstring": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "femaleVariant": "5999",
   "textSource": "opengym"
 }

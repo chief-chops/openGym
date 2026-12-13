@@ -9,6 +9,7 @@
     "triceps"
   ],
   "category": "strength",
+  "mergedInto": "0227",
   "description": "Standing cable crossovers with the hands crossing in front. It trains the chest.",
   "instructions": [
     "Stand in the middle of a cable machine with your feet shoulder-width apart.",
@@ -22,9 +23,12 @@
       "chest"
     ],
     "secondaries": [
-      "upper-back",
-      "trapezius"
-    ]
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
   },
   "femaleVariant": "2387",
   "textSource": "exercisedb"

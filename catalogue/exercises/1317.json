@@ -1,6 +1,6 @@
 {
   "id": "1317",
-  "name": "barbell reverse grip incline bench row",
+  "name": "barbell incline supinated grip bench row",
   "bodyPart": "back",
   "equipment": "barbell",
   "target": "upper back",
@@ -25,8 +25,17 @@
     "secondaries": [
       "biceps",
       "rear-delts",
+      "trapezius",
       "forearm"
-    ]
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.6,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
   },
   "textSource": "exercisedb"
 }

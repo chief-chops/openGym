@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "From a seated position, twist to bring an elbow toward the opposite knee. It works the abs and obliques.",
   "instructions": [
     "Sit tall on the floor, leaning back slightly with your hands behind your head.",
@@ -17,5 +18,19 @@
     "Return to centre and repeat on the other side.",
     "Alternate sides at a steady pace."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -21,5 +21,23 @@
     "Cover the set distance, then lower the bar carefully.",
     "Switch hands and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm",
+      "trapezius"
+    ],
+    "secondaries": [
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "forearm": 1,
+      "trapezius": 1,
+      "abs": 0.4,
+      "obliques": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

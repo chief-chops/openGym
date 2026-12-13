@@ -10,6 +10,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A leg-up hip lift with a rotation. It works the lower abs and obliques.",
   "instructions": [
     "Lie on your back with legs straight up.",
@@ -19,5 +20,21 @@
     "Repeat to the other side.",
     "Keep legs straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "obliques"
+    ],
+    "secondaries": [
+      "gluteal",
+      "abs",
+      "hip-flexors"
+    ],
+    "weights": {
+      "obliques": 1,
+      "gluteal": 0.4,
+      "abs": 0.2,
+      "hip-flexors": 0.2
+    }
+  },
   "textSource": "opengym"
 }

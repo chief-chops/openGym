@@ -1,6 +1,6 @@
 {
   "id": "4455",
-  "name": "45 degrees back extension",
+  "name": "45 degree back extension",
   "bodyPart": "back",
   "equipment": "body weight",
   "target": "spine",
@@ -20,5 +20,19 @@
     "Stop when your body forms a straight line.",
     "Avoid over-arching at the top."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lower-back"
+    ],
+    "secondaries": [
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lower-back": 1,
+      "gluteal": 0.6,
+      "hamstring": 0.6
+    }
+  },
   "textSource": "opengym"
 }

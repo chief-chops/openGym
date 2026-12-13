@@ -10,6 +10,7 @@
     "sternocleidomastoid"
   ],
   "category": "strength",
+  "mergedInto": "2283",
   "description": "A plate-loaded neck exercise that bends the head sideways to the right to strengthen the side neck muscles.",
   "instructions": [
     "Set the weight light and position the pad against the right side of your head.",
@@ -19,5 +20,14 @@
     "Return slowly to the centre.",
     "Repeat for the planned reps with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "trapezius"
+    ],
+    "secondaries": [],
+    "weights": {
+      "trapezius": 1
+    }
+  },
   "textSource": "opengym"
 }

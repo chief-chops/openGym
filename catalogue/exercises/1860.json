@@ -9,6 +9,7 @@
     "hamstrings"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Back extension on a bench that strengthens the lower back, glutes and hamstrings.",
   "instructions": [
     "Set the pad at hip level and hook your heels under the rollers.",
@@ -17,5 +18,19 @@
     "Lift your torso until it forms a straight line with your legs.",
     "Do not overarch at the top, then lower with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "lower-back",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "lower-back": 0.8,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

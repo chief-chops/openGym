@@ -10,6 +10,7 @@
     "trapezius"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A bent-over fly with a band. It targets the rear shoulders and upper back.",
   "instructions": [
     "Stand on the band and hold the ends in each hand.",
@@ -18,5 +19,19 @@
     "Squeeze your shoulder blades at the top.",
     "Lower slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "upper back"
   ],
   "category": "strength",
+  "mergedInto": "2487",
   "description": "Raise dumbbells out to the sides on an incline of about 45 degrees to hit the rear delts and upper back.",
   "instructions": [
     "Set a bench to 45 degrees and lie chest down on it, a dumbbell in each hand.",
@@ -19,5 +20,19 @@
     "Lower slowly under control.",
     "Keep your neck neutral and avoid swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

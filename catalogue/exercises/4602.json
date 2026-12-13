@@ -8,6 +8,7 @@
     "rotator cuff"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Using a light pipe to practice rotating the shoulders outward, building control and range for overhead lifts.",
   "instructions": [
     "Hold a PVC pipe in both hands with your elbows tucked at your sides and bent to 90 degrees.",
@@ -16,5 +17,17 @@
     "Move slowly and keep your ribs down and your wrists straight.",
     "Continue alternating for the planned reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

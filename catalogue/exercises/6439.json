@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Raising one arm forward against band tension. It trains the front of the shoulder with smooth control.",
   "instructions": [
     "Stand on the band with one foot and hold the handle at your thigh, palm down.",
@@ -18,5 +19,17 @@
     "Lower slowly against the band tension.",
     "Finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

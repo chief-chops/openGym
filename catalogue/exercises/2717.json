@@ -12,6 +12,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "hidden": true,
   "description": "Holding weights out to your sides at shoulder height, building shoulder endurance.",
   "instructions": [
     "Pick up a weight in each hand and stand tall.",

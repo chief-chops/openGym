@@ -1,6 +1,6 @@
 {
   "id": "2919",
-  "name": "smith hex press",
+  "name": "smith machine squeeze chest press",
   "bodyPart": "chest",
   "equipment": "smith machine",
   "machineKind": "smith",
@@ -22,5 +22,21 @@
     "Press back up while still squeezing.",
     "Rerack the bar when done."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

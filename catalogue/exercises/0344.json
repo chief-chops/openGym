@@ -1,6 +1,6 @@
 {
   "id": "0344",
-  "name": "dumbbell lying one arm pronated triceps extension",
+  "name": "dumbbell single arm pronated grip skullcrusher",
   "bodyPart": "upper arms",
   "equipment": "dumbbell",
   "target": "triceps",
@@ -19,6 +19,15 @@
     "Pause for a moment at the bottom, then extend your arm back up to the starting position.",
     "Repeat for the desired number of repetitions, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "2588",
   "textSource": "exercisedb"
 }

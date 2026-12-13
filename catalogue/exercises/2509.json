@@ -1,6 +1,6 @@
 {
   "id": "2509",
-  "name": "barbell reverse grip incline row",
+  "name": "barbell incline supinated grip row",
   "bodyPart": "back",
   "equipment": "barbell",
   "target": "upper back",
@@ -19,5 +19,25 @@
     "Lower slowly until your arms are straight.",
     "Keep your chest on the pad."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.6,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

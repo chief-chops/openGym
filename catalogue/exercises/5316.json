@@ -13,6 +13,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "mergedInto": "0761",
   "description": "A bent-over row on the smith machine using a narrow overhand grip. Hits the lats and mid back.",
   "instructions": [
     "Set the bar at knee height and grip it with hands close together, palms down.",
@@ -22,5 +23,31 @@
     "Lower the bar slowly.",
     "Keep your hips back and torso still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm",
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2,
+      "gluteal": 0.2,
+      "hamstring": 0.2
+    }
+  },
   "textSource": "opengym"
 }

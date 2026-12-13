@@ -8,6 +8,7 @@
     "hip flexors"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A leg extension while standing with a band around the ankle. It works the quads.",
   "instructions": [
     "Anchor the band behind you and loop it around one ankle.",
@@ -16,5 +17,14 @@
     "Squeeze your quad.",
     "Bend slowly to return, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "quadriceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "quadriceps": 1
+    }
+  },
   "textSource": "opengym"
 }

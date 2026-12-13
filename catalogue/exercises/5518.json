@@ -11,6 +11,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "mergedInto": "5369",
   "description": "One-arm cable row from a kneeling position, leaning forward to give a long pull for the lats and mid back.",
   "instructions": [
     "Kneel facing a low cable with a handle in one hand.",
@@ -19,5 +20,27 @@
     "Squeeze your shoulder blade, then return slowly.",
     "Finish reps and switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

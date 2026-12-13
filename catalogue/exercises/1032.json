@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0575",
   "description": "A machine curl done one arm at a time, so each biceps works independently.",
   "instructions": [
     "Sit with your upper arms resting on the pad and grab the handles.",
@@ -18,6 +19,20 @@
     "Lower it slowly while curling the other arm.",
     "Keep your shoulders relaxed and avoid swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "femaleVariant": "11658",
   "textSource": "opengym"
 }

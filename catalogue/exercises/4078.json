@@ -10,6 +10,7 @@
     "biceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Alternating single arm chest fly from a low anchor.",
   "instructions": [
     "Anchor the band low behind you and hold the ends.",
@@ -18,5 +19,17 @@
     "Return slowly.",
     "Alternate arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

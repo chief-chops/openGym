@@ -10,6 +10,7 @@
     "trapezius"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Seated, you slowly nod your head forward and back. It loosens the neck.",
   "instructions": [
     "Sit tall on a chair with your shoulders relaxed.",

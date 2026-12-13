@@ -10,6 +10,7 @@
     "hamstrings"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lifting opposite arm and leg while face down to strengthen the lower back and glutes.",
   "instructions": [
     "Lie face down with arms extended overhead.",
@@ -18,5 +19,19 @@
     "Raise your left arm and right leg.",
     "Keep your neck neutral and move smoothly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lower-back"
+    ],
+    "secondaries": [
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lower-back": 1,
+      "gluteal": 0.6,
+      "hamstring": 0.6
+    }
+  },
   "textSource": "opengym"
 }

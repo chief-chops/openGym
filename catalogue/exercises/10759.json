@@ -11,6 +11,7 @@
     "calves"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A walking warm-up where you lift each knee high. It primes the hips and legs.",
   "instructions": [
     "Stand tall with your arms relaxed.",

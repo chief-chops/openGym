@@ -9,6 +9,7 @@
     "ankles"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A calf raise with band resistance. It builds the calves and ankle strength.",
   "instructions": [
     "Sit or stand with the band looped under the balls of your feet.",
@@ -17,5 +18,14 @@
     "Pause at the top.",
     "Lower slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

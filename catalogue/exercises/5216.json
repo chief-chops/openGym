@@ -12,6 +12,7 @@
   ],
   "category": "cardio",
   "track": "distance",
+  "hidden": true,
   "description": "Short, all-out running efforts. It builds speed and conditioning.",
   "instructions": [
     "Warm up well with jogging and dynamic stretches.",

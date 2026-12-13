@@ -9,6 +9,7 @@
     "trapezius"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A reverse fly on the straps that works the rear shoulders and upper back to improve posture.",
   "instructions": [
     "Hold the handles and lean back with arms straight in front.",
@@ -18,5 +19,19 @@
     "Return slowly to the start.",
     "Walk your feet forward to lighten the load."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

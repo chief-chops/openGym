@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "strength",
+  "mergedInto": "0608",
   "description": "A seated machine twist that trains the trunk rotators and abs against a controlled load.",
   "instructions": [
     "Sit on the machine, adjust the pads and place your arms or hands as designed.",
@@ -18,6 +19,20 @@
     "Pause briefly, then return to the centre without letting the weight stack slam.",
     "Repeat to the other side and keep alternating."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "femaleVariant": "2444",
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "rotator cuff"
   ],
   "category": "strength",
+  "mergedInto": "0355",
   "description": "A one-arm lateral raise with your free hand braced on a support. The support lets you focus on the side shoulder without swinging.",
   "instructions": [
     "Stand with your feet shoulder-width apart and hold a dumbbell in one hand, with your palm facing your body.",
@@ -19,6 +20,24 @@
     "Pause for a moment at the top, then slowly lower the dumbbell back down to the starting position.",
     "Repeat for the desired number of repetitions, then switch sides."
   ],
-  "textSource": "exercisedb",
-  "femaleVariant": "2690"
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
+  "femaleVariant": "2690",
+  "textSource": "exercisedb"
 }

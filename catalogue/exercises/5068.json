@@ -10,6 +10,7 @@
     "triceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Squeeze a weight plate between your palms and push it forward while on an incline. It hits the inner chest with a constant squeeze.",
   "instructions": [
     "Set a bench to an incline and sit back with a weight plate held between your palms at chest height.",
@@ -18,5 +19,17 @@
     "Pull it back to your chest while still squeezing.",
     "Keep your back against the pad and shoulders down."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

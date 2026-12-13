@@ -1,6 +1,6 @@
 {
   "id": "6221",
-  "name": "dumbbell standing french press",
+  "name": "dumbbell french press",
   "bodyPart": "upper arms",
   "equipment": "dumbbell",
   "target": "triceps",
@@ -18,5 +18,14 @@
     "Keep your core braced.",
     "Avoid arching your back."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

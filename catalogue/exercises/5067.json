@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "0314",
   "description": "Press two dumbbells held together up from an incline bench. The constant squeeze keeps the chest working through the whole rep.",
   "instructions": [
     "Set a bench to a low incline and lie back with dumbbells pressed together over your chest.",
@@ -18,6 +19,22 @@
     "Press back up until your arms are straight.",
     "Keep your shoulder blades pinched back and feet planted."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.5,
+      "abs": 0.2
+    }
+  },
   "femaleVariant": "8000",
   "textSource": "opengym"
 }

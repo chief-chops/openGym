@@ -10,6 +10,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "mergedInto": "0023",
   "description": "A barbell curl done with no body swing, so the biceps do all of the work. It is a simple way to build the front of the upper arm.",
   "instructions": [
     "Stand tall holding a barbell with an underhand shoulder-width grip.",
@@ -18,5 +19,19 @@
     "Squeeze your biceps at the top.",
     "Lower slowly until your arms are fully straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

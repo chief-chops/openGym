@@ -10,6 +10,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "mergedInto": "0432",
   "description": "A stiff-legged deadlift with a kettlebell that stretches and strengthens the hamstrings.",
   "instructions": [
     "Stand holding a kettlebell with both hands in front of your thighs.",
@@ -18,5 +19,35 @@
     "Keep your back flat.",
     "Drive your hips forward to stand."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "trapezius",
+      "abs",
+      "adductors",
+      "calves",
+      "upper-back",
+      "forearm",
+      "lats",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "trapezius": 0.7,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "calves": 0.4,
+      "upper-back": 0.4,
+      "forearm": 0.2,
+      "lats": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

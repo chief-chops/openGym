@@ -10,6 +10,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "mergedInto": "5369",
   "description": "A kneeling one-arm cable row at a higher pulley, pulling straight back to the chest. It targets the upper back, one side at a time.",
   "instructions": [
     "Attach a handle to a cable machine at waist height.",
@@ -23,26 +24,24 @@
   ],
   "muscleMap": {
     "primaries": [
+      "lats",
       "upper-back"
     ],
     "secondaries": [
       "biceps",
       "rear-delts",
-      "forearm",
       "trapezius",
-      "chest",
-      "triceps",
-      "lats"
+      "abs",
+      "forearm"
     ],
     "weights": {
-      "lats": 0.4,
+      "lats": 1,
       "upper-back": 1,
-      "biceps": 0.4,
-      "rear-delts": 0.4,
-      "forearm": 0.4,
-      "trapezius": 0.4,
-      "chest": 0,
-      "triceps": 0
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
     }
   },
   "textSource": "exercisedb"

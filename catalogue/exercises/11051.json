@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "3719",
   "description": "A triceps pushdown with the cable set high and the handles crossed, using a neutral grip. It isolates the back of the arm.",
   "instructions": [
     "Set both pulleys high and stand in the middle, holding the handles with palms facing in.",
@@ -17,5 +18,14 @@
     "Squeeze your triceps for a moment.",
     "Let the handles rise back slowly without moving your elbows."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

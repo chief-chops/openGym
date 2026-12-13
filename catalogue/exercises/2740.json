@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A beginner-friendly standing push-up against a wall with a wide hand position to emphasise the chest.",
   "instructions": [
     "Stand facing a wall and place your hands on it, wider than your shoulders.",
@@ -18,5 +19,23 @@
     "Push back to the start.",
     "Keep your hips in line with your shoulders."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

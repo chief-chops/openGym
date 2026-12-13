@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Lift one leg while loaded with ankle weight, targeting the glutes and hip extensors.",
   "instructions": [
     "Wear ankle weights and get on hands and knees or lie face down.",
@@ -18,5 +19,16 @@
     "Pause at the top and squeeze.",
     "Lower slowly and switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

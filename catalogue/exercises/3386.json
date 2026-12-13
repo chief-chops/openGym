@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "strength",
+  "mergedInto": "0585",
   "description": "A machine isolation move for the front of the thighs.",
   "instructions": [
     "Sit on the machine with your back against the pad.",
@@ -18,5 +19,14 @@
     "Lower slowly back to the start.",
     "Avoid swinging or lifting your hips."
   ],
+  "muscleMap": {
+    "primaries": [
+      "quadriceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "quadriceps": 1
+    }
+  },
   "textSource": "opengym"
 }

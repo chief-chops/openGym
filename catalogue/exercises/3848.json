@@ -11,6 +11,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated row using a towel for resistance. It trains your lats and upper back.",
   "instructions": [
     "Sit with your legs extended and loop a towel around your feet.",
@@ -19,5 +20,27 @@
     "Squeeze your shoulder blades together.",
     "Extend your arms slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "rear-delts",
+      "biceps",
+      "trapezius",
+      "forearm",
+      "lower-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "rear-delts": 0.5,
+      "biceps": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

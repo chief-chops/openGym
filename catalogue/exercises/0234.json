@@ -9,6 +9,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "mergedInto": "5090",
   "description": "A standing cable row with a v-bar. You pull toward your torso and squeeze the shoulder blades together.",
   "instructions": [
     "Stand facing the cable machine with your feet shoulder-width apart.",
@@ -26,8 +27,19 @@
     "secondaries": [
       "biceps",
       "rear-delts",
+      "trapezius",
+      "abs",
       "forearm"
-    ]
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
   },
   "textSource": "exercisedb"
 }

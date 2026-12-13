@@ -12,6 +12,7 @@
     "side delts"
   ],
   "category": "strength",
+  "mergedInto": "11017",
   "description": "A one-arm overhead press from a half kneeling stance. It trains the shoulder while the position challenges your balance and core.",
   "instructions": [
     "Kneel on one knee with the other foot flat in front, and hold a dumbbell at shoulder height.",
@@ -20,5 +21,25 @@
     "Lower it under control back to your shoulder.",
     "Finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "opengym"
 }

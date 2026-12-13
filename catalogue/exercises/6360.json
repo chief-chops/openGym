@@ -9,6 +9,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "mergedInto": "0247",
   "description": "Wrist curls using a low cable for steady tension through the whole range, working the inside of your forearms.",
   "instructions": [
     "Face a low cable pulley and grab the handle with an underhand grip.",
@@ -17,5 +18,14 @@
     "Squeeze at the top.",
     "Lower with control and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

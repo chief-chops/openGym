@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0607",
   "description": "A machine-based triceps extension that lets you load the back of the arm with a steady, guided path.",
   "instructions": [
     "Adjust the seat and sit with your upper arms on the pad.",
@@ -19,6 +20,15 @@
     "Return slowly to the start without lifting your shoulders.",
     "Repeat for the planned reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "2820",
   "textSource": "opengym"
 }

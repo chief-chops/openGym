@@ -9,6 +9,7 @@
     "glutes"
   ],
   "category": "strength",
+  "mergedInto": "0597",
   "description": "Seated machine move that pushes the legs outward to train the outer hips.",
   "instructions": [
     "Sit with your back against the pad and your legs inside the pads.",
@@ -17,6 +18,15 @@
     "Pause at the widest point.",
     "Return slowly without letting the weights crash."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [],
+    "weights": {
+      "gluteal": 1
+    }
+  },
   "femaleVariant": "2553",
   "textSource": "opengym"
 }

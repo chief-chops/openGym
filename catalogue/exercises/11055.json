@@ -1,6 +1,6 @@
 {
   "id": "11055",
-  "name": "lever belt sumo deadlift (v bar)",
+  "name": "machine belt sumo deadlift v-bar",
   "bodyPart": "upper legs",
   "equipment": "leverage machine",
   "machineKind": "belt-squat",
@@ -20,5 +20,37 @@
     "Squeeze your glutes at the top.",
     "Lower under control, letting your knees track over your toes."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "adductors",
+      "trapezius",
+      "quadriceps",
+      "upper-back",
+      "abs",
+      "calves",
+      "forearm",
+      "lats",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "adductors": 0.8,
+      "trapezius": 0.7,
+      "quadriceps": 0.5,
+      "upper-back": 0.5,
+      "abs": 0.4,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "lats": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

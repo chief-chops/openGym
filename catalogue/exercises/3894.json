@@ -10,6 +10,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "mergedInto": "0432",
   "description": "A hip hinge with nearly straight legs that stretches and strengthens the hamstrings.",
   "instructions": [
     "Stand holding a dumbbell in each hand in front of your thighs.",
@@ -18,6 +19,36 @@
     "Stop when you feel a stretch in the hamstrings.",
     "Drive your hips forward to stand, keeping your back flat."
   ],
-  "textSource": "opengym",
-  "maleVariant": "3340"
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "trapezius",
+      "abs",
+      "adductors",
+      "calves",
+      "upper-back",
+      "forearm",
+      "lats",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "trapezius": 0.7,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "calves": 0.4,
+      "upper-back": 0.4,
+      "forearm": 0.2,
+      "lats": 0.2,
+      "obliques": 0.2
+    }
+  },
+  "maleVariant": "3340",
+  "textSource": "opengym"
 }

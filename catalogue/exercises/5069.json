@@ -10,6 +10,7 @@
     "quadriceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Lunge forward while holding a kettlebell at your chest and rotate over the front leg. Trains legs and trunk rotation together.",
   "instructions": [
     "Stand holding a kettlebell at chest height with both hands.",
@@ -18,5 +19,31 @@
     "Turn back to center and push off the front foot to return.",
     "Alternate legs for each rep."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

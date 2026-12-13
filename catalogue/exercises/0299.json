@@ -17,5 +17,25 @@
     "Slowly lower the dumbbells back to the starting position, rotating your wrists back to the starting position as you do so.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts",
+      "triceps"
+    ],
+    "secondaries": [
+      "front-delts",
+      "rear-delts",
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "triceps": 1,
+      "front-delts": 0.6,
+      "rear-delts": 0.6,
+      "trapezius": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "exercisedb"
 }

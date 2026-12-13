@@ -1,6 +1,6 @@
 {
   "id": "1402",
-  "name": "l sit",
+  "name": "l-sit",
   "bodyPart": "waist",
   "equipment": "body weight",
   "target": "abs",
@@ -20,5 +20,16 @@
     "Keep your shoulders pressed down and your core tight.",
     "Hold for as long as you can with good form, then lower."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

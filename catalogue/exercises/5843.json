@@ -1,6 +1,6 @@
 {
   "id": "5843",
-  "name": "lever incline fly",
+  "name": "machine incline fly",
   "bodyPart": "chest",
   "equipment": "leverage machine",
   "machineKind": "pec-deck",
@@ -18,5 +18,17 @@
     "Squeeze your chest.",
     "Return slowly to a comfortable stretch."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

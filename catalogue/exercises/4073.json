@@ -10,6 +10,7 @@
     "biceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Chest fly with the band anchored low, so you sweep your arms up and together. It focuses on the upper chest.",
   "instructions": [
     "Anchor the band low behind you and hold the ends.",
@@ -18,5 +19,17 @@
     "Sweep your hands up and together in front of your chest.",
     "Return slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

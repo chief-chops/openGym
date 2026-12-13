@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Press a band overhead from behind your head to straighten the elbows. It isolates the triceps.",
   "instructions": [
     "Anchor the band low or stand on it and hold the other end behind your head.",
@@ -17,6 +18,15 @@
     "Bend the elbows slowly to return.",
     "Keep your upper arms still and your ribs down."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "0914",
   "textSource": "opengym"
 }

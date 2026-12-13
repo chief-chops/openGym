@@ -10,6 +10,7 @@
     "quadriceps"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A floor cycling move that keeps the core working while the legs pedal in the air. It builds abdominal endurance.",
   "instructions": [
     "Lie on your back with your hands by your head or at your sides.",
@@ -19,6 +20,18 @@
     "Breathe steadily and keep a smooth rhythm.",
     "Lower your legs and rest when your form slips."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "femaleVariant": "4925",
   "textSource": "opengym"
 }

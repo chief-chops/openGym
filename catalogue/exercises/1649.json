@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Alternating dumbbell curls with one leg lifted while sitting on an exercise ball. It trains the biceps and challenges balance.",
   "instructions": [
     "Sit tall on a stability ball with a dumbbell in each hand, palms facing forward.",
@@ -17,5 +18,19 @@
     "Lower it slowly while you curl the other.",
     "Keep alternating arms; lift the other leg on the next set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

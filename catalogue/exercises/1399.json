@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "calisthenics",
+  "mergedInto": "0830",
   "description": "With your hands on a bench behind you and your feet on the floor, you bend and straighten your elbows. It builds the triceps, chest and shoulders.",
   "instructions": [
     "Sit on the edge of a bench or chair with your hands gripping the edge, fingers pointing forward.",
@@ -17,6 +18,24 @@
     "Push yourself back up to the starting position by straightening your arms.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "triceps"
+    ],
+    "secondaries": [
+      "front-delts",
+      "abs",
+      "upper-back"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 1,
+      "front-delts": 0.5,
+      "abs": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "femaleVariant": "2546",
   "textSource": "exercisedb"
 }

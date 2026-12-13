@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A dynamic kick that warms up the hamstrings and hip flexors and builds coordination.",
   "instructions": [
     "Stand tall with your arms at your sides.",

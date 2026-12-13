@@ -9,6 +9,7 @@
     "lower back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A band-resisted leg kick back. It strengthens the glutes and hamstrings.",
   "instructions": [
     "Loop the band around your ankles or anchor it low.",
@@ -17,5 +18,19 @@
     "Squeeze your glute at the top.",
     "Return slowly, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.4,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

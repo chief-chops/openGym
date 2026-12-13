@@ -11,6 +11,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A squat combined with a diagonal chop from high to low, working legs and core together.",
   "instructions": [
     "Hold a medicine ball overhead to one side and stand with your feet shoulder width apart.",
@@ -19,5 +20,31 @@
     "Stand up as you return the ball overhead.",
     "Alternate sides each set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

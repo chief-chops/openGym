@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A fallout with suspension straps, leaning forward and lowering the body with straight arms. It builds deep core strength in the abs.",
   "instructions": [
     "Attach a suspension trainer to a high anchor point and adjust the straps to waist height.",
@@ -18,5 +19,25 @@
     "Pause for a moment at the bottom, then slowly raise your body back up to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "lats",
+      "obliques",
+      "triceps",
+      "gluteal",
+      "hip-flexors"
+    ],
+    "weights": {
+      "abs": 1,
+      "lats": 0.4,
+      "obliques": 0.4,
+      "triceps": 0.4,
+      "gluteal": 0.2,
+      "hip-flexors": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

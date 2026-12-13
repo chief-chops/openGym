@@ -10,6 +10,7 @@
     "upper chest"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Alternating band presses from a low anchor. It trains the upper chest.",
   "instructions": [
     "Anchor the band low behind you and hold both ends.",
@@ -18,5 +19,21 @@
     "Return, then press the other hand.",
     "Keep your core braced."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

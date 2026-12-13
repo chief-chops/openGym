@@ -1,6 +1,6 @@
 {
   "id": "0884",
-  "name": "smith lateral step up",
+  "name": "smith machine lateral step-up",
   "bodyPart": "upper legs",
   "equipment": "smith machine",
   "machineKind": "smith",
@@ -19,5 +19,21 @@
     "Straighten your leg to lift your body.",
     "Lower slowly, finish reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -8,6 +8,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0868",
   "description": "A seated cable biceps curl. The seat keeps you steady so the biceps do the lifting.",
   "instructions": [
     "Sit on a cable machine with your feet flat on the ground and your back straight.",
@@ -17,6 +18,20 @@
     "Inhale and slowly lower the cable attachment back to the starting position, fully extending your arms.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "femaleVariant": "3062",
   "textSource": "exercisedb"
 }

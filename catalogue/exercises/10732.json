@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A lateral jump back and forth over a step box. It builds agility and leg power.",
   "instructions": [
     "Stand beside a low box with your feet together.",
@@ -19,5 +20,21 @@
     "Jump back the other way at once.",
     "Keep the pace fast but controlled."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

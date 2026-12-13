@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A side-lying leg lift that goes back on a diagonal. It focuses on the glutes and outer hip.",
   "instructions": [
     "Lie on your side with legs stacked and your bottom arm supporting your head.",
@@ -18,5 +19,16 @@
     "Lower slowly.",
     "Finish the reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -14,6 +14,7 @@
   "needs": [
     "bench"
   ],
+  "hidden": true,
   "description": "A static hold at the bottom of a flat flye. It builds chest tension and control in the stretched position.",
   "instructions": [
     "Lie flat on a bench with a dumbbell in each hand above your chest.",
@@ -22,5 +23,17 @@
     "Hold the position for 15-30 seconds without letting the weights drop.",
     "Bring the dumbbells back together over your chest and set them down carefully."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lower your legs to the side from a raised position to hit the lower abs and obliques.",
   "instructions": [
     "Lie on your back with arms out to the sides and legs raised straight up.",
@@ -17,5 +18,21 @@
     "Bring them back up through the middle.",
     "Repeat to the other side and keep alternating."
   ],
+  "muscleMap": {
+    "primaries": [
+      "obliques"
+    ],
+    "secondaries": [
+      "gluteal",
+      "abs",
+      "hip-flexors"
+    ],
+    "weights": {
+      "obliques": 1,
+      "gluteal": 0.4,
+      "abs": 0.2,
+      "hip-flexors": 0.2
+    }
+  },
   "textSource": "opengym"
 }

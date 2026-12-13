@@ -1,6 +1,6 @@
 {
   "id": "4378",
-  "name": "lever reverse grip high row (plate loaded)",
+  "name": "plate loaded machine supinated grip high row",
   "bodyPart": "back",
   "equipment": "leverage machine",
   "machineKind": "lat-pulldown",
@@ -20,5 +20,27 @@
     "Squeeze your back at the end of the pull.",
     "Slowly extend your arms without letting your shoulders round forward."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "trapezius",
+      "rear-delts",
+      "forearm",
+      "lower-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.6,
+      "trapezius": 0.4,
+      "rear-delts": 0.3,
+      "forearm": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

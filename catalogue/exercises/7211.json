@@ -9,6 +9,7 @@
     "hamstrings"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A face-down hip extension combined with outward leg movement against a band.",
   "instructions": [
     "Lie face down with the band around your ankles.",
@@ -18,5 +19,19 @@
     "Bring them back together and lower slowly.",
     "Keep the movement small and controlled."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "lower-back",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "lower-back": 0.8,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

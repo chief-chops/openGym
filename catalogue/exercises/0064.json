@@ -1,6 +1,6 @@
 {
   "id": "0064",
-  "name": "barbell one arm bent over row",
+  "name": "barbell bent over single arm row",
   "bodyPart": "back",
   "equipment": "barbell",
   "target": "upper back",
@@ -25,8 +25,23 @@
     "secondaries": [
       "biceps",
       "rear-delts",
-      "forearm"
-    ]
+      "trapezius",
+      "abs",
+      "forearm",
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2,
+      "gluteal": 0.2,
+      "hamstring": 0.2
+    }
   },
   "textSource": "exercisedb"
 }

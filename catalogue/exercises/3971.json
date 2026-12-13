@@ -9,6 +9,7 @@
     "upper back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A band raise to the sides while bent forward. It targets the rear delts.",
   "instructions": [
     "Stand on the band and hinge forward with a flat back.",
@@ -17,5 +18,19 @@
     "Pause, then lower slowly.",
     "Keep your elbows slightly bent."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

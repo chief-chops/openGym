@@ -9,6 +9,7 @@
     "lower back"
   ],
   "category": "strength",
+  "mergedInto": "1206",
   "description": "A hip hinge facing away from a low pulley with a rope between the legs. You drive the hips forward to strengthen the glutes and hamstrings.",
   "instructions": [
     "Stand facing away from the cable machine with your feet shoulder-width apart.",
@@ -22,8 +23,16 @@
       "gluteal"
     ],
     "secondaries": [
-      "hamstring"
-    ]
+      "hamstring",
+      "lower-back",
+      "forearm"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.8,
+      "lower-back": 0.3,
+      "forearm": 0.2
+    }
   },
   "textSource": "exercisedb"
 }

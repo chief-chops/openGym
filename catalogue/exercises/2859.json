@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "A rolling move that massages the spine and trains abdominal control.",
   "instructions": [
     "Sit with your knees tucked and hold your shins.",

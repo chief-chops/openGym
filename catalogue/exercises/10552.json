@@ -10,6 +10,7 @@
     "glutes"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Rotate your torso side to side with a medicine ball in a split stance. It trains the trunk rotators.",
   "instructions": [
     "Stand in a split stance and hold a medicine ball at chest height.",
@@ -18,5 +19,19 @@
     "Return to the centre and rotate the other way.",
     "Complete all reps, then switch the front foot."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

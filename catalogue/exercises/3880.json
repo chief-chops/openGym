@@ -10,6 +10,7 @@
     "upper back"
   ],
   "category": "strength",
+  "mergedInto": "0178",
   "description": "A one-arm lateral raise leaning away from a cable stack, giving constant tension on the side delt.",
   "instructions": [
     "Stand sideways to a low pulley and hold the handle with the far hand.",
@@ -19,5 +20,23 @@
     "Lower slowly under control.",
     "Finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

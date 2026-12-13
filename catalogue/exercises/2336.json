@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0025",
   "description": "A bench press form check that shows how the forearms should line up under the bar for a safe and strong press.",
   "instructions": [
     "Lie on a bench with your eyes under the bar and your feet planted.",
@@ -19,5 +20,21 @@
     "Press it up to straight arms without flaring the elbows.",
     "Repeat for the planned reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

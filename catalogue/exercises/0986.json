@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A standing one-arm curl with the arm held overhead against band tension. It trains the biceps.",
   "instructions": [
     "Stand with your feet shoulder-width apart and place one end of the band under your foot.",
@@ -17,5 +18,19 @@
     "Pause for a moment at the top, then slowly lower your forearm back to the starting position.",
     "Repeat for the desired number of repetitions, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -1,6 +1,6 @@
 {
   "id": "1299",
-  "name": "lever incline chest press",
+  "name": "machine incline chest press",
   "bodyPart": "chest",
   "equipment": "leverage machine",
   "machineKind": "chest-press",
@@ -24,15 +24,15 @@
       "chest"
     ],
     "secondaries": [
-      "front-delts",
       "triceps",
-      "biceps"
+      "front-delts",
+      "abs"
     ],
     "weights": {
       "chest": 1,
-      "front-delts": 0.4,
-      "triceps": 0.4,
-      "biceps": 0
+      "triceps": 0.6,
+      "front-delts": 0.5,
+      "abs": 0.2
     }
   },
   "textSource": "exercisedb"

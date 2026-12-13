@@ -1,6 +1,6 @@
 {
   "id": "0864",
-  "name": "dumbbell upright shoulder external rotation",
+  "name": "dumbbell upright external shoulder rotation",
   "bodyPart": "shoulders",
   "equipment": "dumbbell",
   "target": "rear delts",
@@ -17,5 +17,17 @@
     "Pause for a moment at the top, then slowly lower the dumbbells back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "exercisedb"
 }

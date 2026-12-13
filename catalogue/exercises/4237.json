@@ -1,6 +1,6 @@
 {
   "id": "4237",
-  "name": "dumbbell seated close grip press",
+  "name": "dumbbell seated close grip shoulder press",
   "bodyPart": "shoulders",
   "equipment": "dumbbell",
   "target": "front delts",
@@ -19,5 +19,23 @@
     "Lower slowly back to your shoulders.",
     "Do not arch your lower back."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "opengym"
 }

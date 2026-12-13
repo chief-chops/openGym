@@ -12,6 +12,7 @@
     "side delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A wall-supported handstand press between two benches for strong shoulders and triceps.",
   "instructions": [
     "Place your hands on two benches and kick up into a handstand with your heels against the wall.",
@@ -21,5 +22,25 @@
     "Keep the movement controlled.",
     "Come down carefully when done."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -1,6 +1,6 @@
 {
   "id": "0108",
-  "name": "barbell standing leg calf raise",
+  "name": "barbell calf raise",
   "bodyPart": "lower legs",
   "equipment": "barbell",
   "target": "calves",
@@ -16,5 +16,14 @@
     "Pause for a moment at the top, then slowly lower your heels back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "exercisedb"
 }

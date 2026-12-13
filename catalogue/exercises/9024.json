@@ -10,6 +10,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lying on your back, you crunch up while scissoring your legs. It works the upper and lower abs together.",
   "instructions": [
     "Lie on your back with your hands behind your head.",
@@ -19,5 +20,17 @@
     "Keep your lower back pressed down.",
     "Continue for a set count of reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -8,6 +8,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "0430",
   "description": "A seated overhead extension with one dumbbell held in both hands. Builds the back of the upper arms.",
   "instructions": [
     "Sit on a bench with your back straight and feet flat on the ground.",
@@ -16,5 +17,14 @@
     "Extend your arms and raise the dumbbell back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "exercisedb"
 }

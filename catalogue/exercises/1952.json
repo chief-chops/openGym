@@ -10,6 +10,7 @@
     "hamstrings"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A partner-assisted leg movement that gently stretches the hip and thigh.",
   "instructions": [
     "Lie on your back and relax.",
@@ -18,5 +19,14 @@
     "Keep your lower back flat on the floor.",
     "Hold for 20-30 seconds, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "quadriceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "quadriceps": 1
+    }
+  },
   "textSource": "opengym"
 }

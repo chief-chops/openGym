@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A hip hinge where you pull a band through your legs. Teaches the hinge and strengthens the glutes and hamstrings.",
   "instructions": [
     "Anchor the band low and face away from it, holding the band between your legs.",
@@ -18,5 +19,21 @@
     "Squeeze your glutes and drive your hips forward to stand tall.",
     "Keep your arms relaxed and straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back",
+      "forearm"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.8,
+      "lower-back": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

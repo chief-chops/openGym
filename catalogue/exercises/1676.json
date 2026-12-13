@@ -8,6 +8,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0313",
   "description": "Alternating hammer curls while seated on an exercise ball. It trains the brachialis, biceps and core.",
   "instructions": [
     "Sit on an exercise ball with your feet flat on the ground and your back straight.",
@@ -19,5 +20,19 @@
     "Repeat the movement with the opposite arm.",
     "Continue alternating arms for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lowering your head toward the handles then pushing out, a strap extension that hammers the triceps.",
   "instructions": [
     "Hold the handles and lean forward with arms straight.",
@@ -19,5 +20,14 @@
     "Press back up to straight arms.",
     "Move your feet back for more challenge."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

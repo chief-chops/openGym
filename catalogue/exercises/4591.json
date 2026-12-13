@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A straight rear-hand punch with hip rotation, thrown to a partner's pad.",
   "instructions": [
     "Face your partner, who holds a pad at head height.",

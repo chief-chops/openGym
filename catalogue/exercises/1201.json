@@ -13,6 +13,7 @@
     "core"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "A burpee with dumbbells that finishes with an overhead press. It builds strength and endurance.",
   "instructions": [
     "Start in a standing position with your feet shoulder-width apart and a dumbbell in each hand.",

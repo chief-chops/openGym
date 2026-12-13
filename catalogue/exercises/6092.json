@@ -11,6 +11,7 @@
     "triceps"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A plank with alternating knee drives to the elbow, building core strength.",
   "instructions": [
     "Start in a high or forearm plank.",
@@ -19,6 +20,24 @@
     "Return to plank.",
     "Alternate sides without letting your hips sag."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "femaleVariant": "3953",
   "textSource": "opengym"
 }

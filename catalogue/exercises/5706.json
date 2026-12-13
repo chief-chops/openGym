@@ -12,6 +12,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0032",
   "description": "A deadlift with the bar between your legs and a split stance. It loads the legs and hips and trains the back to stay braced.",
   "instructions": [
     "Stand straddling the bar with one foot forward and one back.",
@@ -20,5 +21,37 @@
     "Stand up by driving through both legs.",
     "Lower the bar with control and switch your stance on the next set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back",
+      "abs",
+      "adductors",
+      "quadriceps",
+      "calves",
+      "forearm",
+      "lats",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "trapezius": 0.7,
+      "upper-back": 0.5,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "quadriceps": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "lats": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

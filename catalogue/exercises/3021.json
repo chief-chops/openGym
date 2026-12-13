@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A scapular push-up, protracting and retracting the shoulder blades. Strengthens the serratus anterior and upper back.",
   "instructions": [
     "Start in a high plank with your hands under your shoulders and your body in a straight line.",
@@ -17,5 +18,23 @@
     "Push the floor away to spread your shoulder blades apart, rounding your upper back slightly.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -10,6 +10,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lying down with legs straight and vertical, you lift your hips sideways. It targets the lower abs and obliques.",
   "instructions": [
     "Lie on your back with legs straight up.",
@@ -19,5 +20,21 @@
     "Lower with control.",
     "Alternate sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "obliques"
+    ],
+    "secondaries": [
+      "gluteal",
+      "abs",
+      "hip-flexors"
+    ],
+    "weights": {
+      "obliques": 1,
+      "gluteal": 0.4,
+      "abs": 0.2,
+      "hip-flexors": 0.2
+    }
+  },
   "textSource": "opengym"
 }

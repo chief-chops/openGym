@@ -9,6 +9,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "mergedInto": "2487",
   "description": "Bent forward, you swing dumbbells out to the sides with a soft elbow bend. It builds the rear shoulders and upper back.",
   "instructions": [
     "Stand with your feet shoulder-width apart and hold a dumbbell in each hand.",
@@ -18,6 +19,20 @@
     "Pause for a moment at the top, then slowly lower your arms back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "femaleVariant": "2392",
   "textSource": "exercisedb"
 }

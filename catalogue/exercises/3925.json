@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "1631",
   "description": "A seated one-arm cable curl with your elbow braced against the thigh, isolating the biceps.",
   "instructions": [
     "Sit on the floor facing a low cable with a handle in one hand.",
@@ -18,5 +19,19 @@
     "Lower slowly.",
     "Switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

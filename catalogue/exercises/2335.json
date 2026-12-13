@@ -10,6 +10,7 @@
     "hamstrings"
   ],
   "category": "strength",
+  "mergedInto": "0594",
   "description": "A seated machine calf press. Builds the calf muscles.",
   "instructions": [
     "Adjust the seat of the machine so that your shoulders are aligned with the lever pad.",
@@ -20,9 +21,12 @@
     "Repeat for the desired number of repetitions."
   ],
   "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
     "weights": {
-      "calves": 1,
-      "hamstring": 0
+      "calves": 1
     }
   },
   "femaleVariant": "2558",

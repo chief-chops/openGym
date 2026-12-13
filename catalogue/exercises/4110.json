@@ -10,6 +10,7 @@
     "wrist extensors"
   ],
   "category": "strength",
+  "mergedInto": "0439",
   "description": "A seated curl that turns your palms down on the way back, training biceps and forearms.",
   "instructions": [
     "Sit upright holding dumbbells with palms facing forward.",
@@ -18,5 +19,19 @@
     "Lower slowly in that reverse grip.",
     "Rotate your palms back up at the bottom."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

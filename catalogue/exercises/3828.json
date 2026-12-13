@@ -11,6 +11,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0027",
   "description": "A row using a towel for resistance. It trains your back and arms with no equipment.",
   "instructions": [
     "Hold a towel with both hands and stretch it taut.",
@@ -19,5 +20,31 @@
     "Squeeze your shoulder blades together.",
     "Return slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm",
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2,
+      "gluteal": 0.2,
+      "hamstring": 0.2
+    }
+  },
   "textSource": "opengym"
 }

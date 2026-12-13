@@ -9,6 +9,7 @@
     "wrist extensors"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A forearm drill that rotates the hands through pronation, neutral and supination. It builds wrist and forearm control.",
   "instructions": [
     "Stand tall with your arms hanging by your sides.",

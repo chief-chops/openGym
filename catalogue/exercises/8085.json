@@ -10,6 +10,7 @@
     "ankles"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A standing hip abduction with a band that also challenges your balance. It targets the outer hips.",
   "instructions": [
     "Put a band around your ankles and stand on one leg.",
@@ -18,6 +19,15 @@
     "Keep your torso upright.",
     "Lower slowly and switch legs after your set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [],
+    "weights": {
+      "gluteal": 1
+    }
+  },
   "femaleVariant": "6736",
   "textSource": "opengym"
 }

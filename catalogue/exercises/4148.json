@@ -11,6 +11,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A second variation of the narrow grip high row using a band. It builds the upper back and rear shoulders.",
   "instructions": [
     "Anchor the band high and grip it with hands close together.",
@@ -20,5 +21,27 @@
     "Extend your arms slowly back to the start.",
     "Keep your torso upright throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

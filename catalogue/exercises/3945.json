@@ -11,6 +11,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "mergedInto": "1360",
   "description": "A one-arm row against the Smith bar for a stable path. It builds the lats and upper back, one side at a time.",
   "instructions": [
     "Set the bar at a low height and hinge at the hips with a flat back.",
@@ -19,5 +20,31 @@
     "Lower it under control.",
     "Finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm",
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2,
+      "gluteal": 0.2,
+      "hamstring": 0.2
+    }
+  },
   "textSource": "opengym"
 }

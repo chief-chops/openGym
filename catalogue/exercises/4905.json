@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A glute ham raise with a band for assistance, a third variation. It builds the hamstrings and glutes.",
   "instructions": [
     "Set up on a glute ham bench with your ankles locked and a band for support.",
@@ -19,5 +20,19 @@
     "Stop when your body is in a straight line.",
     "Move slowly and avoid jerking."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

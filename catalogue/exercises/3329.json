@@ -1,6 +1,6 @@
 {
   "id": "3329",
-  "name": "roman chair sit up",
+  "name": "roman chair sit-up",
   "bodyPart": "waist",
   "equipment": "body weight",
   "target": "abs",
@@ -18,5 +18,16 @@
     "Pause at the top and keep your neck relaxed.",
     "Lower back slowly under control and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

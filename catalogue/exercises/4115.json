@@ -1,6 +1,6 @@
 {
   "id": "4115",
-  "name": "cable overhead tricep extension straight bar",
+  "name": "cable overhead triceps extension",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "triceps",
@@ -17,5 +17,14 @@
     "Extend your arms to straighten them fully.",
     "Lower the bar back behind your head slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

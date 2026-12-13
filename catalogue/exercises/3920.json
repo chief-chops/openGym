@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0201",
   "description": "A triceps pushdown performed while sitting or lying on the floor with the cable set low.",
   "instructions": [
     "Set a cable at a low or mid position and sit on the floor facing it.",
@@ -19,5 +20,14 @@
     "Return slowly to the start.",
     "Keep your upper arms still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

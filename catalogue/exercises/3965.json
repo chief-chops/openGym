@@ -10,6 +10,7 @@
     "glutes"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A bear crawl moving sideways on hands and toes. It builds shoulder stability, core control and leg endurance.",
   "instructions": [
     "Get on hands and toes with knees just off the floor.",
@@ -18,5 +19,23 @@
     "Move several steps one way, then return.",
     "Stay low and keep your hips steady."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

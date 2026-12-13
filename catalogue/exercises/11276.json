@@ -1,6 +1,6 @@
 {
   "id": "11276",
-  "name": "cable prone single leg curl v. 3",
+  "name": "cable prone single leg hamstring curl",
   "bodyPart": "upper legs",
   "equipment": "cable",
   "target": "hamstrings",
@@ -17,5 +17,21 @@
     "Squeeze your hamstring at the top.",
     "Lower slowly, finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "hamstring"
+    ],
+    "secondaries": [
+      "calves",
+      "gluteal",
+      "lower-back"
+    ],
+    "weights": {
+      "hamstring": 1,
+      "calves": 0.4,
+      "gluteal": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

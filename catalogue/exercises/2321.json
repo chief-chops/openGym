@@ -8,6 +8,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0294",
   "description": "A standing biceps curl with the palms turning to face forward as you lift. Works the biceps and brachialis.",
   "instructions": [
     "Stand up straight with a dumbbell in each hand, palms facing your torso.",
@@ -18,5 +19,19 @@
     "Slowly begin to bring the dumbbells back to the starting position as your breathe in.",
     "Repeat for the recommended amount of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A side-by-side form check for the bottom position of a push-up, showing the common mistake next to the correct technique so you can spot it in your own sets.",
   "instructions": [
     "Start in a high plank and lower yourself under control.",
@@ -18,5 +19,23 @@
     "Use a mirror or film a set from the side to check your own position.",
     "Fix the cue before adding weight, and rest between sets so form stays clean."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

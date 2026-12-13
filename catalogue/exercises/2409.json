@@ -12,6 +12,7 @@
   "needs": [
     "bench"
   ],
+  "hidden": true,
   "description": "Lying on your back with a weighted head harness, you lift your chin toward your chest to train the neck flexors.",
   "instructions": [
     "Lie on your back on a bench with your head past the edge and the harness fitted.",
@@ -20,5 +21,14 @@
     "Pause briefly at the top.",
     "Lower under control and keep the weight light with smooth reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "trapezius"
+    ],
+    "secondaries": [],
+    "weights": {
+      "trapezius": 1
+    }
+  },
   "textSource": "opengym"
 }

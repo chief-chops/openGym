@@ -12,6 +12,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "0296",
   "description": "A press with dumbbells held close together that shifts the work toward the triceps and inner chest.",
   "instructions": [
     "Lie on a bench with a dumbbell in each hand pressed together over your chest.",
@@ -20,6 +21,22 @@
     "Press back up while keeping the weights touching.",
     "Keep your wrists straight."
   ],
-  "textSource": "opengym",
-  "maleVariant": "1731"
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [
+      "chest",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "triceps": 1,
+      "chest": 0.8,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
+  "maleVariant": "1731",
+  "textSource": "opengym"
 }

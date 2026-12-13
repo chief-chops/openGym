@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "A running-in-place move where you twist to bring the elbow to the lifted knee. It raises your heart rate and engages the trunk.",
   "instructions": [
     "Stand tall with your hands behind your head.",
@@ -20,5 +21,19 @@
     "Land softly on the balls of your feet.",
     "Go for 30-60 seconds."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

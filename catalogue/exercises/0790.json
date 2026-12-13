@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lifting a bent knee out to the side while standing. It works the outer hip and glutes and trains balance.",
   "instructions": [
     "Stand tall and hold onto a support if needed.",
@@ -17,5 +18,14 @@
     "Lower with control.",
     "Finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [],
+    "weights": {
+      "gluteal": 1
+    }
+  },
   "textSource": "opengym"
 }

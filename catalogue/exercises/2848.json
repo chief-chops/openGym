@@ -10,6 +10,7 @@
     "glutes"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "A side-plank style Pilates move where one leg lifts, challenging the obliques and shoulders.",
   "instructions": [
     "Start in a side plank on one hand.",

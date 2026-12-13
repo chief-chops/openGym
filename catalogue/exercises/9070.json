@@ -10,6 +10,7 @@
     "quadriceps"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "Small, quick hops off the balls of both feet. It builds calf and ankle stiffness and bounce.",
   "instructions": [
     "Stand tall with your knees nearly straight.",
@@ -19,5 +20,21 @@
     "Stay light and quiet on landing.",
     "Go for a set time or number of hops."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

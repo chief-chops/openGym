@@ -1,6 +1,6 @@
 {
   "id": "2289",
-  "name": "lever calf press",
+  "name": "machine calf raise",
   "bodyPart": "lower legs",
   "equipment": "leverage machine",
   "machineKind": "calf-raise",
@@ -20,9 +20,12 @@
     "Repeat for the desired number of repetitions."
   ],
   "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
     "weights": {
-      "calves": 1,
-      "hamstring": 0
+      "calves": 1
     }
   },
   "textSource": "exercisedb"

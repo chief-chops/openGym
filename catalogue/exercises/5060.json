@@ -10,6 +10,7 @@
     "sternocleidomastoid"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Lying face down, you gently lift your head. It trains the muscles at the back of the neck.",
   "instructions": [
     "Lie face down with your forehead on the floor or a towel.",

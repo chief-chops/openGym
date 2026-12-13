@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A pull-up with an underhand grip. Puts extra emphasis on the biceps along with the lats.",
   "instructions": [
     "Grab the pull-up bar with an underhand grip, hands shoulder-width apart.",
@@ -18,6 +19,28 @@
     "Pause for a moment at the top, then slowly lower your body back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.6,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "femaleVariant": "3895",
   "textSource": "exercisedb"
 }

@@ -9,6 +9,7 @@
     "trapezius"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Lying face down, you lift the head slightly to train the back of the neck.",
   "instructions": [
     "Lie face down with your forehead hanging near the edge of a bench or resting just off the floor.",
@@ -18,5 +19,14 @@
     "Lower slowly.",
     "Use small, controlled reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "trapezius"
+    ],
+    "secondaries": [],
+    "weights": {
+      "trapezius": 1
+    }
+  },
   "textSource": "opengym"
 }

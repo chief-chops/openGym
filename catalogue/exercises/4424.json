@@ -12,6 +12,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "mergedInto": "3654",
   "description": "A bodyweight row under a rack-mounted barbell with a close overhand grip, targeting the upper back and lats.",
   "instructions": [
     "Set a barbell in a rack at about waist height.",
@@ -20,5 +21,27 @@
     "Pull your chest to the bar and squeeze your shoulder blades.",
     "Lower with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

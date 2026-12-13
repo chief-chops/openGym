@@ -1,6 +1,6 @@
 {
   "id": "0052",
-  "name": "barbell jm bench press",
+  "name": "barbell jm press",
   "bodyPart": "upper arms",
   "equipment": "barbell",
   "target": "triceps",
@@ -17,6 +17,15 @@
     "Push the barbell back up to the starting position, fully extending your arms.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "3028",
   "textSource": "exercisedb"
 }

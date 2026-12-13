@@ -10,6 +10,7 @@
     "quadriceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "An air bike crunch with band tension for extra work on the abs and hips.",
   "instructions": [
     "Lie on your back, hands behind your head, band around your feet.",
@@ -19,5 +20,17 @@
     "Alternate in a pedalling motion.",
     "Keep a steady rhythm."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

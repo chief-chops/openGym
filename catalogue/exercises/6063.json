@@ -10,6 +10,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "mergedInto": "0297",
   "description": "A seated one-arm curl with your elbow braced on your thigh. It isolates the biceps.",
   "instructions": [
     "Sit with feet wide, a bottle in one hand, and rest your elbow on your inner thigh.",
@@ -18,5 +19,19 @@
     "Squeeze your biceps at the top.",
     "Lower slowly, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

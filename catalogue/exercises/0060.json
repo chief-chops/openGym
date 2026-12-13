@@ -11,6 +11,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "0057",
   "description": "The classic skull crusher: lower the bar to the forehead and extend the arms. Isolates the triceps.",
   "instructions": [
     "Lie flat on a bench with your feet flat on the ground and your head at the end of the bench.",
@@ -19,5 +20,14 @@
     "Pause for a moment when the barbell is just above your forehead, then extend your arms back up to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "exercisedb"
 }

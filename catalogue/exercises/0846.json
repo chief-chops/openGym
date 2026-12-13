@@ -9,6 +9,7 @@
     "lower back"
   ],
   "category": "strength",
+  "mergedInto": "0687",
   "description": "A seated Russian twist holding a weight, rotating side to side. It trains the obliques and abs.",
   "instructions": [
     "Sit on the ground with your knees bent and your feet flat on the floor.",
@@ -18,6 +19,20 @@
     "Pause for a moment, then twist your torso to the left, bringing the weight or medicine ball towards the floor on your left side.",
     "Continue alternating sides for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "femaleVariant": "2559",
   "textSource": "exercisedb"
 }

@@ -10,6 +10,7 @@
     "glutes"
   ],
   "category": "isometric",
+  "hidden": true,
   "description": "A side plank with a pulling arm motion, to build core stability and shoulder strength.",
   "instructions": [
     "Get into a side plank on your forearm with your body in a straight line.",
@@ -18,6 +19,24 @@
     "Keep your hips lifted.",
     "Finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "obliques"
+    ],
+    "secondaries": [
+      "abs",
+      "gluteal",
+      "lower-back",
+      "front-delts"
+    ],
+    "weights": {
+      "obliques": 1,
+      "abs": 0.6,
+      "gluteal": 0.4,
+      "lower-back": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "femaleVariant": "6093",
   "textSource": "opengym"
 }

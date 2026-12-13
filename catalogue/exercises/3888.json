@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "olympic",
+  "hidden": true,
   "description": "A one-armed dumbbell snatch, pulling the weight from the floor to overhead in one explosive movement. It trains the hips, legs and shoulders.",
   "instructions": [
     "Stand with your feet shoulder-width apart, holding a dumbbell in one hand with an overhand grip.",
@@ -24,21 +25,39 @@
   "muscleMap": {
     "bodyPart": "full body",
     "primaries": [
-      "quadriceps",
+      "front-delts",
       "gluteal",
       "hamstring",
-      "trapezius",
-      "front-delts"
+      "quadriceps"
     ],
     "secondaries": [
-      "calves",
-      "forearm",
-      "triceps",
+      "trapezius",
       "lower-back",
       "abs",
+      "adductors",
+      "side-delts",
+      "triceps",
       "obliques",
-      "side-delts"
-    ]
+      "upper-back",
+      "calves",
+      "forearm"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "gluteal": 1,
+      "hamstring": 1,
+      "quadriceps": 1,
+      "trapezius": 0.7,
+      "lower-back": 0.6,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "side-delts": 0.4,
+      "triceps": 0.4,
+      "obliques": 0.3,
+      "upper-back": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2
+    }
   },
   "femaleVariant": "5786",
   "textSource": "exercisedb"

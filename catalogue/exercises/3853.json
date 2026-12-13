@@ -10,6 +10,7 @@
     "hip flexors"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A standing leg lift to the side against band tension. It trains your outer hips and glutes.",
   "instructions": [
     "Loop the band around your ankles or anchor it to one foot.",
@@ -18,5 +19,14 @@
     "Return slowly.",
     "Finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [],
+    "weights": {
+      "gluteal": 1
+    }
+  },
   "textSource": "opengym"
 }

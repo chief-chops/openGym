@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A reverse crunch that flows into a dead bug, training lower abs and control of the trunk.",
   "instructions": [
     "Lie on your back with knees bent over your hips.",
@@ -18,5 +19,17 @@
     "Return to the start, then repeat on the other side.",
     "Keep your lower back flat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

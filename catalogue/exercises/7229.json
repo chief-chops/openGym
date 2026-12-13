@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "From a plank you slide a kettlebell under your body from one hand to the other. It works the core and shoulder stability.",
   "instructions": [
     "Start in a high plank with a kettlebell beside one hand.",
@@ -18,5 +19,23 @@
     "Place it down on the other side.",
     "Keep your hips level and repeat in the other direction."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

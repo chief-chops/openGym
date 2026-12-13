@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A push-up pushed fast enough for your hands to leave the floor. Builds upper-body power.",
   "instructions": [
     "Start in a high plank with hands under shoulders.",
@@ -19,5 +20,23 @@
     "Go straight into the next rep.",
     "Keep your body in a straight line."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

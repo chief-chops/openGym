@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A lying leg raise on a bosu ball that adds an unstable surface to challenge the lower abs and balance.",
   "instructions": [
     "Lie back on a bosu ball with your lower back supported and your hands holding it lightly.",
@@ -18,5 +19,16 @@
     "Lower it and switch to the other leg.",
     "Keep your torso steady and move with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

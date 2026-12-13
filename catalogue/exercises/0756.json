@@ -1,6 +1,6 @@
 {
   "id": "0756",
-  "name": "smith hip raise",
+  "name": "smith machine hip raise",
   "bodyPart": "waist",
   "equipment": "smith machine",
   "machineKind": "smith",
@@ -19,5 +19,17 @@
     "Hold for a moment at the top, then slowly lower your hips back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "hip-flexors"
+    ],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 0.4
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -11,6 +11,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push-up with feet in the straps where one knee drives toward the elbow as you lower.",
   "instructions": [
     "Put your feet in the straps and set a high plank.",
@@ -20,5 +21,23 @@
     "Alternate sides each rep.",
     "Keep your hips low and steady."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

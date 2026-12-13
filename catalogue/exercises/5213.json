@@ -10,6 +10,7 @@
     "quadriceps"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "A mountain climber in plank position, a second variation. It raises your heart rate and works the core.",
   "instructions": [
     "Start in a high plank with hands under shoulders.",
@@ -19,5 +20,23 @@
     "Keep your hips low and level.",
     "Continue for 20-40 seconds."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

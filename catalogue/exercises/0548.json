@@ -10,6 +10,7 @@
     "hamstrings"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A wide stance pull where you drive through your legs and row a kettlebell up to chest height. Hits the traps, shoulders and hips.",
   "instructions": [
     "Stand with your feet wider than shoulder-width apart, toes pointing outwards.",
@@ -19,5 +20,37 @@
     "As you pull the kettlebell up, keep your elbows high and wide, and squeeze your shoulder blades together.",
     "Lower the kettlebell back down to the starting position and repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "trapezius",
+      "lower-back",
+      "abs",
+      "adductors",
+      "front-delts",
+      "upper-back",
+      "calves",
+      "forearm",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "quadriceps": 1,
+      "trapezius": 0.7,
+      "lower-back": 0.6,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "front-delts": 0.4,
+      "upper-back": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

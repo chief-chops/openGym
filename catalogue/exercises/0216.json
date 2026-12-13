@@ -9,6 +9,7 @@
     "triceps"
   ],
   "category": "strength",
+  "mergedInto": "5088",
   "description": "A seated cable shoulder rotation where the arm turns inward. It builds control of the rotator cuff and the shoulder.",
   "instructions": [
     "Set the cable at elbow height and sit on the floor side-on to it, legs straight.",
@@ -17,5 +18,17 @@
     "Pause, then let the forearm rotate back out slowly.",
     "Finish the reps, then turn around and switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "chest"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "chest": 0.4
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A quick forward kick that snaps out from the knee, building leg speed and balance.",
   "instructions": [
     "Stand in a fighting stance with your hands up.",

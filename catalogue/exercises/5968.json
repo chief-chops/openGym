@@ -12,6 +12,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A burpee with a trunk rotation on the jump, raising your heart rate while challenging the whole body.",
   "instructions": [
     "Stand with feet shoulder-width apart.",
@@ -21,5 +22,19 @@
     "Explode up, rotating your trunk as you jump, and land softly.",
     "Alternate twist directions each rep."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

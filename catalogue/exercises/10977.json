@@ -9,6 +9,7 @@
     "hamstrings"
   ],
   "category": "strength",
+  "mergedInto": "7328",
   "description": "Back extension holding a dumbbell. It trains the lower back and glutes.",
   "instructions": [
     "Set the pad at hip height and hold a dumbbell at your chest.",
@@ -18,5 +19,19 @@
     "Lower slowly.",
     "Do not overextend."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "lower-back",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "lower-back": 0.8,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

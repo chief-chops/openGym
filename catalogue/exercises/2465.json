@@ -11,6 +11,7 @@
     "quadriceps"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "A jumping jack with a band that raises your heart rate and adds a challenge to the hips and shoulders.",
   "instructions": [
     "Stand with a loop band around your thighs or ankles.",
@@ -20,5 +21,21 @@
     "Jump back to the start with your arms down.",
     "Keep a steady rhythm."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lying on your back, you raise one leg at a time. It works the lower abs and hip flexors.",
   "instructions": [
     "Lie flat on your back with your legs straight and arms at your sides.",
@@ -18,6 +19,17 @@
     "Lower it slowly while lifting the other leg.",
     "Keep alternating without arching your back."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "femaleVariant": "1613",
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0094",
   "description": "A seated trunk rotation with a barbell on your shoulders while balancing on a stability ball. It works the obliques and balance.",
   "instructions": [
     "Sit on a stability ball with a barbell across your upper back and your feet wide.",
@@ -18,5 +19,19 @@
     "Rotate to the other side.",
     "Keep the movement slow and controlled."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A move that moves from forearm plank to full push-up position, training the chest, arms and core.",
   "instructions": [
     "Start in a forearm plank with elbows under shoulders.",
@@ -18,5 +19,23 @@
     "Lower back to your forearms one arm at a time.",
     "Alternate the leading arm each rep and keep your hips level."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

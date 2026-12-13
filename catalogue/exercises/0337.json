@@ -1,6 +1,6 @@
 {
   "id": "0337",
-  "name": "dumbbell lying extension (across face)",
+  "name": "dumbbell lying triceps extension across face",
   "bodyPart": "upper arms",
   "equipment": "dumbbell",
   "target": "triceps",
@@ -19,6 +19,15 @@
     "Pause for a moment, then contract your triceps to bring the dumbbell back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "2586",
   "textSource": "exercisedb"
 }

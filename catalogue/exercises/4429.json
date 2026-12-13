@@ -9,6 +9,7 @@
     "trapezius"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A gentle neck exercise lying on your side and lifting the head against light resistance to strengthen the side neck muscles.",
   "instructions": [
     "Lie on your side with your head supported at the edge of the bench.",
@@ -17,5 +18,14 @@
     "Pause, then lower under control.",
     "Complete your reps, then switch sides. Use light weight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "trapezius"
+    ],
+    "secondaries": [],
+    "weights": {
+      "trapezius": 1
+    }
+  },
   "textSource": "opengym"
 }

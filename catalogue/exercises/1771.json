@@ -9,6 +9,7 @@
     "chest"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A kneeling bodyweight triceps press with elbows kept tight to your sides. Builds triceps strength without equipment.",
   "instructions": [
     "Kneel down on the ground with your knees hip-width apart.",
@@ -18,6 +19,15 @@
     "Pause for a moment at the bottom, then push through your hands to straighten your arms and return to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "3036",
   "textSource": "exercisedb"
 }

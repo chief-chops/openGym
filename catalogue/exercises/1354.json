@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "Lift a medicine ball overhead and slam it into the floor with force. It builds full body power and trains the lats, core and shoulders.",
   "instructions": [
     "Stand with your feet shoulder-width apart, holding a medicine ball with both hands above your head.",

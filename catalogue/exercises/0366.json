@@ -1,6 +1,6 @@
 {
   "id": "0366",
-  "name": "dumbbell over bench one arm neutral wrist curl",
+  "name": "dumbbell over bench single arm neutral wrist curl",
   "bodyPart": "upper arms",
   "equipment": "dumbbell",
   "target": "forearms",
@@ -15,6 +15,15 @@
     "Pause for a moment at the top, then slowly lower the dumbbell back to the starting position.",
     "Repeat for the desired number of repetitions, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "femaleVariant": "2629",
   "textSource": "exercisedb"
 }

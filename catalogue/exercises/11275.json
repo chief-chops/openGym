@@ -11,6 +11,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A side plank held while you row a cable. It trains the core, shoulders and back at the same time.",
   "instructions": [
     "Set up in a side plank with a low cable handle in your top hand.",
@@ -19,5 +20,23 @@
     "Keep your hips high and stable.",
     "Extend slowly, finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "obliques"
+    ],
+    "secondaries": [
+      "abs",
+      "gluteal",
+      "lower-back",
+      "front-delts"
+    ],
+    "weights": {
+      "obliques": 1,
+      "abs": 0.6,
+      "gluteal": 0.4,
+      "lower-back": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

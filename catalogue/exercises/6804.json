@@ -11,6 +11,7 @@
     "lats"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "From a plank you alternately pull one arm up toward your chest as if climbing. It builds core stability and shoulder control.",
   "instructions": [
     "Start in a forearm or high plank with your body in a straight line.",
@@ -19,5 +20,27 @@
     "Return it to the floor under control.",
     "Alternate arms without rocking your hips."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

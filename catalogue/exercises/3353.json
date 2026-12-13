@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "11279",
   "description": "A single arm overhead extension on a high pulley that stretches and loads the long head of the triceps.",
   "instructions": [
     "Face away from a high pulley and hold the handle overhead with one hand.",
@@ -17,5 +18,14 @@
     "Keep your upper arm still.",
     "Return slowly and switch arms after the set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

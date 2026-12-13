@@ -9,6 +9,7 @@
     "lower abs"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated tuck crunch holding a dumbbell to work the abs and hip flexors under load.",
   "instructions": [
     "Sit on the floor holding a dumbbell at your chest and lean back slightly.",
@@ -17,5 +18,17 @@
     "Extend your legs back out under control.",
     "Keep your spine long throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

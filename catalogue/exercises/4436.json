@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "A low-impact move stepping one leg out at a time, raising your heart rate while working the legs.",
   "instructions": [
     "Stand with feet together and hands in front of your chest.",

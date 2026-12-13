@@ -10,6 +10,7 @@
     "quadriceps"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "Jump rope while hopping side to side to raise your heart rate and improve agility.",
   "instructions": [
     "Hold the rope handles and stand tall.",
@@ -18,5 +19,21 @@
     "Land softly on the balls of your feet.",
     "Keep a steady rhythm."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

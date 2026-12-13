@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Support yourself on parallel bars and lift your legs to train the lower abs and hip flexors.",
   "instructions": [
     "Support yourself on parallel bars with straight arms and shoulders down.",
@@ -18,5 +19,16 @@
     "Lower slowly without swinging.",
     "Keep your torso still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

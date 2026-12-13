@@ -1,6 +1,6 @@
 {
   "id": "1393",
-  "name": "smith one leg floor calf raise",
+  "name": "smith machine single leg floor calf raise",
   "bodyPart": "lower legs",
   "equipment": "smith machine",
   "machineKind": "smith",
@@ -22,7 +22,10 @@
     "primaries": [
       "calves"
     ],
-    "secondaries": []
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
   },
   "femaleVariant": "2672",
   "textSource": "exercisedb"

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push-up with a knee tuck toward the chest at the top. It combines upper body pressing with an ab crunch.",
   "instructions": [
     "Start in a push-up position with a straight body.",
@@ -19,5 +20,23 @@
     "Return the leg and repeat on the other side.",
     "Keep your hips level."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

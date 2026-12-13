@@ -1,6 +1,6 @@
 {
   "id": "6516",
-  "name": "lever bent over wide grip row (with chest support)",
+  "name": "machine bent over wide grip row chest supported",
   "bodyPart": "back",
   "equipment": "leverage machine",
   "machineKind": "t-bar-row",
@@ -19,5 +19,33 @@
     "Squeeze your shoulder blades together.",
     "Return slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "upper-back"
+    ],
+    "secondaries": [
+      "lats",
+      "rear-delts",
+      "biceps",
+      "lower-back",
+      "trapezius",
+      "abs",
+      "forearm",
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "upper-back": 1,
+      "lats": 0.8,
+      "rear-delts": 0.5,
+      "biceps": 0.3,
+      "lower-back": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2,
+      "gluteal": 0.2,
+      "hamstring": 0.2
+    }
+  },
   "textSource": "opengym"
 }

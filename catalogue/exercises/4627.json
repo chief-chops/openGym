@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "isometric",
+  "hidden": true,
   "description": "A plank where you lift a dumbbell and the opposite leg at once, testing your balance and core control.",
   "instructions": [
     "Start in a high plank with a dumbbell in one hand.",
@@ -17,5 +18,23 @@
     "Lower both under control.",
     "Alternate sides each rep."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

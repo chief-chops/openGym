@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "1162",
   "description": "An overhead press done standing. It builds shoulder strength and total-body stability.",
   "instructions": [
     "Hold the bar at shoulder height with hands just outside shoulder-width.",
@@ -20,5 +21,25 @@
     "Lower the bar back to your shoulders.",
     "Avoid leaning back."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "opengym"
 }

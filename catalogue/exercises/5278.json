@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push-up from your knees with hands set at staggered heights. It builds the chest in a more manageable way.",
   "instructions": [
     "Kneel and place your hands on the floor, one slightly forward of the other.",
@@ -19,5 +20,23 @@
     "Keep your elbows at about 45 degrees.",
     "Switch hand positions on the next set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

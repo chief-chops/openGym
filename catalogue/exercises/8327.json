@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A curl variation where the elbows travel back as you pull, putting the biceps under steady band tension.",
   "instructions": [
     "Stand on the band with feet hip-width apart and hold the handles at your thighs.",
@@ -17,5 +18,19 @@
     "Squeeze at the top for a moment.",
     "Lower under control until your arms are straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

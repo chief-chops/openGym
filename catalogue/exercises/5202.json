@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A kneeling crunch pulled down against a resistance band. It adds load to the abs.",
   "instructions": [
     "Anchor the band overhead and kneel facing it.",
@@ -17,5 +18,17 @@
     "Squeeze your abs at the bottom.",
     "Return slowly to the start without sitting back on your heels."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

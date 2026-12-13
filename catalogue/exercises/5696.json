@@ -11,6 +11,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A heavier biceps curl that uses a small hip swing to get the bar past the sticking point. It lets you overload the biceps on the way up.",
   "instructions": [
     "Stand holding a barbell with an underhand grip, arms straight.",
@@ -19,5 +20,19 @@
     "Lower the bar slowly, resisting its weight.",
     "Reset your posture before the next rep."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

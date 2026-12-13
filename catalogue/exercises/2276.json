@@ -1,6 +1,6 @@
 {
   "id": "2276",
-  "name": "lever lying crunch",
+  "name": "machine lying crunch",
   "bodyPart": "waist",
   "equipment": "leverage machine",
   "machineKind": "ab-machine",
@@ -19,5 +19,17 @@
     "Lower slowly back to the start.",
     "Repeat for the planned reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

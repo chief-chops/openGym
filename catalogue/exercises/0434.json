@@ -9,6 +9,7 @@
     "lower back"
   ],
   "category": "strength",
+  "mergedInto": "0432",
   "description": "You hinge at the hips with nearly straight legs and lower dumbbells down your legs. It builds the hamstrings and glutes.",
   "instructions": [
     "Stand with your feet shoulder-width apart, holding a dumbbell in each hand with an overhand grip.",
@@ -20,14 +21,32 @@
   "muscleMap": {
     "primaries": [
       "gluteal",
-      "hamstring"
+      "hamstring",
+      "lower-back"
     ],
     "secondaries": [
-      "lower-back",
-      "quadriceps",
+      "trapezius",
+      "abs",
       "adductors",
-      "calves"
-    ]
+      "calves",
+      "upper-back",
+      "forearm",
+      "lats",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "trapezius": 0.7,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "calves": 0.4,
+      "upper-back": 0.4,
+      "forearm": 0.2,
+      "lats": 0.2,
+      "obliques": 0.2
+    }
   },
   "textSource": "exercisedb"
 }

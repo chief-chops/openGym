@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "A kneeling Pilates side kick that works the outer hip and core stability.",
   "instructions": [
     "Kneel on one knee with the opposite leg extended to the side.",

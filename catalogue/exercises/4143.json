@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A kickback with a band for the back of the arm.",
   "instructions": [
     "Stand on the band and hinge forward holding the other end.",
@@ -17,5 +18,14 @@
     "Squeeze your triceps.",
     "Return slowly, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "trapezius"
   ],
   "category": "calisthenics",
+  "mergedInto": "0406",
   "description": "A shoulder shrug without weight for warming up or light trap work.",
   "instructions": [
     "Stand tall with arms by your sides.",
@@ -17,5 +18,21 @@
     "Lower them slowly.",
     "Avoid rolling your shoulders."
   ],
+  "muscleMap": {
+    "primaries": [
+      "trapezius"
+    ],
+    "secondaries": [
+      "forearm",
+      "upper-back",
+      "lower-back"
+    ],
+    "weights": {
+      "trapezius": 1,
+      "forearm": 0.4,
+      "upper-back": 0.4,
+      "lower-back": 0.3
+    }
+  },
   "textSource": "opengym"
 }

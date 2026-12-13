@@ -10,6 +10,7 @@
     "upper chest"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Standing chest press against a band anchored behind you.",
   "instructions": [
     "Anchor a band behind you and hold the ends at chest height.",
@@ -18,5 +19,23 @@
     "Return slowly.",
     "Keep your core braced."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "mergedInto": "0832",
   "description": "A crunch held at the top to keep the abs under tension. Simple and burns quickly.",
   "instructions": [
     "Lie on your back with knees bent and feet flat.",
@@ -18,5 +19,17 @@
     "Hold the top position for 20-30 seconds, breathing steadily.",
     "Lower down with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

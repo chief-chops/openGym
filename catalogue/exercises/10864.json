@@ -9,6 +9,7 @@
     "hamstrings"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Stepping up onto a tall box. It builds the quads and glutes.",
   "instructions": [
     "Stand facing a high box.",
@@ -18,5 +19,21 @@
     "Step down with control.",
     "Switch leading legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

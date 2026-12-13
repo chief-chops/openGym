@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A shadow-boxing drill pairing a forward step with a punch for cardio and coordination.",
   "instructions": [
     "Stand in a boxing stance with fists up.",

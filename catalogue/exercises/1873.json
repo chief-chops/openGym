@@ -1,6 +1,6 @@
 {
   "id": "1873",
-  "name": "lever leg extension (plate loaded)",
+  "name": "plate loaded machine leg extension",
   "bodyPart": "upper legs",
   "equipment": "leverage machine",
   "machineKind": "leg-extension",
@@ -17,5 +17,14 @@
     "Squeeze your quads at the top.",
     "Lower slowly under control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "quadriceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "quadriceps": 1
+    }
+  },
   "textSource": "opengym"
 }

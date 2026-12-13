@@ -12,6 +12,7 @@
     "side delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A push press with the bar behind the neck. It builds overhead power.",
   "instructions": [
     "Hold a barbell on your upper back with a wide grip.",
@@ -20,5 +21,21 @@
     "Lock out your arms.",
     "Lower the bar back to your shoulders."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts",
+      "triceps"
+    ],
+    "secondaries": [
+      "side-delts",
+      "abs"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 1,
+      "side-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

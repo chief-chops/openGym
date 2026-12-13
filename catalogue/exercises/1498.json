@@ -9,6 +9,7 @@
     "obliques"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A decline sit-up with a band adding resistance. It trains the abs through a long range.",
   "instructions": [
     "Anchor a band behind you and hold the other end at your chest.",
@@ -17,6 +18,17 @@
     "Pause at the top without pulling on your neck.",
     "Lower back down slowly under control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "femaleVariant": "3840",
   "textSource": "opengym"
 }

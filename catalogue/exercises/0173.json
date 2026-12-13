@@ -16,6 +16,15 @@
     "Straighten your arms to bring the bar back up.",
     "Keep your elbows pointing up and close to your head."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "3052",
   "textSource": "exercisedb"
 }

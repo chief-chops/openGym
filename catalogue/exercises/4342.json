@@ -13,6 +13,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "0308",
   "description": "A dumbbell fly where you rotate your wrists through the movement for a stronger chest squeeze.",
   "instructions": [
     "Lie on a bench with a dumbbell in each hand above your chest, palms facing in.",
@@ -21,5 +22,17 @@
     "Bring the dumbbells back together, twisting them to finish with palms inward.",
     "Control the weight on the way down."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

@@ -1,6 +1,6 @@
 {
   "id": "0773",
-  "name": "smith standing leg calf raise",
+  "name": "smith machine calf raise",
   "bodyPart": "lower legs",
   "equipment": "smith machine",
   "machineKind": "smith",
@@ -23,7 +23,10 @@
     "primaries": [
       "calves"
     ],
-    "secondaries": []
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
   },
   "femaleVariant": "2655",
   "textSource": "exercisedb"

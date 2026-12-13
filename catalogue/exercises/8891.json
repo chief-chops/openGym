@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Hinging forward with a weighted bag on your back trains the hamstrings, glutes and lower back. It teaches a strong hip hinge.",
   "instructions": [
     "Place the weighted bag across your upper back and hold it in place.",
@@ -19,5 +20,23 @@
     "Drive your hips forward to stand tall again.",
     "Keep your neck neutral all the way."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "adductors",
+      "abs"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "adductors": 0.4,
+      "abs": 0.3
+    }
+  },
   "textSource": "opengym"
 }

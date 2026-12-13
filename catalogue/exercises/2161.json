@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A standing or all fours kickback with a band that targets the glutes one leg at a time.",
   "instructions": [
     "Loop a band around your ankles or anchor it and loop it around one foot.",
@@ -17,5 +18,23 @@
     "Squeeze your glute and avoid arching your lower back.",
     "Return slowly, finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

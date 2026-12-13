@@ -8,6 +8,7 @@
     "glutes"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Seated, you press your knees outward. It trains the outer hips.",
   "instructions": [
     "Sit tall with your knees bent and feet on the floor.",
@@ -17,5 +18,14 @@
     "Release slowly.",
     "Keep your back straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [],
+    "weights": {
+      "gluteal": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -1,6 +1,6 @@
 {
   "id": "1519",
-  "name": "smith good morning off pins",
+  "name": "smith machine goodmorning off pins",
   "bodyPart": "upper legs",
   "equipment": "smith machine",
   "machineKind": "smith",
@@ -19,5 +19,23 @@
     "Stop when your torso is near parallel with the floor.",
     "Drive your hips forward to stand, then return the bar to the pins when done."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "adductors",
+      "abs"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "adductors": 0.4,
+      "abs": 0.3
+    }
+  },
   "textSource": "opengym"
 }

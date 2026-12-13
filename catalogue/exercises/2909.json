@@ -12,6 +12,7 @@
     "glutes"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A pull from low to chest height on a sled, using hip drive. It trains the shoulders and upper back with a bit of power.",
   "instructions": [
     "Stand facing the sled and hold the handles or rope with arms long.",
@@ -20,5 +21,37 @@
     "Pause briefly at the top.",
     "Lower under control and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "trapezius",
+      "lower-back",
+      "abs",
+      "adductors",
+      "front-delts",
+      "upper-back",
+      "calves",
+      "forearm",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "quadriceps": 1,
+      "trapezius": 0.7,
+      "lower-back": 0.6,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "front-delts": 0.4,
+      "upper-back": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

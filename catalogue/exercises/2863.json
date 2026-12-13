@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "A bridge that lifts the hips and adds a leg raise, working the glutes and hamstrings.",
   "instructions": [
     "Lie on your back with knees bent.",
@@ -18,5 +19,21 @@
     "Lower it and switch legs.",
     "Roll down slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

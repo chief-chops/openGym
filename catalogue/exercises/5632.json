@@ -10,6 +10,7 @@
     "upper back"
   ],
   "category": "strength",
+  "mergedInto": "0120",
   "description": "Upright row with a shoulder-width grip.",
   "instructions": [
     "Stand holding a barbell at your thighs with hands shoulder width.",
@@ -18,6 +19,26 @@
     "Lower slowly.",
     "Keep the bar close."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts",
+      "trapezius"
+    ],
+    "secondaries": [
+      "biceps",
+      "front-delts",
+      "forearm",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 1,
+      "biceps": 0.3,
+      "front-delts": 0.3,
+      "forearm": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "femaleVariant": "2366",
   "textSource": "opengym"
 }

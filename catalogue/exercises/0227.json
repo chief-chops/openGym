@@ -26,9 +26,12 @@
       "chest"
     ],
     "secondaries": [
-      "upper-back",
-      "trapezius"
-    ]
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
   },
   "textSource": "exercisedb"
 }

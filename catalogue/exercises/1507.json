@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A standing hip flexion with a band around the foot or leg. It trains the hip flexors and quads.",
   "instructions": [
     "Attach a band to a low anchor and loop it around one ankle.",
@@ -18,5 +19,19 @@
     "Pause briefly, then lower with control.",
     "Finish your reps and switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [
+      "quadriceps"
+    ],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

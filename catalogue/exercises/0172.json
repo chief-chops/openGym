@@ -1,6 +1,6 @@
 {
   "id": "0172",
-  "name": "cable incline pushdown",
+  "name": "cable incline triceps pushdown",
   "bodyPart": "back",
   "equipment": "cable",
   "target": "lats",
@@ -17,6 +17,15 @@
     "Squeeze your back at the bottom.",
     "Let the bar rise slowly until your arms are straight overhead again."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "3051",
   "textSource": "exercisedb"
 }

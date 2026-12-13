@@ -11,6 +11,7 @@
     "biceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A low-incline dumbbell press with palms facing you. The reverse grip puts extra focus on the upper chest.",
   "instructions": [
     "Set a bench to about 30 degrees and lie back with dumbbells held palms facing you.",
@@ -19,5 +20,21 @@
     "Lower slowly back to your chest.",
     "Keep your elbows close to your body."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.5,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

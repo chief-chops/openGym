@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "A quadruped Pilates move with opposite arm and leg lifts for back stability.",
   "instructions": [
     "Start on all fours with hands under shoulders and knees under hips.",

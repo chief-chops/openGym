@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A floor hamstring curl using your own weight, alternating legs to keep it easy on the joints.",
   "instructions": [
     "Lie face down with your legs straight and your forehead on your hands.",
@@ -19,5 +20,21 @@
     "Repeat with the other leg.",
     "Alternate for the planned reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "hamstring"
+    ],
+    "secondaries": [
+      "calves",
+      "gluteal",
+      "lower-back"
+    ],
+    "weights": {
+      "hamstring": 1,
+      "calves": 0.4,
+      "gluteal": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

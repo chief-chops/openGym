@@ -11,6 +11,7 @@
     "grip muscles"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A wide-grip pull from a seated start position. It trains the lats and upper back with a lower starting load than a full pull-up.",
   "instructions": [
     "Sit under a pull-up bar and take a wide overhand grip.",
@@ -19,5 +20,27 @@
     "Squeeze your shoulder blades together at the top.",
     "Lower yourself slowly to full arm extension."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "rear-delts",
+      "abs",
+      "biceps",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "rear-delts": 0.4,
+      "abs": 0.3,
+      "biceps": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

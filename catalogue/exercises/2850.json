@@ -1,6 +1,6 @@
 {
   "id": "2850",
-  "name": "leg raise (bent knee)",
+  "name": "knee raise",
   "bodyPart": "waist",
   "equipment": "body weight",
   "target": "abs",
@@ -17,5 +17,16 @@
     "Lower slowly without arching.",
     "Keep your lower back on the floor."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

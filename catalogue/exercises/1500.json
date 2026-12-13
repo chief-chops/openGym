@@ -10,6 +10,7 @@
     "upper back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "An upright row where the band is held under both feet. It builds the shoulders and upper traps.",
   "instructions": [
     "Stand with both feet on the middle of the band and hold the ends in front of your thighs.",
@@ -18,5 +19,25 @@
     "Pause briefly without shrugging too high.",
     "Lower slowly back down."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts",
+      "trapezius"
+    ],
+    "secondaries": [
+      "biceps",
+      "front-delts",
+      "forearm",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 1,
+      "biceps": 0.3,
+      "front-delts": 0.3,
+      "forearm": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

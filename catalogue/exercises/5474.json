@@ -11,6 +11,7 @@
     "forearms"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Chin-up style pull-up with a close underhand grip that puts extra work on the biceps along with the lats.",
   "instructions": [
     "Grip the bar with palms facing you, hands close together.",
@@ -19,5 +20,27 @@
     "Lower under control to full arm extension.",
     "Keep your legs still and avoid swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.6,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

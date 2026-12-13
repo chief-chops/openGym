@@ -9,6 +9,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "mergedInto": "6359",
   "description": "Curl a kettlebell with only your wrists while your forearm rests on your thigh. It builds forearm strength and grip.",
   "instructions": [
     "Sit with your forearm on your thigh, palm up, holding a kettlebell.",
@@ -17,5 +18,14 @@
     "Squeeze at the top.",
     "Lower slowly and switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

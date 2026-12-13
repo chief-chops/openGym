@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "strength",
+  "mergedInto": "0608",
   "description": "A machine rotation that trains the abs and obliques with controlled twisting.",
   "instructions": [
     "Sit in the machine and secure your torso against the pads.",
@@ -19,5 +20,19 @@
     "Return to centre and rotate the other way.",
     "Go slowly and avoid momentum."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

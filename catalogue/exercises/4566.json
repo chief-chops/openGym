@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0860",
   "description": "A cable kickback with palms facing in, isolating the triceps.",
   "instructions": [
     "Set a low cable with a neutral grip handle and hinge forward at the hips.",
@@ -18,5 +19,14 @@
     "Squeeze your triceps for a moment.",
     "Return slowly and switch arms after the set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

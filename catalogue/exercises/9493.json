@@ -1,6 +1,6 @@
 {
   "id": "9493",
-  "name": "lever belt sumo squat",
+  "name": "machine belt sumo squat",
   "bodyPart": "upper legs",
   "equipment": "leverage machine",
   "machineKind": "belt-squat",
@@ -20,5 +20,31 @@
     "Lower until your thighs are about parallel.",
     "Drive through your feet to stand up."
   ],
+  "muscleMap": {
+    "primaries": [
+      "adductors",
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back",
+      "abs",
+      "upper-back",
+      "calves",
+      "obliques"
+    ],
+    "weights": {
+      "adductors": 1,
+      "gluteal": 1,
+      "quadriceps": 1,
+      "hamstring": 0.5,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "upper-back": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0190",
   "description": "A seated one-arm cable curl that keeps tension on the biceps. Good for fixing strength gaps between arms.",
   "instructions": [
     "Sit upright with a low cable handle in one hand.",
@@ -17,5 +18,19 @@
     "Squeeze at the top for a second.",
     "Lower under control, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

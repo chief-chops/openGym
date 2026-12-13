@@ -11,6 +11,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A plank where you lift and extend one leg at a time, testing core stability and strengthening the glutes.",
   "instructions": [
     "Get into a forearm or high plank with a flat back.",
@@ -19,5 +20,23 @@
     "Lower it with control.",
     "Repeat on the other leg and alternate."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

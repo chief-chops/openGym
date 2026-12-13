@@ -12,6 +12,7 @@
     "core"
   ],
   "category": "olympic",
+  "hidden": true,
   "description": "A power clean flowing straight into a front squat and overhead press. It is a big full-body power movement.",
   "instructions": [
     "Set up with the barbell over mid-foot and grip it just outside your knees.",
@@ -20,5 +21,37 @@
     "Drive up and press the bar overhead.",
     "Lower the bar to your shoulders and then to the floor with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "trapezius",
+      "lower-back",
+      "abs",
+      "adductors",
+      "front-delts",
+      "upper-back",
+      "calves",
+      "forearm",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "quadriceps": 1,
+      "trapezius": 0.7,
+      "lower-back": 0.6,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "front-delts": 0.4,
+      "upper-back": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

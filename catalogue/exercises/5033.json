@@ -1,6 +1,6 @@
 {
   "id": "5033",
-  "name": "cable single arm triceps pushdown (rope attachment)",
+  "name": "cable single arm triceps pushdown rope attachment",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "triceps",
@@ -17,6 +17,15 @@
     "Squeeze your triceps.",
     "Return slowly, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "7399",
   "textSource": "opengym"
 }

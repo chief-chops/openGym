@@ -1,6 +1,6 @@
 {
   "id": "2745",
-  "name": "smith reverse hyperextension",
+  "name": "smith machine reverse hyperextension",
   "bodyPart": "upper legs",
   "equipment": "smith machine",
   "machineKind": "smith",
@@ -18,5 +18,19 @@
     "Squeeze your glutes at the top.",
     "Lower slowly without swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "lower-back",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "lower-back": 0.8,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

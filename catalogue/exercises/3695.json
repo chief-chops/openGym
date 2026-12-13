@@ -10,6 +10,7 @@
     "upper chest"
   ],
   "category": "strength",
+  "mergedInto": "0289",
   "description": "A dumbbell bench press where you press one arm at a time, starting with both weights held high. It challenges chest strength and stability.",
   "instructions": [
     "Lie on a flat bench and press both dumbbells up above your chest.",
@@ -18,5 +19,21 @@
     "Repeat with the other arm, alternating each rep.",
     "Keep your feet planted and your back flat on the bench."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

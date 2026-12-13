@@ -8,6 +8,7 @@
     "abdominals"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Seated against a wall, you crunch from side to side. Works the obliques with back support.",
   "instructions": [
     "Sit on the floor with your back against a wall and your legs extended in front of you.",
@@ -18,5 +19,17 @@
     "Repeat on the other side.",
     "Continue alternating sides for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "exercisedb"
 }

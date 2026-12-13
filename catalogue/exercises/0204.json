@@ -1,6 +1,6 @@
 {
   "id": "0204",
-  "name": "cable rear drive",
+  "name": "cable rear delt fly",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "triceps",
@@ -16,6 +16,20 @@
     "Keeping your elbows stationary, pull the handle back towards your body, squeezing your triceps at the end of the movement.",
     "Slowly return the handle to the starting position and repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "femaleVariant": "3059",
   "textSource": "exercisedb"
 }

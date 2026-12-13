@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0423",
   "description": "Hold a kettlebell overhead in one hand and lower it behind your head. It isolates one triceps at a time.",
   "instructions": [
     "Stand tall with a kettlebell held overhead in one hand.",
@@ -17,5 +18,14 @@
     "Straighten your arm back to the top.",
     "Switch sides after your set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

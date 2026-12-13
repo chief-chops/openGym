@@ -11,6 +11,7 @@
     "lower back"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A hip thrust with your upper back on a bench, driving both hips up to train the glutes.",
   "instructions": [
     "Sit on the floor with your upper back against a bench and knees bent.",
@@ -20,5 +21,21 @@
     "Lower slowly.",
     "Repeat for the planned reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

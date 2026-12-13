@@ -9,6 +9,7 @@
     "trapezius"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A seated neck mobility drill moving the head forward and back.",
   "instructions": [
     "Sit tall with your shoulders relaxed.",

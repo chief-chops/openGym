@@ -1,6 +1,6 @@
 {
   "id": "5583",
-  "name": "lever ab coaster crunch",
+  "name": "machine ab coaster crunch",
   "bodyPart": "waist",
   "equipment": "leverage machine",
   "machineKind": "ab-machine",
@@ -18,5 +18,17 @@
     "Pause when your abs are fully squeezed.",
     "Return slowly without letting the weight stack touch down."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

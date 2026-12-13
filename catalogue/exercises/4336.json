@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0575",
   "description": "A biceps curl on a plate-loaded lever machine that guides the path. It builds the front of the upper arm.",
   "instructions": [
     "Adjust the seat so your elbows line up with the machine pivot.",
@@ -18,5 +19,19 @@
     "Squeeze your biceps at the top.",
     "Lower slowly until your arms are nearly straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

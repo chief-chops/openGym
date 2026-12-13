@@ -11,6 +11,7 @@
     "glutes"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "Skipping over a rope at a steady pace. Classic cardio that builds endurance and coordination.",
   "instructions": [
     "Hold the handles of the jump rope with your hands, palms facing inward.",
@@ -19,6 +20,22 @@
     "Land softly on the balls of your feet and repeat the jump as the rope comes around again.",
     "Continue jumping for the desired duration or number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "femaleVariant": "0511",
   "textSource": "exercisedb"
 }

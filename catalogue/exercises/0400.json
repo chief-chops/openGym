@@ -1,6 +1,6 @@
 {
   "id": "0400",
-  "name": "dumbbell seated one leg calf raise",
+  "name": "dumbbell seated single leg calf raise",
   "bodyPart": "lower legs",
   "equipment": "dumbbell",
   "target": "calves",
@@ -18,5 +18,14 @@
     "Pause for a moment at the top, then slowly lower your heel back down to the starting position.",
     "Repeat for the desired number of repetitions, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "exercisedb"
 }

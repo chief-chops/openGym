@@ -8,6 +8,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "4338",
   "description": "Chest down on an incline bench, you curl an EZ bar from a hanging position. It isolates the biceps with a strict range.",
   "instructions": [
     "Stand with your feet shoulder-width apart and hold the ez barbell with an underhand grip, palms facing up.",
@@ -17,5 +18,19 @@
     "Inhale and slowly lower the barbell back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

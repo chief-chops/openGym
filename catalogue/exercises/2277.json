@@ -11,6 +11,7 @@
     "upper chest"
   ],
   "category": "strength",
+  "mergedInto": "0576",
   "description": "A plate-loaded chest press that trains the pecs and triceps along a guided path.",
   "instructions": [
     "Adjust the seat so the handles are at mid-chest height.",
@@ -20,5 +21,21 @@
     "Return slowly until you feel a stretch in the chest.",
     "Repeat for the planned reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

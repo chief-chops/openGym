@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "strength",
+  "mergedInto": "0687",
   "description": "A seated rotation with a dumbbell for the obliques.",
   "instructions": [
     "Sit with knees bent and lean back slightly.",
@@ -19,6 +20,20 @@
     "Keep your chest lifted.",
     "Move with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "femaleVariant": "3450",
   "textSource": "opengym"
 }

@@ -11,6 +11,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0437",
   "description": "A vertical pull with a kettlebell that works the shoulders and upper traps.",
   "instructions": [
     "Stand tall holding a kettlebell with both hands in front of your thighs.",
@@ -19,5 +20,25 @@
     "Stop at about chest height.",
     "Lower slowly under control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts",
+      "trapezius"
+    ],
+    "secondaries": [
+      "biceps",
+      "front-delts",
+      "forearm",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 1,
+      "biceps": 0.3,
+      "front-delts": 0.3,
+      "forearm": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

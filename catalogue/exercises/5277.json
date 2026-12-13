@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "mergedInto": "0431",
   "description": "A step-up that emphasises the glutes by leaning slightly forward. It builds single-leg strength.",
   "instructions": [
     "Stand in front of a bench and place one foot on it.",
@@ -18,5 +19,21 @@
     "Lower slowly back down.",
     "Finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

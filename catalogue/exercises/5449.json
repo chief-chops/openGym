@@ -10,6 +10,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "mergedInto": "3687",
   "description": "Curl the dumbbells while dragging them up along your body, with elbows moving back. Keeps tension on the biceps.",
   "instructions": [
     "Stand tall with a dumbbell in each hand, palms forward.",
@@ -19,5 +20,19 @@
     "Lower slowly along the same path.",
     "Keep your torso still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

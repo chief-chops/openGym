@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A roundhouse-style kick that swings in an arc into the bag, building hip rotation and power.",
   "instructions": [
     "Stand in a fighting stance facing the bag.",

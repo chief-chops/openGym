@@ -11,6 +11,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "mergedInto": "9494",
   "description": "A Romanian deadlift on a belt-loaded lever machine using a straight bar. It builds the hamstrings and glutes while sparing the grip and spine from heavy free weight.",
   "instructions": [
     "Step into the machine, set the belt securely and hold the straight bar with an overhand grip.",
@@ -20,5 +21,37 @@
     "Drive your hips forward to stand back up.",
     "Squeeze your glutes at the top without leaning back."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring"
+    ],
+    "secondaries": [
+      "lower-back",
+      "trapezius",
+      "abs",
+      "adductors",
+      "calves",
+      "quadriceps",
+      "upper-back",
+      "forearm",
+      "lats",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 0.9,
+      "trapezius": 0.7,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "calves": 0.4,
+      "quadriceps": 0.4,
+      "upper-back": 0.4,
+      "forearm": 0.2,
+      "lats": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "isometric",
+  "hidden": true,
   "description": "A side plank with a bent top leg that you lift, challenging your obliques and outer hips.",
   "instructions": [
     "Lie on one side and prop yourself on your forearm.",
@@ -18,5 +19,16 @@
     "Lower it without dropping your hips.",
     "Finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

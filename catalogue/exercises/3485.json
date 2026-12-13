@@ -11,6 +11,7 @@
     "forearms"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A home row where you hang under a bar or broom handle set across two chairs, knees bent to make it easier. It trains the back and biceps.",
   "instructions": [
     "Set a sturdy bar across two stable chairs and lie underneath it.",
@@ -20,5 +21,27 @@
     "Lower slowly until your arms are straight again.",
     "Make sure the chairs cannot slide."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

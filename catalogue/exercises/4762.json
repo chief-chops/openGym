@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A hip extension on a glute ham developer. You hinge at the hips with a straight body to work the glutes and hamstrings.",
   "instructions": [
     "Set up on the GHD with your feet planted and hips just past the pad.",
@@ -18,5 +19,19 @@
     "Squeeze your glutes to raise back to a straight line.",
     "Do not arch past neutral at the top."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.4,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

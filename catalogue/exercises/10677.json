@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "Running with a loaded backpack to raise the effort. It builds endurance and leg strength.",
   "instructions": [
     "Strap a snug backpack with a modest load on your back.",

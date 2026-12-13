@@ -19,6 +19,20 @@
     "Lower with control.",
     "Keep your neck neutral."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lower-back"
+    ],
+    "secondaries": [
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lower-back": 1,
+      "gluteal": 0.6,
+      "hamstring": 0.6
+    }
+  },
   "femaleVariant": "3455",
   "textSource": "opengym"
 }

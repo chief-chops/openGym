@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "Pump your arms against the straps while holding your legs up. It builds core endurance.",
   "instructions": [
     "Lie on the carriage holding the straps.",

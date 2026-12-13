@@ -10,6 +10,7 @@
     "quadriceps"
   ],
   "category": "strength",
+  "mergedInto": "1163",
   "description": "Leg raise gripping a medicine ball between your feet. The extra load makes the lower abs work harder.",
   "instructions": [
     "Lie on your back with a medicine ball squeezed between your feet.",
@@ -18,5 +19,16 @@
     "Lower them slowly without letting your back arch.",
     "Keep your grip on the ball firm."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

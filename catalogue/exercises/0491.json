@@ -8,6 +8,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lying on an incline with straight legs, you raise your hips by lifting the legs. It works the lower abs.",
   "instructions": [
     "Lie on an incline bench with your back flat against the bench and your legs extended straight out in front of you.",
@@ -16,6 +17,18 @@
     "Pause for a moment at the top, then slowly lower your legs back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "hip-flexors"
+    ],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 0.4
+    }
+  },
   "femaleVariant": "2703",
   "textSource": "exercisedb"
 }

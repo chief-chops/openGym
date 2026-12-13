@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "You pull the knees up and twist across the body from a plank with the feet in the straps.",
   "instructions": [
     "Put your feet in the straps and set a high plank.",
@@ -19,5 +20,19 @@
     "Repeat to the other side.",
     "Keep your hands firmly planted."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

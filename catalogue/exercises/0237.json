@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0238",
   "description": "A straight-arm pulldown with a rope from a high pulley. Keep the arms nearly straight to isolate the lats.",
   "instructions": [
     "Attach a rope to the cable machine at the highest setting.",
@@ -19,5 +20,21 @@
     "Pause for a moment at the bottom, then slowly release the tension and return to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats"
+    ],
+    "secondaries": [
+      "rear-delts",
+      "triceps",
+      "upper-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "rear-delts": 0.4,
+      "triceps": 0.3,
+      "upper-back": 0.3
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A kick with the back leg that rises high and then drops down like an axe, training flexibility and control.",
   "instructions": [
     "Stand in a fighting stance with your hands up.",

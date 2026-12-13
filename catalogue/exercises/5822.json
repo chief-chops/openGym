@@ -11,6 +11,7 @@
     "rhomboids"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lie face down and lift your arms overhead in a Y. It builds the lower traps and the muscles that support the shoulder blades.",
   "instructions": [
     "Lie face down with arms stretched overhead in a Y.",
@@ -19,5 +20,21 @@
     "Hold briefly at the top.",
     "Lower with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts",
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "side-delts": 1,
+      "trapezius": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

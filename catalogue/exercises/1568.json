@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "4527",
   "description": "A one-armed kettlebell swing driven by the hips. It builds the posterior chain and conditioning.",
   "instructions": [
     "Stand with feet slightly wider than shoulders and hold a kettlebell with one hand.",
@@ -19,5 +20,37 @@
     "Keep your arm relaxed and your back flat.",
     "Let the bell fall back and hinge again, then switch hands after your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring"
+    ],
+    "secondaries": [
+      "lower-back",
+      "trapezius",
+      "abs",
+      "adductors",
+      "calves",
+      "quadriceps",
+      "upper-back",
+      "forearm",
+      "lats",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 0.9,
+      "trapezius": 0.7,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "calves": 0.4,
+      "quadriceps": 0.4,
+      "upper-back": 0.4,
+      "forearm": 0.2,
+      "lats": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -1,6 +1,6 @@
 {
   "id": "0599",
-  "name": "lever seated leg curl",
+  "name": "machine seated hamstring curl",
   "bodyPart": "upper legs",
   "equipment": "leverage machine",
   "machineKind": "leg-curl",
@@ -25,8 +25,15 @@
     ],
     "secondaries": [
       "calves",
-      "adductors"
-    ]
+      "gluteal",
+      "lower-back"
+    ],
+    "weights": {
+      "hamstring": 1,
+      "calves": 0.4,
+      "gluteal": 0.2,
+      "lower-back": 0.2
+    }
   },
   "femaleVariant": "2257",
   "textSource": "exercisedb"

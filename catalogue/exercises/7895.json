@@ -9,6 +9,7 @@
     "obliques"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A kneeling thoracic mobility move combining a rear fly and a thread-the-needle reach.",
   "instructions": [
     "Start on hands and knees.",

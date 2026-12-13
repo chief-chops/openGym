@@ -9,6 +9,7 @@
     "rotator cuff"
   ],
   "category": "strength",
+  "mergedInto": "0192",
   "description": "Lifting one arm out to the side against a cable keeps constant tension on the side delt. It builds shoulder width.",
   "instructions": [
     "Stand side-on to the low cable and hold the handle with the far hand.",
@@ -18,5 +19,23 @@
     "Lower slowly against the cable.",
     "Avoid leaning or swinging, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

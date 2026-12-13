@@ -9,6 +9,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "mergedInto": "0204",
   "description": "A seated cable rear raise: arms sweep out to the sides to the level of the shoulders. It trains the rear delts and upper back.",
   "instructions": [
     "Sit on a bench facing the cable machine with your feet flat on the ground.",
@@ -17,5 +18,19 @@
     "Pause for a moment at the top, then slowly lower your arms back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "exercisedb"
 }

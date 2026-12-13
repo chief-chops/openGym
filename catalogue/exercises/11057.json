@@ -18,5 +18,19 @@
     "Hold the squeeze briefly.",
     "Return slowly to the start."
   ],
+  "muscleMap": {
+    "primaries": [
+      "upper-back"
+    ],
+    "secondaries": [
+      "forearm",
+      "trapezius"
+    ],
+    "weights": {
+      "upper-back": 1,
+      "forearm": 0.4,
+      "trapezius": 0.4
+    }
+  },
   "textSource": "opengym"
 }

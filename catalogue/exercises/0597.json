@@ -1,6 +1,6 @@
 {
   "id": "0597",
-  "name": "lever seated hip abduction",
+  "name": "machine seated hip abduction",
   "bodyPart": "upper legs",
   "equipment": "leverage machine",
   "machineKind": "hip-abduction",
@@ -23,12 +23,9 @@
     "primaries": [
       "gluteal"
     ],
-    "secondaries": [
-      "hamstring"
-    ],
+    "secondaries": [],
     "weights": {
-      "gluteal": 1,
-      "hamstring": 0
+      "gluteal": 1
     }
   },
   "femaleVariant": "3611",

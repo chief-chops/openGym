@@ -9,6 +9,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A standing one-arm low row with a band. It trains the back and biceps.",
   "instructions": [
     "Attach the band to a stable anchor point at waist height.",
@@ -27,8 +28,19 @@
     "secondaries": [
       "biceps",
       "rear-delts",
+      "trapezius",
+      "abs",
       "forearm"
-    ]
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
   },
   "textSource": "exercisedb"
 }

@@ -12,6 +12,7 @@
     "core"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "A burpee that finishes with a side kick. It's a tough full-body conditioning move.",
   "instructions": [
     "Stand with your feet shoulder width apart.",

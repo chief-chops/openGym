@@ -10,6 +10,7 @@
     "glutes"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "Run in place and add a hop to lift the heart rate and wake up the legs.",
   "instructions": [
     "Stand tall with feet under your hips.",

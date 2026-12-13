@@ -9,6 +9,7 @@
     "ankles"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A calf raise in a split stance, with most work on the front leg. It trains the calf with balance support.",
   "instructions": [
     "Stand in a split stance, front foot flat and back toes lightly touching the floor.",
@@ -18,5 +19,14 @@
     "Lower the heel slowly.",
     "Finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

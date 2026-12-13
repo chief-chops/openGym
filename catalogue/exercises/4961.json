@@ -9,6 +9,7 @@
     "upper back"
   ],
   "category": "strength",
+  "mergedInto": "0333",
   "description": "A triceps kickback performed lying face down on an incline bench. It isolates the triceps.",
   "instructions": [
     "Lie face down on an incline bench holding dumbbells.",
@@ -18,5 +19,14 @@
     "Lower slowly.",
     "Keep your upper arms still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

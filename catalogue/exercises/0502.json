@@ -9,6 +9,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lying on your back, you fold up to bring hands and feet together over your hips. It works the abs hard and builds hip flexor strength.",
   "instructions": [
     "Lie on your back with legs straight and arms extended overhead.",
@@ -18,5 +19,16 @@
     "Lower with control until arms and legs hover just above the floor.",
     "Keep your movement smooth and avoid swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

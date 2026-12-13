@@ -12,6 +12,7 @@
     "side delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A pike push-up with the hands on two benches so you can lower deeper, building the shoulders.",
   "instructions": [
     "Place your hands on two benches shoulder-width apart and your feet on the floor.",
@@ -21,5 +22,23 @@
     "Keep your core tight.",
     "Keep your hips high throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

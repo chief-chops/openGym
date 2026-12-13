@@ -1,6 +1,6 @@
 {
   "id": "1392",
-  "name": "sled one leg calf press on leg press",
+  "name": "sled single leg calf raise on leg press",
   "bodyPart": "lower legs",
   "equipment": "sled machine",
   "machineKind": "leg-press",
@@ -19,10 +19,12 @@
     "Lower slowly for a full stretch, finish the reps, then switch legs."
   ],
   "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
     "weights": {
-      "calves": 1,
-      "gluteal": 0.4,
-      "hamstring": 0
+      "calves": 1
     }
   },
   "textSource": "exercisedb"

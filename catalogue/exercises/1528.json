@@ -1,6 +1,6 @@
 {
   "id": "1528",
-  "name": "barbell power clean from blocks",
+  "name": "barbell block power clean",
   "bodyPart": "full body",
   "equipment": "barbell",
   "target": "glutes",
@@ -20,5 +20,37 @@
     "Pull and catch the bar on your front shoulders in a quarter squat.",
     "Stand tall to finish, then lower the bar with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "trapezius",
+      "lower-back",
+      "abs",
+      "adductors",
+      "front-delts",
+      "upper-back",
+      "calves",
+      "forearm",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "quadriceps": 1,
+      "trapezius": 0.7,
+      "lower-back": 0.6,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "front-delts": 0.4,
+      "upper-back": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

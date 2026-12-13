@@ -12,6 +12,7 @@
   ],
   "category": "strength",
   "track": "distance",
+  "hidden": true,
   "description": "Carrying a heavy timber on your shoulder, training full-body strength and stability.",
   "instructions": [
     "Lift the timber onto your shoulder and balance it.",
@@ -20,5 +21,23 @@
     "Keep the load balanced and avoid leaning to one side.",
     "Set it down under control, then switch shoulders."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm",
+      "trapezius"
+    ],
+    "secondaries": [
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "forearm": 1,
+      "trapezius": 1,
+      "abs": 0.4,
+      "obliques": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

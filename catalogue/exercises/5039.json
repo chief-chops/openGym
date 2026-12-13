@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "A low-impact burpee without the jump. It raises your heart rate while staying quiet and gentle on the joints.",
   "instructions": [
     "Stand with feet shoulder width apart.",

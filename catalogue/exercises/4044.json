@@ -10,6 +10,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "mergedInto": "4755",
   "description": "One leg glute bridge where the free knee is hugged toward the chest. It strengthens the glutes and challenges hip stability.",
   "instructions": [
     "Lie on your back with one knee bent and the foot flat, the other knee pulled toward your chest.",
@@ -18,5 +19,21 @@
     "Squeeze your glute at the top.",
     "Lower slowly, finish the reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

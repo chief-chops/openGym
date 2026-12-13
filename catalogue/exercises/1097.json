@@ -8,6 +8,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A side bend using a strap. It works the obliques.",
   "instructions": [
     "Hold a handle and stand sideways to the anchor.",
@@ -17,5 +18,19 @@
     "Do all reps, then switch sides.",
     "Keep your hips still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

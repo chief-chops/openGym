@@ -1,6 +1,6 @@
 {
   "id": "6268",
-  "name": "ez barbell standing single arm neutral wrist curl",
+  "name": "ez-barbell single arm neutral wrist curl",
   "bodyPart": "lower arms",
   "equipment": "ez barbell",
   "target": "forearms",
@@ -18,5 +18,14 @@
     "Lower slowly.",
     "Finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

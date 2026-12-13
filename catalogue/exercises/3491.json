@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push-up with the feet up the wall and hands on the floor. The raised feet put more load on the upper chest and shoulders.",
   "instructions": [
     "Place your hands on the floor and walk your feet up a wall behind you.",
@@ -20,5 +21,23 @@
     "Keep your core tight and your hips level.",
     "Walk your feet down to finish."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

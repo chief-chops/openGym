@@ -1,6 +1,6 @@
 {
   "id": "1675",
-  "name": "dumbbell reverse spider curl",
+  "name": "dumbbell pronated grip spider biceps curl",
   "bodyPart": "upper arms",
   "equipment": "dumbbell",
   "target": "biceps",
@@ -16,5 +16,19 @@
     "Pause at the top.",
     "Lower slowly to straight arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

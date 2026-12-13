@@ -9,6 +9,7 @@
     "obliques"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "A side-lying leg lift that works the outer hip.",
   "instructions": [
     "Lie on your side with legs stacked.",
@@ -17,5 +18,21 @@
     "Lower slowly.",
     "Finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "obliques"
+    ],
+    "secondaries": [
+      "gluteal",
+      "abs",
+      "hip-flexors"
+    ],
+    "weights": {
+      "obliques": 1,
+      "gluteal": 0.4,
+      "abs": 0.2,
+      "hip-flexors": 0.2
+    }
+  },
   "textSource": "opengym"
 }

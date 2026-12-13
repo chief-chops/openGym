@@ -10,6 +10,7 @@
     "ankles"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "Quick, low hops on the spot that keep your feet barely off the floor. They warm up the calves and ankles and build bouncy reactive strength.",
   "instructions": [
     "Stand tall with feet hip-width apart and arms relaxed at your sides.",
@@ -18,5 +19,21 @@
     "Keep your knees almost straight and your chest tall.",
     "Continue for 20-30 seconds at a quick, steady rhythm."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

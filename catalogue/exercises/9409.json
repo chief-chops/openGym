@@ -10,6 +10,7 @@
     "feet"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A calf raise with the knees slightly bent while holding a chair. It targets the deeper soleus muscle.",
   "instructions": [
     "Stand behind a chair and hold it for balance.",
@@ -19,5 +20,14 @@
     "Lower your heels slowly.",
     "Keep your knees bent throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

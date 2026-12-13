@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A mix of quick hops and direction changes that builds explosive power and agility.",
   "instructions": [
     "Set out a few markers within a small area.",

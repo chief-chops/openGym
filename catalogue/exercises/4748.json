@@ -1,6 +1,6 @@
 {
   "id": "4748",
-  "name": "dumbbell overhead sit up",
+  "name": "dumbbell overhead sit-up",
   "bodyPart": "waist",
   "equipment": "dumbbell",
   "target": "abs",
@@ -18,5 +18,16 @@
     "Keep your arms by your ears.",
     "Lower back down slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

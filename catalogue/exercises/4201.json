@@ -1,6 +1,6 @@
 {
   "id": "4201",
-  "name": "barbell bench press against chains",
+  "name": "barbell bench press chains",
   "bodyPart": "chest",
   "equipment": "barbell",
   "target": "pectorals",
@@ -18,5 +18,21 @@
     "Lock out.",
     "Keep feet planted."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "lower back"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Hip-extension variation on a back extension bench where you keep a relaxed, rounded upper back to bias the glutes and hamstrings.",
   "instructions": [
     "Set the pad at hip height and hook your heels under the rollers.",
@@ -17,5 +18,19 @@
     "Squeeze your glutes and lift until your body is nearly in line.",
     "Stop before overarching and repeat with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lower-back"
+    ],
+    "secondaries": [
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lower-back": 1,
+      "gluteal": 0.6,
+      "hamstring": 0.6
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "calisthenics",
+  "mergedInto": "1760",
   "description": "A squat held at the bottom with small pulses. It burns the quads and glutes.",
   "instructions": [
     "Stand with feet shoulder-width apart.",
@@ -19,6 +20,32 @@
     "Keep your weight on your heels.",
     "Stand up fully to finish."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "femaleVariant": "3803",
   "textSource": "opengym"
 }

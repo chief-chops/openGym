@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A narrow-hand push on the straps that shifts work toward the triceps and inner chest.",
   "instructions": [
     "Hold the handles close together and lean forward with arms straight.",
@@ -19,5 +20,21 @@
     "Press back up until the arms are straight.",
     "Move your feet back to increase difficulty."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [
+      "chest",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "triceps": 1,
+      "chest": 0.8,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

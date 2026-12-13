@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0860",
   "description": "Kick one leg straight back against a cable with an ankle strap. It isolates the glutes.",
   "instructions": [
     "Attach an ankle strap to a low cable and hold the machine for support.",
@@ -17,5 +18,14 @@
     "Squeeze your glute at the top without arching your back.",
     "Return slowly and switch legs after your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

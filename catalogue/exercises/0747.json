@@ -1,6 +1,6 @@
 {
   "id": "0747",
-  "name": "smith behind neck press",
+  "name": "smith machine behind the neck press",
   "bodyPart": "shoulders",
   "equipment": "smith machine",
   "machineKind": "smith",
@@ -19,6 +19,26 @@
     "Press it straight up until your arms are extended.",
     "Lower slowly to the back of your neck and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "side-delts",
+      "trapezius",
+      "abs",
+      "triceps",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "side-delts": 0.6,
+      "trapezius": 0.5,
+      "abs": 0.4,
+      "triceps": 0.4,
+      "serratus": 0.2
+    }
+  },
   "femaleVariant": "11280",
   "textSource": "exercisedb"
 }

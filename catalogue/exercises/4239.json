@@ -10,6 +10,7 @@
     "trapezius"
   ],
   "category": "strength",
+  "mergedInto": "0359",
   "description": "A supported one-arm reverse fly that isolates the rear delts. Bracing with your other hand helps you keep a steady torso.",
   "instructions": [
     "Hinge forward and brace your free hand on a bench or support.",
@@ -19,5 +20,19 @@
     "Pause and lower slowly.",
     "Finish your reps and switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

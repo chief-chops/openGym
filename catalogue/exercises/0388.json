@@ -9,6 +9,7 @@
     "chest"
   ],
   "category": "strength",
+  "mergedInto": "0405",
   "description": "Seated, you press dumbbells overhead one arm after the other. It builds the shoulders and triceps.",
   "instructions": [
     "Sit on a bench with a dumbbell in each hand, palms facing forward.",
@@ -18,6 +19,24 @@
     "Repeat with the other arm.",
     "Continue alternating arms for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "femaleVariant": "2594",
   "textSource": "exercisedb"
 }

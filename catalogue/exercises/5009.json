@@ -10,6 +10,7 @@
     "feet"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Standing calf raise from a raised platform for a full range of motion. It builds the calves.",
   "instructions": [
     "Stand with the balls of your feet on a step and your heels hanging off.",
@@ -18,5 +19,14 @@
     "Pause and squeeze your calves.",
     "Lower your heels below the step slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

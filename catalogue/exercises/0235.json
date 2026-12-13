@@ -1,6 +1,6 @@
 {
   "id": "0235",
-  "name": "cable standing shoulder external rotation",
+  "name": "cable external shoulder rotation",
   "bodyPart": "shoulders",
   "equipment": "cable",
   "target": "rear delts",
@@ -18,6 +18,18 @@
     "Pause for a moment at the end of the movement, then slowly return to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "femaleVariant": "2675",
   "textSource": "exercisedb"
 }

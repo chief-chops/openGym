@@ -10,6 +10,7 @@
     "adductors"
   ],
   "category": "strength",
+  "mergedInto": "3691",
   "description": "A deep split squat holding dumbbells at your sides, great for loading the quads and glutes one leg at a time.",
   "instructions": [
     "Hold a dumbbell in each hand and step into a long split stance.",
@@ -18,5 +19,31 @@
     "Push through your front heel to rise.",
     "Complete your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

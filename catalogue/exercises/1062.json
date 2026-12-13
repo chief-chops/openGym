@@ -10,6 +10,7 @@
     "quadriceps"
   ],
   "category": "strength",
+  "mergedInto": "4755",
   "description": "A single-leg hip thrust with weight resting on your hips. It strengthens each glute separately and fixes side-to-side gaps.",
   "instructions": [
     "Rest your upper back on a bench and place the weight on your hips.",
@@ -19,5 +20,21 @@
     "Lower slowly.",
     "Complete the reps, then change legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

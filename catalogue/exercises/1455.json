@@ -11,6 +11,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "0576",
   "description": "A machine chest press with a lever arm that guides the push. It builds the chest and triceps.",
   "instructions": [
     "Adjust the seat so the handles line up with the middle of your chest.",
@@ -19,5 +20,21 @@
     "Pause, then return slowly until you feel a stretch across the chest.",
     "Keep your wrists straight and your back on the pad throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

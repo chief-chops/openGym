@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0313",
   "description": "An alternating hammer curl done with strict form, keeping your body still. It builds the biceps, brachialis and forearms.",
   "instructions": [
     "Stand holding dumbbells with your palms facing in.",
@@ -18,5 +19,19 @@
     "Repeat with the other arm.",
     "Keep your torso still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

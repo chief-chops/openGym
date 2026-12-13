@@ -10,6 +10,7 @@
     "glutes"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A side plank with the top leg lifting inward, working the inner thighs and obliques.",
   "instructions": [
     "Set up in a side plank with the bottom knee bent.",
@@ -19,5 +20,23 @@
     "Lower with control.",
     "Switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "obliques"
+    ],
+    "secondaries": [
+      "abs",
+      "gluteal",
+      "lower-back",
+      "front-delts"
+    ],
+    "weights": {
+      "obliques": 1,
+      "abs": 0.6,
+      "gluteal": 0.4,
+      "lower-back": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

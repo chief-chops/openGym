@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A step-up finished with a knee drive, training the glutes and legs along with balance and hip flexor control.",
   "instructions": [
     "Rest a barbell on your upper back and stand facing a box.",
@@ -19,5 +20,16 @@
     "Lower the knee and step back down under control.",
     "Complete your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

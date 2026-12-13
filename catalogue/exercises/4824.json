@@ -11,6 +11,7 @@
     "chest"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A fast, rotating punch that travels across the body. It raises your heart rate and trains shoulders, core and rotation.",
   "instructions": [
     "Stand in an athletic stance with your fists up.",

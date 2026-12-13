@@ -8,6 +8,7 @@
     "front delts"
   ],
   "category": "calisthenics",
+  "mergedInto": "0430",
   "description": "A bodyweight triceps press that lowers the body by bending the elbows, then presses back up. It works the triceps.",
   "instructions": [
     "Stand with your feet shoulder-width apart and your knees slightly bent.",
@@ -16,5 +17,14 @@
     "Pause for a moment at the bottom, then push yourself back up to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "exercisedb"
 }

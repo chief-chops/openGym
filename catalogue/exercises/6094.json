@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A standing move where you drive a knee up and tap beneath it with your hands. It warms up the hips and works the abs.",
   "instructions": [
     "Stand tall with your feet hip-width apart and your hands out in front.",
@@ -19,6 +20,17 @@
     "Keep your chest up and stay light on your feet.",
     "Alternate sides at a steady, bouncy pace."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "femaleVariant": "5602",
   "textSource": "opengym"
 }

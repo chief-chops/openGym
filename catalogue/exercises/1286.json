@@ -9,6 +9,7 @@
     "triceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A one-arm chest fly with your upper back on a stability ball. The wobbly base brings your core in while the chest does the work.",
   "instructions": [
     "Sit on an exercise ball with a dumbbell in one hand and your feet flat on the ground.",
@@ -19,5 +20,17 @@
     "Engage your chest muscles to bring the dumbbell back up to the starting position.",
     "Repeat for the desired number of repetitions, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "exercisedb"
 }

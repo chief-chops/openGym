@@ -11,6 +11,7 @@
     "glutes"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A calf raise performed on a leg press machine by pressing with your toes. It builds the calves with a stable, supported load.",
   "instructions": [
     "Adjust the seat of the leg press machine so that your knees are slightly bent when your feet are on the footplate.",
@@ -25,7 +26,10 @@
     "primaries": [
       "calves"
     ],
-    "secondaries": []
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
   },
   "femaleVariant": "2610",
   "textSource": "exercisedb"

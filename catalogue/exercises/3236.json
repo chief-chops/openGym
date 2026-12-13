@@ -9,6 +9,7 @@
     "quadriceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A kneeling hip thrust against a resistance band around the thighs. It trains the glutes with a hip extension.",
   "instructions": [
     "Start by kneeling on the ground with your knees hip-width apart and your feet flexed.",
@@ -19,6 +20,22 @@
     "Hold the position for a moment, then slowly lower your knees back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
-  "textSource": "exercisedb",
-  "maleVariant": "7277"
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
+  "maleVariant": "7277",
+  "textSource": "exercisedb"
 }

@@ -11,6 +11,7 @@
     "side delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Use a leg kick to help drive yourself up from a handstand push-up. It lets you handle more reps and volume overhead.",
   "instructions": [
     "Kick up into a handstand against a wall.",
@@ -19,5 +20,23 @@
     "Press up to lockout.",
     "Keep your core tight and move carefully."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

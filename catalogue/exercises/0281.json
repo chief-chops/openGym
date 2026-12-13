@@ -9,6 +9,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A sit-up on a decline bench with your arms held straight out in front. It trains the abs through a longer range, and straight arms make it a bit harder.",
   "instructions": [
     "Lie on a decline bench and hook your feet under the pads.",
@@ -18,5 +19,16 @@
     "Lower back down slowly with control.",
     "Keep your chin off your chest and don't yank with your arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

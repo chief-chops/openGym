@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A second version of the hip bridge lifting the hips from the floor. It strengthens the glutes and hamstrings.",
   "instructions": [
     "Lie on your back with your knees bent and your feet flat.",
@@ -19,5 +20,17 @@
     "Lower slowly to the floor.",
     "Keep your ribs down and avoid overarching."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "hip-flexors"
+    ],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 0.4
+    }
+  },
   "textSource": "opengym"
 }

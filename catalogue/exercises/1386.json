@@ -9,6 +9,7 @@
     "glutes"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A one-leg donkey calf raise where you bend forward and rise onto your toes. It trains the calf with a deep stretch at the bottom.",
   "instructions": [
     "Stand with your feet shoulder-width apart, toes pointing forward.",
@@ -18,5 +19,14 @@
     "Pause for a moment at the top, then slowly lower your heel back down.",
     "Repeat for the desired number of repetitions, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "exercisedb"
 }

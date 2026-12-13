@@ -1,6 +1,6 @@
 {
   "id": "1414",
-  "name": "dumbbell one arm reverse preacher curl",
+  "name": "dumbbell single arm pronated grip preacher biceps curl",
   "bodyPart": "upper arms",
   "equipment": "dumbbell",
   "target": "biceps",
@@ -16,5 +16,19 @@
     "Squeeze your biceps at the top of the movement, then slowly lower the dumbbell back down to the starting position.",
     "Repeat for the desired number of repetitions, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

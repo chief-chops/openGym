@@ -1,6 +1,6 @@
 {
   "id": "1261",
-  "name": "cable decline press",
+  "name": "cable decline bench press",
   "bodyPart": "chest",
   "equipment": "cable",
   "target": "pectorals",
@@ -20,6 +20,22 @@
     "Inhale and slowly return the handles back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.2,
+      "front-delts": 0.2
+    }
+  },
   "femaleVariant": "3046",
   "textSource": "exercisedb"
 }

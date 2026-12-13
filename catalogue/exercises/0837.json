@@ -8,6 +8,7 @@
     "glutes"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A side-lying leg lift with added weight. It strengthens the outer hip and glutes.",
   "instructions": [
     "Lie on your side with a weight on your top thigh or ankle.",
@@ -16,5 +17,14 @@
     "Lower with control.",
     "Finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [],
+    "weights": {
+      "gluteal": 1
+    }
+  },
   "textSource": "opengym"
 }

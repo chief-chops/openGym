@@ -10,6 +10,7 @@
     "side delts"
   ],
   "category": "strength",
+  "mergedInto": "2137",
   "description": "You press kettlebells overhead while rotating your palms. It trains all three parts of the shoulder.",
   "instructions": [
     "Stand with your feet shoulder-width apart, holding a kettlebell in each hand at shoulder height with your palms facing towards you.",
@@ -17,5 +18,25 @@
     "Pause at the top of the movement, then slowly lower the kettlebells back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

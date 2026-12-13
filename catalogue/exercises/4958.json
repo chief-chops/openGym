@@ -1,6 +1,6 @@
 {
   "id": "4958",
-  "name": "cable overhead single arm triceps extension (rope attachment)",
+  "name": "cable overhead single arm triceps extension rope attachment",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "triceps",
@@ -18,6 +18,15 @@
     "Lower slowly.",
     "Finish reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "11319",
   "textSource": "opengym"
 }

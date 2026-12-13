@@ -10,6 +10,7 @@
     "rhomboids"
   ],
   "category": "calisthenics",
+  "mergedInto": "0573",
   "description": "A prone back extension with the arms stretched long overhead. It strengthens the lower back and glutes.",
   "instructions": [
     "Lie face down with your arms extended overhead.",
@@ -19,5 +20,19 @@
     "Lower with control.",
     "Keep your neck neutral by looking down."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lower-back"
+    ],
+    "secondaries": [
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lower-back": 1,
+      "gluteal": 0.6,
+      "hamstring": 0.6
+    }
+  },
   "textSource": "opengym"
 }

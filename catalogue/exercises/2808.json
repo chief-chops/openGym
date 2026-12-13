@@ -20,6 +20,22 @@
     "Squeeze your glutes at the top of the movement, then lower the dumbbell back down between your legs.",
     "Repeat for the desired number of repetitions."
   ],
-  "textSource": "exercisedb",
-  "maleVariant": "2807"
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back",
+      "forearm"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.8,
+      "lower-back": 0.3,
+      "forearm": 0.2
+    }
+  },
+  "maleVariant": "2807",
+  "textSource": "exercisedb"
 }

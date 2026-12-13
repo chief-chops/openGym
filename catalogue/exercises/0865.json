@@ -8,6 +8,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A lying leg raise that also lifts the hips off the floor at the top. It trains the lower abs.",
   "instructions": [
     "Lie flat on your back with your legs extended and your arms by your sides.",
@@ -16,6 +17,18 @@
     "Pause for a moment at the top, then slowly lower your legs back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "hip-flexors"
+    ],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 0.4
+    }
+  },
   "femaleVariant": "2447",
   "textSource": "exercisedb"
 }

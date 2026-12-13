@@ -11,6 +11,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "4371",
   "description": "Plate-loaded machine press on an incline, one arm at a time, for upper chest.",
   "instructions": [
     "Sit on the machine and grip one handle.",
@@ -19,5 +20,21 @@
     "Lower slowly with control.",
     "Finish reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.5,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

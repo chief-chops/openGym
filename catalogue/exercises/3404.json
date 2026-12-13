@@ -10,6 +10,7 @@
     "trapezius"
   ],
   "category": "calisthenics",
+  "mergedInto": "0334",
   "description": "Lift your arms out to the sides into a T shape to train the upper back and rear shoulders.",
   "instructions": [
     "Stand tall with arms in front of you at chest height.",
@@ -18,5 +19,23 @@
     "Pause, then return slowly.",
     "Keep your ribs down and avoid leaning back."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

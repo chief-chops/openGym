@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A standing hold on a vibrating platform that engages the legs and core.",
   "instructions": [
     "Step onto the vibrating plate with your feet shoulder-width apart.",

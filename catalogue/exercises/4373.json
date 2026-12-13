@@ -10,6 +10,7 @@
     "grip muscles"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A hanging variation of the dead bug, extending opposite arm and leg. It builds core control.",
   "instructions": [
     "Hang from a pull-up bar with a firm grip.",
@@ -18,5 +19,23 @@
     "Return and switch legs.",
     "Avoid swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

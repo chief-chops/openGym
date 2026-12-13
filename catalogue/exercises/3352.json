@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "1206",
   "description": "A kneeling hip hinge with a cable pulled between your legs. It teaches the hinge and trains glutes with little spinal load.",
   "instructions": [
     "Kneel facing away from a low cable with a rope held between your legs.",
@@ -18,5 +19,21 @@
     "Drive your hips forward to a tall kneeling position.",
     "Squeeze your glutes at the top and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back",
+      "forearm"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.8,
+      "lower-back": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

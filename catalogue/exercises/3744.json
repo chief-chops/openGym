@@ -9,6 +9,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A no-equipment fly that uses a bed sheet pulled apart to work the rear shoulders.",
   "instructions": [
     "Hold a bed sheet taut in both hands in front of you.",
@@ -17,5 +18,19 @@
     "Squeeze your shoulder blades together.",
     "Return slowly and keep tension on the sheet."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

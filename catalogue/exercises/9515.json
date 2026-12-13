@@ -1,6 +1,6 @@
 {
   "id": "9515",
-  "name": "dumbbell sitting good morning",
+  "name": "dumbbell seated goodmorning",
   "bodyPart": "back",
   "equipment": "dumbbell",
   "target": "hamstrings",
@@ -18,5 +18,23 @@
     "Stop when your torso is about halfway down.",
     "Squeeze your back and glutes to sit tall again."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "adductors",
+      "abs"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "adductors": 0.4,
+      "abs": 0.3
+    }
+  },
   "textSource": "opengym"
 }

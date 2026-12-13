@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Blend a good morning hinge with a squat while holding a dumbbell. Builds the posterior chain and legs.",
   "instructions": [
     "Hold a dumbbell at your chest and stand with feet shoulder-width apart.",
@@ -20,5 +21,23 @@
     "Repeat the hinge and squat as one rep.",
     "Keep your chest up throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "adductors",
+      "abs"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "adductors": 0.4,
+      "abs": 0.3
+    }
+  },
   "textSource": "opengym"
 }

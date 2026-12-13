@@ -17,6 +17,17 @@
     "Lower them slowly, stopping just above the floor.",
     "Keep your back from arching throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "femaleVariant": "3262",
   "textSource": "opengym"
 }

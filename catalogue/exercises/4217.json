@@ -1,6 +1,6 @@
 {
   "id": "4217",
-  "name": "cable wide neutral grip pulldown",
+  "name": "cable wide grip neutral grip pulldown",
   "bodyPart": "back",
   "equipment": "cable",
   "target": "lats",
@@ -20,5 +20,25 @@
     "Pause, then let the bar rise slowly.",
     "Do not swing your torso."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "rear-delts",
+      "biceps",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "rear-delts": 0.4,
+      "biceps": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -11,6 +11,7 @@
     "front delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Face-up bridge on hands and feet that lifts the hips into a table shape. It builds the glutes, hamstrings and shoulder stability.",
   "instructions": [
     "Sit on the floor with knees bent and feet flat, hands behind you with fingers pointing toward your feet.",
@@ -19,6 +20,22 @@
     "Squeeze your glutes and keep your head in line with your spine.",
     "Hold briefly, then lower your hips back to the floor under control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "femaleVariant": "7172",
   "textSource": "opengym"
 }

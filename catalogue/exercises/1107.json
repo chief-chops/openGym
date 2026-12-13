@@ -10,6 +10,7 @@
     "rear delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Leaning back on the straps, you pull your arms up into a Y shape to train the shoulders and upper back.",
   "instructions": [
     "Hold the handles and lean back with arms straight and body in a line.",
@@ -19,5 +20,21 @@
     "Lower slowly back to the start.",
     "Step your feet forward to make it harder."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts",
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "side-delts": 1,
+      "trapezius": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

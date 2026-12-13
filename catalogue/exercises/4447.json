@@ -14,6 +14,7 @@
   "needs": [
     "bench"
   ],
+  "hidden": true,
   "description": "A glute bridge with your feet raised and a band adding resistance. Targets the glutes with a deep range of motion.",
   "instructions": [
     "Lie on your back with your feet on a bench and a band around your thighs just above the knees.",
@@ -23,5 +24,21 @@
     "Squeeze your glutes at the top for a moment.",
     "Lower your hips slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

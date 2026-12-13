@@ -9,6 +9,7 @@
     "triceps"
   ],
   "category": "strength",
+  "mergedInto": "0314",
   "description": "A dumbbell press on an incline bench, with the arms alternating. It trains the upper chest and shoulders.",
   "instructions": [
     "Sit on an incline bench with a dumbbell in each hand, resting on your thighs.",
@@ -18,5 +19,21 @@
     "Lower the dumbbells back down to the starting position, keeping your elbows slightly bent.",
     "Repeat for the desired number of repetitions, alternating arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.5,
+      "abs": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

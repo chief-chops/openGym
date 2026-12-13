@@ -10,6 +10,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "mergedInto": "0198",
   "description": "A lat pulldown using a magnetic grip handle that builds the wide muscles of your back.",
   "instructions": [
     "Sit at the pulldown station and grab the grip overhead.",
@@ -18,5 +19,25 @@
     "Squeeze your lats at the bottom.",
     "Let the bar rise slowly to a full stretch and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

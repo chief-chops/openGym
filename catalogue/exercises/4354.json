@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "mergedInto": "1495",
   "description": "A crunch that alternates elbow-to-knee across the body, hitting the obliques.",
   "instructions": [
     "Lie on your back with knees bent and hands behind your head.",
@@ -17,5 +18,17 @@
     "Return to center and switch sides.",
     "Move slowly and avoid pulling on your neck."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

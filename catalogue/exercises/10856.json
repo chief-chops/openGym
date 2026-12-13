@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "Reformer work with straps overhead. It trains the shoulders, abs and posture.",
   "instructions": [
     "Sit or kneel on the carriage holding the straps overhead.",

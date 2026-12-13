@@ -11,6 +11,7 @@
     "hamstrings"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A squat with the barbell racked across the front of your shoulders. The front load keeps you upright and hits the quads hard.",
   "instructions": [
     "Rest the bar on your front shoulders with elbows high and hands steadying it.",
@@ -19,5 +20,31 @@
     "Descend until your thighs are at least parallel to the floor.",
     "Drive up through your whole foot and keep your elbows up the whole way."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "shins"
   ],
   "category": "strength",
+  "mergedInto": "0585",
   "description": "Leg extension with toes angled in to shift the emphasis on the quads.",
   "instructions": [
     "Sit in the machine with the pad on your lower shins.",
@@ -18,5 +19,14 @@
     "Squeeze your quads for a second.",
     "Lower the weight slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "quadriceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "quadriceps": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "4115",
   "description": "A cable overhead extension from a high pulley that isolates the triceps.",
   "instructions": [
     "Attach a bar to a high pulley and face away from the machine.",
@@ -17,5 +18,14 @@
     "Extend your arms to press the bar overhead.",
     "Lower slowly back and keep your elbows in place."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

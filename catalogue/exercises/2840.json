@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "A challenging Pilates move where you balance on your shoulders while switching legs, building control and core strength.",
   "instructions": [
     "Lie on your back and roll your legs overhead.",

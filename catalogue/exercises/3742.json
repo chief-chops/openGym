@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A bodyweight hamstring curl where your heels slide on a towel across the floor.",
   "instructions": [
     "Lie on your back with your heels on towels on a smooth floor.",
@@ -18,5 +19,21 @@
     "Slowly slide them back out.",
     "Keep your hips high throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "hamstring"
+    ],
+    "secondaries": [
+      "calves",
+      "gluteal",
+      "lower-back"
+    ],
+    "weights": {
+      "hamstring": 1,
+      "calves": 0.4,
+      "gluteal": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

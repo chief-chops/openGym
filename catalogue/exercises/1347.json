@@ -1,6 +1,6 @@
 {
   "id": "1347",
-  "name": "lever one arm lateral wide pulldown",
+  "name": "machine single arm wide grip pulldown",
   "bodyPart": "back",
   "equipment": "leverage machine",
   "machineKind": "lat-pulldown",
@@ -21,22 +21,22 @@
   ],
   "muscleMap": {
     "primaries": [
-      "lats"
+      "lats",
+      "upper-back"
     ],
     "secondaries": [
-      "biceps",
       "rear-delts",
-      "forearm",
+      "biceps",
       "trapezius",
-      "triceps"
+      "forearm"
     ],
     "weights": {
       "lats": 1,
-      "biceps": 0.4,
+      "upper-back": 1,
       "rear-delts": 0.4,
-      "forearm": 0.4,
-      "trapezius": 0.4,
-      "triceps": 0
+      "biceps": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
     }
   },
   "textSource": "exercisedb"

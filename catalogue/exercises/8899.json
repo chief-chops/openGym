@@ -10,6 +10,7 @@
     "upper back"
   ],
   "category": "strength",
+  "mergedInto": "3342",
   "description": "Raising the arms in a Y shape against cable tension works the lower traps and shoulders. It supports healthy overhead movement.",
   "instructions": [
     "Stand facing the low cable with a handle in each hand or one handle at a time.",
@@ -19,5 +20,21 @@
     "Lower slowly back to the start.",
     "Avoid shrugging toward your ears."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts",
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "side-delts": 1,
+      "trapezius": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

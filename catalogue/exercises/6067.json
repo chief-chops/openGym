@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "6221",
   "description": "An overhead extension with a bottle held in both hands. It stretches and strengthens the triceps.",
   "instructions": [
     "Stand or sit tall holding a bottle overhead with both hands.",
@@ -18,5 +19,14 @@
     "Extend your arms to lift it back up.",
     "Keep your upper arms still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

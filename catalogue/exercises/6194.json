@@ -10,6 +10,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "mergedInto": "0406",
   "description": "A shrug holding kettlebells at your sides. It builds the upper traps and grip.",
   "instructions": [
     "Stand holding kettlebells at your sides.",
@@ -19,5 +20,21 @@
     "Lower slowly.",
     "Keep your chest tall and neck relaxed."
   ],
+  "muscleMap": {
+    "primaries": [
+      "trapezius"
+    ],
+    "secondaries": [
+      "forearm",
+      "upper-back",
+      "lower-back"
+    ],
+    "weights": {
+      "trapezius": 1,
+      "forearm": 0.4,
+      "upper-back": 0.4,
+      "lower-back": 0.3
+    }
+  },
   "textSource": "opengym"
 }

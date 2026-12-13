@@ -9,6 +9,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated wrist curl with palms facing each other. It strengthens the forearms and wrists.",
   "instructions": [
     "Sit with your forearm resting on your thigh, hand hanging past the knee.",
@@ -18,5 +19,14 @@
     "Lower slowly until your wrist is extended.",
     "Complete all reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

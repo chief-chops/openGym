@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A kneeling push up that moves only the shoulder blades, strengthening the muscles that stabilize them.",
   "instructions": [
     "Kneel in a plank position with straight arms.",
@@ -19,6 +20,24 @@
     "Push the floor away to spread them apart.",
     "Keep your core braced."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "femaleVariant": "9760",
   "textSource": "opengym"
 }

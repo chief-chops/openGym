@@ -11,6 +11,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "0181",
   "description": "Biceps curl performed lying on a bench with a close grip on a low-pulley bar. Lying down keeps the tension on the biceps through the whole curl.",
   "instructions": [
     "Attach a straight bar to a low pulley cable machine.",
@@ -22,5 +23,19 @@
     "Slowly lower the bar back to the starting position, fully extending your arms.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

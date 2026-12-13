@@ -17,5 +17,21 @@
     "Lock out your arms at the top of the movement, then lower the dumbbells back to shoulder level.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts",
+      "triceps"
+    ],
+    "secondaries": [
+      "side-delts",
+      "abs"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 1,
+      "side-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

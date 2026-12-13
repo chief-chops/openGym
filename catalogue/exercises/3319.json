@@ -1,6 +1,6 @@
 {
   "id": "3319",
-  "name": "dumbbell lying on floor hammer press",
+  "name": "dumbbell neutral grip floor chest press",
   "bodyPart": "chest",
   "equipment": "dumbbell",
   "target": "pectorals",
@@ -18,6 +18,22 @@
     "Pause briefly at the top without locking out hard.",
     "Lower slowly until your triceps touch the floor and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "femaleVariant": "3425",
   "textSource": "opengym"
 }

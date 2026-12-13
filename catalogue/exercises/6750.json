@@ -9,6 +9,7 @@
     "ankles"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A one-leg balance with controlled hip rotation. It works hip mobility and stability together.",
   "instructions": [
     "Stand tall on one leg with a soft knee, holding a wall if needed.",

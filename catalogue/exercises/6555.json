@@ -9,6 +9,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A sit-up on a shaped ab mat that supports the lower back and allows a fuller range of motion.",
   "instructions": [
     "Lie back on an ab mat with knees bent and feet flat.",
@@ -18,5 +19,16 @@
     "Lower back down slowly.",
     "Avoid pulling on your neck."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

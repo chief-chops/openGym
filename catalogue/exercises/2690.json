@@ -9,6 +9,7 @@
     "rotator cuff"
   ],
   "category": "strength",
+  "mergedInto": "0355",
   "description": "A one-sided raise out to the side that builds the middle part of the shoulder.",
   "instructions": [
     "Stand holding a dumbbell in one hand at your side.",
@@ -17,6 +18,24 @@
     "Lower slowly without swinging.",
     "Do all reps, then switch sides."
   ],
-  "textSource": "opengym",
-  "maleVariant": "0356"
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
+  "maleVariant": "0356",
+  "textSource": "opengym"
 }

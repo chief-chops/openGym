@@ -1,6 +1,6 @@
 {
   "id": "0761",
-  "name": "smith narrow row",
+  "name": "smith machine close grip row",
   "bodyPart": "back",
   "equipment": "smith machine",
   "machineKind": "smith",
@@ -18,5 +18,27 @@
     "Row the bar to your lower chest, keeping your elbows close to your body.",
     "Lower it slowly until your arms are straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

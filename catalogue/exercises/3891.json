@@ -1,6 +1,6 @@
 {
   "id": "3891",
-  "name": "hanging toes to bar",
+  "name": "hanging toes-to-bar",
   "bodyPart": "waist",
   "equipment": "body weight",
   "target": "abs",
@@ -20,5 +20,16 @@
     "Lower your legs with control.",
     "Avoid excessive swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

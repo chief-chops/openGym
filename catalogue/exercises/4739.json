@@ -12,6 +12,7 @@
     "core"
   ],
   "category": "olympic",
+  "hidden": true,
   "description": "An explosive pull that takes dumbbells from the hang position to your shoulders. It builds power in the hips and back.",
   "instructions": [
     "Stand holding dumbbells and hinge until they hang just above your knees.",
@@ -20,5 +21,37 @@
     "Drop under them and catch at your shoulders in a quarter squat.",
     "Stand tall, then lower to the hang and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "trapezius",
+      "lower-back",
+      "abs",
+      "adductors",
+      "front-delts",
+      "upper-back",
+      "calves",
+      "forearm",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "quadriceps": 1,
+      "trapezius": 0.7,
+      "lower-back": 0.6,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "front-delts": 0.4,
+      "upper-back": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

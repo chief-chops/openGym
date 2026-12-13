@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0025",
   "description": "A bench press with bands hanging weights from the bar. The shaky load trains control and stability.",
   "instructions": [
     "Hang weights from each end of the bar with bands.",
@@ -20,5 +21,21 @@
     "Press up and keep the bar steady.",
     "Use a lighter load than a normal bench press."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -1,6 +1,6 @@
 {
   "id": "0763",
-  "name": "smith reverse calf raises",
+  "name": "smith machine tibialis raise",
   "bodyPart": "lower legs",
   "equipment": "smith machine",
   "machineKind": "smith",
@@ -21,9 +21,12 @@
   ],
   "muscleMap": {
     "primaries": [
-      "calves"
+      "tibialis"
     ],
-    "secondaries": []
+    "secondaries": [],
+    "weights": {
+      "tibialis": 1
+    }
   },
   "femaleVariant": "2667",
   "textSource": "exercisedb"

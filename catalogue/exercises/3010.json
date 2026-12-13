@@ -1,6 +1,6 @@
 {
   "id": "3010",
-  "name": "ez bar lying bent arms pullover",
+  "name": "ez-barbell bent arms pullover",
   "bodyPart": "back",
   "equipment": "ez barbell",
   "target": "lats",
@@ -21,5 +21,23 @@
     "Pause for a moment, then return the barbell to the starting position by reversing the arc motion.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "lats"
+    ],
+    "secondaries": [
+      "abs",
+      "triceps",
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "lats": 1,
+      "abs": 0.4,
+      "triceps": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

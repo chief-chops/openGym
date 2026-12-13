@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A side plank with a band around the legs while raising the top leg. It works the outer hip and the side of the trunk.",
   "instructions": [
     "Put a band around your thighs or ankles and get into a side plank on your forearm.",
@@ -19,5 +20,23 @@
     "Lower the leg with control.",
     "Finish the reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "obliques"
+    ],
+    "secondaries": [
+      "abs",
+      "gluteal",
+      "lower-back",
+      "front-delts"
+    ],
+    "weights": {
+      "obliques": 1,
+      "abs": 0.6,
+      "gluteal": 0.4,
+      "lower-back": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

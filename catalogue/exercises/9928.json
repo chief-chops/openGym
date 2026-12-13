@@ -1,6 +1,6 @@
 {
   "id": "9928",
-  "name": "cable lying incline single leg kickback",
+  "name": "cable incline single leg glute kickback",
   "bodyPart": "upper legs",
   "equipment": "cable",
   "target": "glutes",
@@ -19,5 +19,23 @@
     "Lower slowly.",
     "Do your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

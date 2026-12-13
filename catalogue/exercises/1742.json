@@ -8,6 +8,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "0333",
   "description": "A triceps kickback done in a stork stance, balancing on one leg. Adds a balance challenge to the usual triceps isolation.",
   "instructions": [
     "Stand with your feet shoulder-width apart and hold a dumbbell in your right hand.",
@@ -17,5 +18,14 @@
     "Pause for a moment, then slowly lower the dumbbell back to the starting position.",
     "Repeat for the desired number of repetitions, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "exercisedb"
 }

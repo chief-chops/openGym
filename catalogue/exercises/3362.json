@@ -1,6 +1,6 @@
 {
   "id": "3362",
-  "name": "cable lying close press",
+  "name": "cable close grip bench press",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "triceps",
@@ -20,5 +20,21 @@
     "Keep your elbows close to your body.",
     "Lower slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [
+      "chest",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "triceps": 1,
+      "chest": 0.8,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A bent-over standing row with a close grip, pulling the hands toward your body. It builds the upper back and the muscles that squeeze the shoulder blades together.",
   "instructions": [
     "Stand with your feet shoulder-width apart and knees slightly bent.",
@@ -18,6 +19,28 @@
     "Pause for a moment at the top of the movement, then slowly release and return to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "femaleVariant": "3157",
   "textSource": "exercisedb"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push-up on handles that lets you go a little deeper and keeps the wrists neutral. It trains the chest, shoulders and triceps.",
   "instructions": [
     "Place the handles shoulder-width apart and grip them in a plank position.",
@@ -18,5 +19,23 @@
     "Press back up until your arms are straight.",
     "Keep your core tight and your hips from sagging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

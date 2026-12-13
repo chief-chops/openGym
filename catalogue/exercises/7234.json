@@ -10,6 +10,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "mergedInto": "3684",
   "description": "Light dumbbell rotation that strengthens the small muscles behind the shoulder and between the shoulder blades.",
   "instructions": [
     "Stand tall holding a light dumbbell with your elbow bent at 90 degrees and tucked at your side.",
@@ -18,5 +19,17 @@
     "Pause briefly, then slowly return to the start.",
     "Finish all reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

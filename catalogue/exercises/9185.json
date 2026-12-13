@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A standing drill that lifts one arm at a time in front of you while holding a rope. It warms the shoulders and improves control.",
   "instructions": [
     "Stand tall holding a rope in one hand at your side.",

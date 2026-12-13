@@ -9,6 +9,7 @@
     "lower abs"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A lying knee raise against band resistance. It builds the lower abs and hip flexors.",
   "instructions": [
     "Lie on your back with a band looped around your feet or anchored.",
@@ -17,5 +18,16 @@
     "Pause briefly at the top.",
     "Lower your feet slowly without arching your back."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

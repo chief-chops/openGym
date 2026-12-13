@@ -9,6 +9,7 @@
     "upper back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A band lateral raise that builds the sides of the shoulders.",
   "instructions": [
     "Stand on the band and hold the ends at your sides.",
@@ -17,5 +18,23 @@
     "Pause briefly without shrugging.",
     "Lower slowly back to your sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

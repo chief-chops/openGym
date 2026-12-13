@@ -11,6 +11,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Moving between a forearm plank and a high plank, one arm at a time. It builds the core and shoulders under constant tension.",
   "instructions": [
     "Start in a forearm plank with your body in a straight line.",
@@ -19,6 +20,24 @@
     "Lower back to your forearms one arm at a time.",
     "Alternate the leading arm and keep your hips still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "femaleVariant": "2979",
   "textSource": "opengym"
 }

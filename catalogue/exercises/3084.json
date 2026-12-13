@@ -1,6 +1,6 @@
 {
   "id": "3084",
-  "name": "dumbbell single arm preacher curl",
+  "name": "dumbbell single arm preacher biceps curl",
   "bodyPart": "upper arms",
   "equipment": "dumbbell",
   "target": "biceps",
@@ -17,5 +17,19 @@
     "Squeeze at the top.",
     "Lower slowly until nearly straight, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "lats"
   ],
   "category": "rehab",
+  "hidden": true,
   "description": "A light band drill that strengthens the internal rotators of the shoulder, handy for joint health.",
   "instructions": [
     "Anchor the band at elbow height and stand sideways to it.",
@@ -18,5 +19,17 @@
     "Return slowly to the start.",
     "Finish the reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "chest"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "chest": 0.4
+    }
+  },
   "textSource": "opengym"
 }

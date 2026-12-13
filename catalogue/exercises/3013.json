@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "mergedInto": "1060",
   "description": "A low glute bridge on the floor, lifting your hips. Works the glutes and hamstrings.",
   "instructions": [
     "Lie flat on your back with your knees bent and feet flat on the ground.",
@@ -18,6 +19,22 @@
     "Slowly lower your hips back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "femaleVariant": "3014",
   "textSource": "exercisedb"
 }

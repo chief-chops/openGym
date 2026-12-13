@@ -1,6 +1,6 @@
 {
   "id": "1223",
-  "name": "underhand grip inverted back row",
+  "name": "supinated grip inverted back row",
   "bodyPart": "back",
   "equipment": "body weight",
   "target": "upper back",
@@ -19,5 +19,27 @@
     "Lower yourself under control until your arms are straight.",
     "Keep your hips up the whole time."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "trapezius",
+      "rear-delts",
+      "forearm",
+      "lower-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.6,
+      "trapezius": 0.4,
+      "rear-delts": 0.3,
+      "forearm": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

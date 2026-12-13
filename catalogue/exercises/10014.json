@@ -18,5 +18,23 @@
     "Hold for a moment, then release slowly.",
     "Keep your hips level throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "adductors"
+    ],
+    "secondaries": [
+      "quadriceps",
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "adductors": 1,
+      "quadriceps": 0.3,
+      "gluteal": 0.2,
+      "hamstring": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -1,6 +1,6 @@
 {
   "id": "3728",
-  "name": "barbell front step up",
+  "name": "barbell front step-up",
   "bodyPart": "upper legs",
   "equipment": "barbell",
   "target": "glutes",
@@ -18,5 +18,21 @@
     "Lower back down slowly.",
     "Finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

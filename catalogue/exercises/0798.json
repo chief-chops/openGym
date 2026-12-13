@@ -11,6 +11,7 @@
     "calves"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "Pedalling out of the saddle on a stationary bike, standing on the pedals as if walking uphill. It works the legs and raises the heart rate.",
   "instructions": [
     "Set a moderate resistance and hold the handlebar.",

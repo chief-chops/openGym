@@ -1,6 +1,6 @@
 {
   "id": "2468",
-  "name": "dumbbell lateral step up",
+  "name": "dumbbell lateral step-up",
   "bodyPart": "upper legs",
   "equipment": "dumbbell",
   "target": "glutes",
@@ -20,5 +20,21 @@
     "Step down with control.",
     "Finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

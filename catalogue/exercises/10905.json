@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A hamstring bridge with an added leg extension. It adds a balance challenge for hips and thighs.",
   "instructions": [
     "Lie on your back with knees bent and heels on the floor.",
@@ -18,5 +19,21 @@
     "Bring the foot back to the floor without dropping your hips.",
     "Alternate legs or finish one side first."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -1,6 +1,6 @@
 {
   "id": "1061",
-  "name": "barbell one leg hip thrust",
+  "name": "barbell single leg hip thrust",
   "bodyPart": "upper legs",
   "equipment": "barbell",
   "target": "glutes",
@@ -19,5 +19,21 @@
     "Lower under control.",
     "Finish the reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

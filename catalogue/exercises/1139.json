@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A fly on the straps with a split stance, opening the arms to work the shoulders and chest.",
   "instructions": [
     "Hold the handles and step into a split stance leaning forward.",
@@ -18,5 +19,17 @@
     "Bring the arms back together under control.",
     "Switch the lead leg halfway through."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

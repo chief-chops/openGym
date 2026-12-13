@@ -11,6 +11,7 @@
     "glutes"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push up combined with extending an opposite arm and leg. It builds the chest while testing core balance.",
   "instructions": [
     "Start in a high plank.",
@@ -19,5 +20,23 @@
     "Lift one arm and the opposite leg and hold briefly.",
     "Return and alternate sides each rep."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

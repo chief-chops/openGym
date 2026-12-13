@@ -6,6 +6,7 @@
   "target": "spine",
   "secondaryMuscles": [],
   "category": "yoga",
+  "hidden": true,
   "description": "The classic resting pose at the end of practice. Lets the body relax fully.",
   "instructions": [
     "Lie flat on your back with your legs extended and slightly apart.",

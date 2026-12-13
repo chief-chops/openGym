@@ -9,6 +9,7 @@
     "lower abs"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Raise your legs and crunch to the side. It targets the lower abs and the obliques together.",
   "instructions": [
     "Lie on your back with your hands behind your head.",
@@ -17,5 +18,17 @@
     "Lower and repeat to the other side.",
     "Keep movements slow and controlled."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

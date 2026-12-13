@@ -9,6 +9,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A one-arm reverse wrist curl, palm down, seated with a weight. It strengthens the top of the forearm.",
   "instructions": [
     "Sit and rest one forearm on your thigh, palm down.",
@@ -18,5 +19,14 @@
     "Lower slowly under control.",
     "Complete your reps and switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

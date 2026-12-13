@@ -10,6 +10,7 @@
     "rear delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Leaning forward with the straps, you straighten the elbow behind you to isolate the triceps.",
   "instructions": [
     "Hold the handles and hinge forward with elbows by your sides.",
@@ -19,5 +20,14 @@
     "Bend the elbows slowly to return.",
     "Keep your back flat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

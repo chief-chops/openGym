@@ -11,6 +11,7 @@
     "calves"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A high lunge with the arms driving like a sprinter's. It builds leg strength, balance and hip stability.",
   "instructions": [
     "Stand tall and step one foot well back into a staggered stance.",
@@ -20,5 +21,31 @@
     "Push through the front foot to rise, then repeat all reps.",
     "Switch legs and do the same number."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

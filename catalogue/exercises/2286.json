@@ -9,6 +9,7 @@
     "hamstrings"
   ],
   "category": "strength",
+  "mergedInto": "1031",
   "description": "A machine hip extension that drives your leg back against resistance. Targets the glutes and hamstrings.",
   "instructions": [
     "Adjust the machine to fit your body and sit on it with your back against the backrest.",
@@ -17,5 +18,19 @@
     "Pause for a moment at the top, then slowly lower your legs back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.4,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

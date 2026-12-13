@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "A Pilates move where you lift your legs and trunk together to fold at the hips. It challenges the abs and balance.",
   "instructions": [
     "Lie on your back with your legs extended and your arms by your sides.",
@@ -19,6 +20,17 @@
     "Roll back down slowly with control.",
     "Keep your movement smooth, without swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "femaleVariant": "2847",
   "textSource": "opengym"
 }

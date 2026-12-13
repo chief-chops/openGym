@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A single-leg back extension on a 45 degree bench that trains the glutes, hamstrings and lower back one side at a time.",
   "instructions": [
     "Set the pad under your hips and hook one foot under the roller, with the other leg lifted off.",
@@ -18,5 +19,19 @@
     "Raise back up by squeezing your glute until your body is level, without overarching.",
     "Complete all reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "lower-back",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "lower-back": 0.8,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

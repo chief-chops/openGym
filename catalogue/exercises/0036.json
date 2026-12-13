@@ -1,6 +1,6 @@
 {
   "id": "0036",
-  "name": "barbell decline wide-grip press",
+  "name": "barbell decline wide grip bench press",
   "bodyPart": "chest",
   "equipment": "barbell",
   "target": "pectorals",
@@ -17,5 +17,21 @@
     "Push the barbell back up to the starting position, fully extending your arms.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts",
+      "triceps",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.4,
+      "triceps": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

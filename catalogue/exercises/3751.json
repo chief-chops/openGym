@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A pushup where your hands are behind you, working the triceps hard.",
   "instructions": [
     "Sit on the floor and place your hands behind you, fingers pointing toward your hips.",
@@ -18,5 +19,23 @@
     "Press back up to straight arms.",
     "Keep your elbows pointing back."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

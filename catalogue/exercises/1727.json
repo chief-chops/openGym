@@ -1,6 +1,6 @@
 {
   "id": "1727",
-  "name": "cable standing reverse grip one arm overhead tricep extension",
+  "name": "cable supinated grip single arm overhead triceps extension",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "triceps",
@@ -16,5 +16,14 @@
     "Pause for a moment at the bottom, then extend your arm back to the starting position.",
     "Repeat for the desired number of repetitions, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -1,6 +1,6 @@
 {
   "id": "2951",
-  "name": "lever horizontal leg press",
+  "name": "machine horizontal leg press",
   "bodyPart": "upper legs",
   "equipment": "leverage machine",
   "machineKind": "leg-press",
@@ -20,24 +20,30 @@
     "Do not lock your knees.",
     "Lower slowly until your knees are bent about 90 degrees and repeat."
   ],
-  "femaleVariant": "2377",
   "muscleMap": {
     "primaries": [
-      "quadriceps",
       "gluteal",
-      "adductors"
+      "quadriceps"
     ],
     "secondaries": [
+      "adductors",
       "hamstring",
-      "calves"
+      "calves",
+      "lower-back",
+      "obliques",
+      "abs"
     ],
     "weights": {
-      "quadriceps": 1,
       "gluteal": 1,
-      "adductors": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
       "hamstring": 0.4,
-      "calves": 0
+      "calves": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2,
+      "abs": 0.1
     }
   },
+  "femaleVariant": "2377",
   "textSource": "opengym"
 }

@@ -11,6 +11,7 @@
     "lower back"
   ],
   "category": "isometric",
+  "hidden": true,
   "description": "A front plank form check that compares a raised butt with a straight body line.",
   "instructions": [
     "Place your forearms on the floor with elbows under your shoulders.",
@@ -20,5 +21,23 @@
     "Squeeze your abs and glutes to keep the line.",
     "Hold for 20-40 seconds and breathe steadily."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

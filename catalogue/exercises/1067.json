@@ -10,6 +10,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "mergedInto": "0238",
   "description": "Pull a cable down with straight arms. It isolates the lats.",
   "instructions": [
     "Stand facing a high pulley and grip the bar.",
@@ -18,5 +19,21 @@
     "Squeeze your lats.",
     "Return slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats"
+    ],
+    "secondaries": [
+      "rear-delts",
+      "triceps",
+      "upper-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "rear-delts": 0.4,
+      "triceps": 0.3,
+      "upper-back": 0.3
+    }
+  },
   "textSource": "opengym"
 }

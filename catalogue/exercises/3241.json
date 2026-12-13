@@ -9,6 +9,7 @@
     "quadriceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A standing calf raise with your back on an exercise ball against a wall, dumbbells in hand, and a ball squeezed between the ankles. It trains the calves.",
   "instructions": [
     "Stand facing a wall with your feet shoulder-width apart.",
@@ -19,5 +20,14 @@
     "Pause for a moment at the top, then slowly lower your heels back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "exercisedb"
 }

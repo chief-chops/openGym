@@ -13,6 +13,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "2487",
   "description": "Lying face down, you raise light dumbbells out to the sides. It targets the rear shoulders and upper back.",
   "instructions": [
     "Lie face down on a bench holding a light dumbbell in each hand.",
@@ -21,5 +22,19 @@
     "Squeeze your shoulder blades at the top.",
     "Lower slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

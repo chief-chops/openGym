@@ -12,6 +12,7 @@
     "lower back"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A deep squat hold with gentle movement to open the hips, ankles and lower back.",
   "instructions": [
     "Stand with feet slightly wider than your shoulders, toes turned out.",
@@ -21,5 +22,31 @@
     "Keep your chest lifted.",
     "Stand up slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

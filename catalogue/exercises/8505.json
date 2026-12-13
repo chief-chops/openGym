@@ -10,6 +10,7 @@
     "glutes"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A diagonal chopping and lifting pattern from a kneeling position that trains the obliques and shoulders.",
   "instructions": [
     "Kneel on both knees and hold one dumbbell with both hands beside one hip.",
@@ -18,5 +19,19 @@
     "Reverse the path back down to the hip.",
     "Finish the reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

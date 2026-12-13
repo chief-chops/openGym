@@ -11,6 +11,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push-up where one knee swings under the body toward the opposite elbow. It combines chest work with core and hip mobility.",
   "instructions": [
     "Start in a high plank with your hands under your shoulders.",
@@ -20,5 +21,23 @@
     "Keep your core tight.",
     "Move at a steady pace."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

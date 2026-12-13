@@ -12,6 +12,7 @@
     "rotator cuff"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A one-arm overhead press with the kettlebell held upside down from a half-kneeling stance. Challenges shoulder stability, grip and core.",
   "instructions": [
     "Kneel on one knee with the opposite foot flat in front, back upright.",
@@ -21,5 +22,25 @@
     "Lower under control back to the shoulder.",
     "Finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "opengym"
 }

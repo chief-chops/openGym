@@ -9,6 +9,7 @@
     "lower back"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Driving a bent knee back behind you while standing. It targets the glutes with a short, controlled range.",
   "instructions": [
     "Stand tall holding a support, with your core tight.",
@@ -17,5 +18,19 @@
     "Do not arch your lower back.",
     "Lower with control, then switch legs after your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.4,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

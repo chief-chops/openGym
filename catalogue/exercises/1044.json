@@ -19,5 +19,14 @@
     "Hold for 20-30 seconds without letting the plates slip.",
     "Switch hands and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

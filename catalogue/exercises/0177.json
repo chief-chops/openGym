@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0198",
   "description": "A high-pulley rope pulldown that sweeps the hands down to your sides. It works the lats and the muscles between the shoulder blades.",
   "instructions": [
     "Attach a rope attachment to the cable machine at a high position.",
@@ -22,22 +23,22 @@
   ],
   "muscleMap": {
     "primaries": [
-      "lats"
+      "lats",
+      "upper-back"
     ],
     "secondaries": [
       "biceps",
       "rear-delts",
-      "forearm",
       "trapezius",
-      "triceps"
+      "forearm"
     ],
     "weights": {
       "lats": 1,
-      "biceps": 0.4,
-      "rear-delts": 0.4,
-      "forearm": 0.4,
-      "trapezius": 0.4,
-      "triceps": 0
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
     }
   },
   "textSource": "exercisedb"

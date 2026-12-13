@@ -1,6 +1,6 @@
 {
   "id": "4152",
-  "name": "dumbbell close grip curl",
+  "name": "dumbbell close grip biceps curl",
   "bodyPart": "upper arms",
   "equipment": "dumbbell",
   "target": "biceps",
@@ -18,5 +18,19 @@
     "Lower slowly until your arms are straight.",
     "Avoid swinging your torso."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "upper chest"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Press a plate out from your chest while lying on the floor, squeezing it with both hands. It targets the inner chest.",
   "instructions": [
     "Lie on your back holding a plate between your palms at your chest.",
@@ -18,5 +19,17 @@
     "Keep squeezing as you lower it back to your chest.",
     "Repeat with steady control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

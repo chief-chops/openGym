@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "1349",
   "description": "A T-bar style machine row done standing bent over with a reverse grip. It works the upper back, lats and biceps.",
   "instructions": [
     "Stand on the platform with your feet hip-width apart and your knees slightly bent.",
@@ -18,5 +19,27 @@
     "Squeeze your shoulder blades at the top.",
     "Lower slowly until your arms are straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "trapezius",
+      "rear-delts",
+      "forearm",
+      "lower-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.6,
+      "trapezius": 0.4,
+      "rear-delts": 0.3,
+      "forearm": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

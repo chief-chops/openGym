@@ -1,6 +1,6 @@
 {
   "id": "1331",
-  "name": "dumbbell reverse grip incline bench two arm row",
+  "name": "dumbbell incline supinated grip bench row",
   "bodyPart": "back",
   "equipment": "dumbbell",
   "target": "upper back",
@@ -19,5 +19,25 @@
     "Pause for a moment at the top, then slowly lower the dumbbells back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.6,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

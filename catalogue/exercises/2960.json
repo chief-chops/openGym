@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "3691",
   "description": "A stationary lunge with dumbbells at your sides. It strengthens one leg at a time, mainly the quads and glutes.",
   "instructions": [
     "Hold a dumbbell in each hand and take a long stance, one foot forward.",
@@ -19,6 +20,32 @@
     "Push through your front heel to stand.",
     "Finish the reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "femaleVariant": "2959",
   "textSource": "opengym"
 }

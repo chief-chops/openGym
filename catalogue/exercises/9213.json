@@ -1,6 +1,6 @@
 {
   "id": "9213",
-  "name": "dumbbell lying straight arm press on floor",
+  "name": "dumbbell floor chest shrug",
   "bodyPart": "chest",
   "equipment": "dumbbell",
   "target": "pectorals",
@@ -19,5 +19,19 @@
     "Keep your feet planted and core tight.",
     "Control the weights through each rep."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "serratus"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "serratus": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

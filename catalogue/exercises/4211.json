@@ -10,6 +10,7 @@
     "upper back"
   ],
   "category": "strength",
+  "mergedInto": "0334",
   "description": "A shoulder series that moves the dumbbells through four raise positions in one set. It hits all heads of the delts with light weight.",
   "instructions": [
     "Stand with a light dumbbell in each hand and a slight knee bend.",
@@ -19,5 +20,23 @@
     "Return and finish with a raise to the sides again.",
     "Keep the weights light and avoid swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

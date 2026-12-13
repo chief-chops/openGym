@@ -11,6 +11,7 @@
     "inner thighs"
   ],
   "category": "strength",
+  "mergedInto": "4562",
   "description": "A deep side-to-side squat holding a dumbbell at the chest. It works the thighs and glutes and opens up the hips.",
   "instructions": [
     "Stand with feet wide and hold a dumbbell at your chest.",
@@ -19,5 +20,31 @@
     "Drive through the bent leg to stand and shift to the other side.",
     "Keep your chest tall and your heel down."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

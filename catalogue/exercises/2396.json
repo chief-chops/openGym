@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0183",
   "description": "Lying on your back with a cable pulling from the floor, you curl the handle toward your shoulders to isolate the biceps under steady tension.",
   "instructions": [
     "Lie on your back on the floor facing the cable stack and hold the bar or handle with palms up.",
@@ -17,5 +18,19 @@
     "Lower slowly until your arms are almost straight.",
     "Keep your back flat and avoid lifting your shoulders as you curl."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

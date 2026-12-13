@@ -12,6 +12,7 @@
     "upper back"
   ],
   "category": "olympic",
+  "hidden": true,
   "description": "An explosive lift pulling dumbbells from the floor to the shoulders and then overhead.",
   "instructions": [
     "Stand over dumbbells with feet hip-width apart.",
@@ -20,5 +21,41 @@
     "Catch the dumbbells at your shoulders, then dip and drive them overhead.",
     "Lower to your shoulders, then the floor with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts",
+      "gluteal",
+      "hamstring",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "trapezius",
+      "triceps",
+      "lower-back",
+      "abs",
+      "adductors",
+      "side-delts",
+      "upper-back",
+      "calves",
+      "forearm",
+      "obliques"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "gluteal": 1,
+      "hamstring": 1,
+      "quadriceps": 1,
+      "trapezius": 0.7,
+      "triceps": 0.7,
+      "lower-back": 0.6,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "side-delts": 0.4,
+      "upper-back": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

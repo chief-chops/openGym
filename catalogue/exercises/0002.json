@@ -8,6 +8,7 @@
     "abdominals"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A standing side bend that works the obliques by leaning the torso sideways and coming back up.",
   "instructions": [
     "Stand with your feet shoulder-width apart and your arms extended straight down by your sides.",
@@ -16,5 +17,19 @@
     "Repeat on the other side.",
     "Continue alternating sides for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "exercisedb"
 }

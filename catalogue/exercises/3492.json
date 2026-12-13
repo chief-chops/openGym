@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A kneeling push-up that ends with a rotation and one arm reaching up. It trains the chest and trunk control.",
   "instructions": [
     "Start in a kneeling push-up position, hands under shoulders.",
@@ -20,5 +21,23 @@
     "Bring the hand back down and lower for the next rep.",
     "Alternate sides each rep."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

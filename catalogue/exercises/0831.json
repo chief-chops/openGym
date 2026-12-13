@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A crunch with a weight held on your chest. The added load makes the abs work harder.",
   "instructions": [
     "Lie on your back with knees bent and feet flat.",
@@ -17,5 +18,17 @@
     "Pause briefly at the top.",
     "Lower slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

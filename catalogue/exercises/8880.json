@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A quick punch thrown against cable resistance builds fast, explosive pushing power. It also trains the trunk to resist twisting.",
   "instructions": [
     "Stand facing away from the cable with the handle at chest height in one hand.",

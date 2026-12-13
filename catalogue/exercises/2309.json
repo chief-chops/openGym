@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A pushing front kick that drives the heel forward to create distance, working hips and quads.",
   "instructions": [
     "Stand in a fighting stance with your hands up.",

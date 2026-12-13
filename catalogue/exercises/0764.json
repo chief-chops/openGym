@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A press with an underhand grip on the smith bar, lowering to the chest and pressing back up. It trains the upper chest, shoulders and triceps.",
   "instructions": [
     "Set a flat bench in the smith machine so the bar lines up with your lower chest.",
@@ -18,5 +19,21 @@
     "Press it back up until your arms are straight.",
     "Lower slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

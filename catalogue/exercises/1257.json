@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A reverse-grip bench press on an incline bench. It trains the upper chest and triceps.",
   "instructions": [
     "Set up an incline bench at a 45-degree angle.",
@@ -26,13 +27,13 @@
     "secondaries": [
       "triceps",
       "front-delts",
-      "biceps"
+      "abs"
     ],
     "weights": {
       "chest": 1,
-      "front-delts": 0.4,
-      "triceps": 0.4,
-      "biceps": 0
+      "triceps": 0.6,
+      "front-delts": 0.5,
+      "abs": 0.2
     }
   },
   "textSource": "exercisedb"

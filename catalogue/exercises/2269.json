@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "0832",
   "description": "A crunch done with an ab wheel that works the abdominal wall through a compact range.",
   "instructions": [
     "Kneel on a mat and hold the ab wheel with both hands in front of your knees.",
@@ -19,5 +20,17 @@
     "Exhale as you crunch and avoid arching your back.",
     "Repeat with smooth control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

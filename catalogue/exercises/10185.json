@@ -12,6 +12,7 @@
     "biceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A row from a bear plank position that builds back strength while the core fights to stop hip rotation.",
   "instructions": [
     "Start on all fours with a dumbbell in each hand and knees hovering just off the floor.",
@@ -20,5 +21,23 @@
     "Lower it back to the floor with control.",
     "Row with the other arm and keep alternating at a steady pace."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "strength",
+  "mergedInto": "4742",
   "description": "A hip bridge with a weighted bottle resting on your hips. It isolates the glutes with light load.",
   "instructions": [
     "Lie on your back with knees bent and feet flat.",
@@ -18,5 +19,21 @@
     "Squeeze your glutes at the top, forming a straight line from shoulders to knees.",
     "Lower slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

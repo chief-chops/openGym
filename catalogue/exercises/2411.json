@@ -1,6 +1,6 @@
 {
   "id": "2411",
-  "name": "cable seated neck extension (with head harness)",
+  "name": "cable seated neck extension head harness",
   "bodyPart": "neck",
   "equipment": "cable",
   "target": "levator scapulae",
@@ -17,5 +17,14 @@
     "Pause, then return slowly against the cable.",
     "Keep the load light and your shoulders relaxed."
   ],
+  "muscleMap": {
+    "primaries": [
+      "trapezius"
+    ],
+    "secondaries": [],
+    "weights": {
+      "trapezius": 1
+    }
+  },
   "textSource": "opengym"
 }

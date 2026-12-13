@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "yoga",
+  "hidden": true,
   "description": "A standing yoga pose that builds strength and stretches the hips.",
   "instructions": [
     "Take a long stance.",

@@ -11,6 +11,7 @@
     "lower back"
   ],
   "category": "strength",
+  "mergedInto": "2325",
   "description": "A bent-over row with a bottle in each hand. It trains the mid back and lats.",
   "instructions": [
     "Hold a bottle in each hand and hinge forward with a flat back.",
@@ -19,5 +20,31 @@
     "Squeeze your shoulder blades together.",
     "Lower slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm",
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2,
+      "gluteal": 0.2,
+      "hamstring": 0.2
+    }
+  },
   "textSource": "opengym"
 }

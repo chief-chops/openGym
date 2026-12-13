@@ -11,6 +11,7 @@
     "adductors"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Hip thrust with a band across the hips for resistance. It is a direct glute builder.",
   "instructions": [
     "Sit with your upper back against a bench and the band across your hips, anchored to each side.",
@@ -19,5 +20,21 @@
     "Squeeze your glutes at the top.",
     "Lower slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

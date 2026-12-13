@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "4810",
   "description": "A standing side bend with a kettlebell that trains the obliques and the muscles along the side of the trunk.",
   "instructions": [
     "Stand tall, holding a kettlebell in one hand at your side.",
@@ -17,5 +18,19 @@
     "Use your obliques to return to upright.",
     "Finish your reps, then switch hands."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A straight lead-hand punch thrown at a partner holding pads, working speed and accuracy.",
   "instructions": [
     "Face your partner, who holds a pad at head height.",

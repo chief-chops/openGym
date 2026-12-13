@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "A core-driven move where arms and legs stretch out together and then draw back in.",
   "instructions": [
     "Lie on your back and curl your head and shoulders up.",

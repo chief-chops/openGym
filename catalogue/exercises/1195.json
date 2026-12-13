@@ -1,6 +1,6 @@
 {
   "id": "1195",
-  "name": "lever incline hammer chest press",
+  "name": "machine incline neutral grip chest press",
   "bodyPart": "chest",
   "equipment": "leverage machine",
   "machineKind": "chest-press",
@@ -19,6 +19,22 @@
     "Lower slowly until you feel a stretch across the chest.",
     "Keep your wrists straight and your back against the pad."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.5,
+      "abs": 0.2
+    }
+  },
   "femaleVariant": "3608",
   "textSource": "opengym"
 }

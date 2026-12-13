@@ -11,6 +11,7 @@
     "glutes"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Walking along an imaginary or taped line to train balance and foot control.",
   "instructions": [
     "Place a line of tape on the floor or imagine one.",

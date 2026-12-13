@@ -14,6 +14,7 @@
   "needs": [
     "pull-up bar"
   ],
+  "hidden": true,
   "description": "An inverted row where you pull your body along the floor on sliders. It trains the back with core demand.",
   "instructions": [
     "Lie under a bar or lower support with sliders under your heels.",
@@ -23,5 +24,27 @@
     "Lower slowly.",
     "Keep your hips up."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

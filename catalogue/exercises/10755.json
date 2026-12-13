@@ -10,6 +10,7 @@
     "feet"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A single-leg calf hop with a step box nearby for balance. It trains ankle power with extra stability.",
   "instructions": [
     "Stand beside a step box and rest a hand lightly on it for balance.",
@@ -19,5 +20,21 @@
     "Keep the hops small and quick.",
     "Switch legs after your set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

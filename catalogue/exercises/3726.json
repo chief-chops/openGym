@@ -9,6 +9,7 @@
     "trapezius"
   ],
   "category": "strength",
+  "mergedInto": "0041",
   "description": "A seated front raise with a barbell that trains the front delts without using leg drive.",
   "instructions": [
     "Sit on a bench holding a barbell with an overhand grip, resting on your thighs.",
@@ -17,5 +18,25 @@
     "Lower it slowly to your thighs.",
     "Keep your back straight and avoid swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "side-delts",
+      "chest",
+      "trapezius",
+      "biceps",
+      "rear-delts"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "side-delts": 0.4,
+      "chest": 0.3,
+      "trapezius": 0.3,
+      "biceps": 0.2,
+      "rear-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

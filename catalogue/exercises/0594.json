@@ -1,6 +1,6 @@
 {
   "id": "0594",
-  "name": "lever seated calf raise",
+  "name": "machine seated calf raise",
   "bodyPart": "lower legs",
   "equipment": "leverage machine",
   "machineKind": "calf-raise",
@@ -23,7 +23,10 @@
     "primaries": [
       "calves"
     ],
-    "secondaries": []
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
   },
   "femaleVariant": "3106",
   "textSource": "exercisedb"

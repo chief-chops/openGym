@@ -1,6 +1,6 @@
 {
   "id": "1349",
-  "name": "lever reverse t-bar row",
+  "name": "machine supinated grip t-bar row",
   "bodyPart": "back",
   "equipment": "leverage machine",
   "machineKind": "t-bar-row",
@@ -22,26 +22,24 @@
   ],
   "muscleMap": {
     "primaries": [
+      "lats",
       "upper-back"
     ],
     "secondaries": [
       "biceps",
+      "trapezius",
       "rear-delts",
       "forearm",
-      "trapezius",
-      "chest",
-      "triceps",
-      "lats"
+      "lower-back"
     ],
     "weights": {
-      "lats": 0.4,
+      "lats": 1,
       "upper-back": 1,
-      "biceps": 0.4,
-      "rear-delts": 0.4,
-      "forearm": 0.4,
+      "biceps": 0.6,
       "trapezius": 0.4,
-      "chest": 0,
-      "triceps": 0
+      "rear-delts": 0.3,
+      "forearm": 0.2,
+      "lower-back": 0.2
     }
   },
   "femaleVariant": "3104",

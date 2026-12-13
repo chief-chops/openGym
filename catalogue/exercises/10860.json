@@ -1,6 +1,6 @@
 {
   "id": "10860",
-  "name": "cable side leg kick from back",
+  "name": "cable side leg raise",
   "bodyPart": "upper legs",
   "equipment": "cable",
   "target": "abductors",
@@ -17,5 +17,21 @@
     "Pause, then return slowly without letting the weight stack touch down.",
     "Keep your torso still. Finish all reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "obliques"
+    ],
+    "secondaries": [
+      "gluteal",
+      "abs",
+      "hip-flexors"
+    ],
+    "weights": {
+      "obliques": 1,
+      "gluteal": 0.4,
+      "abs": 0.2,
+      "hip-flexors": 0.2
+    }
+  },
   "textSource": "opengym"
 }

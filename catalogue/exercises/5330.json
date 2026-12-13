@@ -13,6 +13,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "0375",
   "description": "Arc a dumbbell from overhead to your chest while lying on a bench. Works the chest and lats with a deep stretch.",
   "instructions": [
     "Lie across or along a bench holding one dumbbell with both hands over your chest.",
@@ -22,6 +23,24 @@
     "Pull it back over your chest.",
     "Keep your hips low and ribs down."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "lats"
+    ],
+    "secondaries": [
+      "abs",
+      "triceps",
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "lats": 1,
+      "abs": 0.4,
+      "triceps": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "femaleVariant": "6484",
   "textSource": "opengym"
 }

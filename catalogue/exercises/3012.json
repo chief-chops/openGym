@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A scapular dip, moving the shoulder blades while your arms stay straight. Strengthens the traps and shoulder stabilisers.",
   "instructions": [
     "Sit on a bench with your hands flat on it beside your hips and your arms straight.",
@@ -18,6 +19,24 @@
     "Let your shoulders rise back toward your ears to lower your hips.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "triceps"
+    ],
+    "secondaries": [
+      "front-delts",
+      "abs",
+      "upper-back"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 1,
+      "front-delts": 0.5,
+      "abs": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "femaleVariant": "3937",
   "textSource": "exercisedb"
 }

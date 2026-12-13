@@ -1,6 +1,6 @@
 {
   "id": "1451",
-  "name": "lever seated dip",
+  "name": "machine seated dip",
   "bodyPart": "upper arms",
   "equipment": "leverage machine",
   "machineKind": "triceps-machine",
@@ -20,15 +20,21 @@
   ],
   "muscleMap": {
     "primaries": [
+      "chest",
       "triceps"
     ],
     "secondaries": [
       "front-delts",
-      "chest",
-      "upper-back",
-      "trapezius",
-      "biceps"
-    ]
+      "abs",
+      "upper-back"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 1,
+      "front-delts": 0.5,
+      "abs": 0.3,
+      "upper-back": 0.2
+    }
   },
   "femaleVariant": "2250",
   "textSource": "exercisedb"

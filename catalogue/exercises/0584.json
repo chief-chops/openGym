@@ -1,6 +1,6 @@
 {
   "id": "0584",
-  "name": "lever lateral raise",
+  "name": "machine lateral raise",
   "bodyPart": "shoulders",
   "equipment": "leverage machine",
   "machineKind": "lateral-raise",
@@ -24,8 +24,17 @@
     ],
     "secondaries": [
       "trapezius",
+      "front-delts",
+      "rear-delts",
       "upper-back"
-    ]
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
   },
   "femaleVariant": "3629",
   "textSource": "exercisedb"

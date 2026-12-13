@@ -1,6 +1,6 @@
 {
   "id": "4122",
-  "name": "cable one arm reverse fly",
+  "name": "cable single arm rear delt fly",
   "bodyPart": "shoulders",
   "equipment": "cable",
   "target": "rear delts",
@@ -17,5 +17,19 @@
     "Squeeze your rear delt.",
     "Return slowly, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

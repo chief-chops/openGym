@@ -1,6 +1,6 @@
 {
   "id": "0015",
-  "name": "assisted parallel close grip pull-up",
+  "name": "assisted neutral grip close grip pull-up",
   "bodyPart": "back",
   "equipment": "leverage machine",
   "machineKind": "assisted-pullup",
@@ -22,19 +22,24 @@
   ],
   "muscleMap": {
     "primaries": [
-      "lats"
+      "lats",
+      "upper-back"
     ],
     "secondaries": [
       "biceps",
+      "abs",
       "rear-delts",
+      "trapezius",
       "forearm"
     ],
     "weights": {
       "lats": 1,
-      "biceps": 0.4,
-      "rear-delts": 0.4,
-      "forearm": 0.4,
-      "triceps": 0
+      "upper-back": 1,
+      "biceps": 0.5,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
     }
   },
   "textSource": "exercisedb"

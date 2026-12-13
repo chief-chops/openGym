@@ -10,6 +10,7 @@
     "hip flexors"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Standing, you lift one leg out to the side against band tension, working the outer hips.",
   "instructions": [
     "Loop the band around your ankles or above the knees and stand tall.",
@@ -19,5 +20,21 @@
     "Lower slowly.",
     "Finish your reps and switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "obliques"
+    ],
+    "secondaries": [
+      "gluteal",
+      "abs",
+      "hip-flexors"
+    ],
+    "weights": {
+      "obliques": 1,
+      "gluteal": 0.4,
+      "abs": 0.2,
+      "hip-flexors": 0.2
+    }
+  },
   "textSource": "opengym"
 }

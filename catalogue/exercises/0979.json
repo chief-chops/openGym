@@ -9,6 +9,7 @@
     "glutes"
   ],
   "category": "isometric",
+  "hidden": true,
   "description": "A Pallof press with a band anchored to the side, pressing out and holding. It trains the core to resist rotation.",
   "instructions": [
     "Attach the band to a sturdy anchor point at waist height.",
@@ -21,5 +22,21 @@
     "Slowly bring your hands back to your chest, resisting the pull of the band.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "front-delts",
+      "rear-delts"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "front-delts": 0.4,
+      "rear-delts": 0.4
+    }
+  },
   "textSource": "exercisedb"
 }

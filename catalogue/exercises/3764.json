@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0315",
   "description": "Curling from an incline bench stretches the biceps at the bottom for a deep contraction.",
   "instructions": [
     "Sit back on an incline bench with a dumbbell in each hand, arms hanging.",
@@ -17,5 +18,19 @@
     "Pause and squeeze.",
     "Lower slowly to a full stretch."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

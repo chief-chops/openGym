@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "3622",
   "description": "A V-up where one arm and the opposite leg meet, holding a dumbbell. It trains the abs through a big range.",
   "instructions": [
     "Lie on your back with a dumbbell in each hand, arms overhead.",
@@ -18,5 +19,16 @@
     "Lower slowly to the floor.",
     "Alternate legs each rep."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

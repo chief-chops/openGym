@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0176",
   "description": "Kneeling cable extension that isolates the triceps by pushing the handle down from head height.",
   "instructions": [
     "Attach a rope or bar to a high pulley and kneel facing away.",
@@ -17,5 +18,14 @@
     "Squeeze your triceps at full extension.",
     "Return slowly to the start."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "upper back"
   ],
   "category": "strength",
+  "mergedInto": "0326",
   "description": "A chest-supported rear fly on an incline bench that isolates the rear shoulders.",
   "instructions": [
     "Lie face down on an incline bench with a dumbbell in each hand.",
@@ -18,5 +19,17 @@
     "Lower slowly.",
     "Keep your chest on the pad."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

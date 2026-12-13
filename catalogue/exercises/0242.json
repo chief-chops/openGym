@@ -8,6 +8,7 @@
     "hip flexors"
   ],
   "category": "strength",
+  "mergedInto": "0873",
   "description": "A cable reverse crunch lying on a mat. You tuck the knees in and curl the hips up to work the lower abs.",
   "instructions": [
     "Attach a cable to a low pulley and lie down on a mat facing up.",
@@ -17,5 +18,17 @@
     "Pause for a moment at the top, then slowly lower your legs and hips back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "exercisedb"
 }

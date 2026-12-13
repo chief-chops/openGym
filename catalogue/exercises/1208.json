@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0243",
   "description": "A diagonal cable rotation from high to low that trains the obliques and builds rotational strength.",
   "instructions": [
     "Set the cable pulley high and stand sideways to the machine, holding the handle with both hands.",
@@ -17,5 +18,19 @@
     "Keep your hips steady and your core braced.",
     "Return slowly, finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

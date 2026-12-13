@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "0576",
   "description": "A seated chest press on an outdoor lever machine that works your chest, front shoulders and triceps.",
   "instructions": [
     "Sit with your back flat against the pad and grip the handles at chest height.",
@@ -18,5 +19,21 @@
     "Pause briefly.",
     "Let the handles come back slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

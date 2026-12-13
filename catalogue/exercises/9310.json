@@ -11,6 +11,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "hidden": true,
   "description": "A standing calf raise held at the top. It builds calf endurance.",
   "instructions": [
     "Stand tall with your feet hip width apart.",
@@ -20,5 +21,14 @@
     "Lower your heels slowly.",
     "Rest briefly between holds."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

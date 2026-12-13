@@ -10,6 +10,7 @@
     "ankles"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A foot exercise where you scrunch a towel on the floor with your toes. It strengthens the muscles of the foot and arch.",
   "instructions": [
     "Stand with one foot flat on a towel laid on a smooth floor.",
@@ -19,5 +20,17 @@
     "Hold on to a support if you need balance.",
     "Do your reps, then switch feet."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

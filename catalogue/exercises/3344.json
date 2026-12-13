@@ -11,6 +11,7 @@
     "biceps"
   ],
   "category": "strength",
+  "mergedInto": "1030",
   "description": "A machine crossover that brings your arms together across the body, isolating the chest.",
   "instructions": [
     "Set the seat height and grip the handles with a slight elbow bend.",
@@ -19,5 +20,17 @@
     "Squeeze your chest at the center.",
     "Return slowly until you feel a stretch."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

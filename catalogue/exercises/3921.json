@@ -1,6 +1,6 @@
 {
   "id": "3921",
-  "name": "landmine kneeling squeeze press",
+  "name": "landmine kneeling shoulder press",
   "bodyPart": "chest",
   "equipment": "landmine",
   "target": "pectorals",
@@ -19,5 +19,25 @@
     "Lower it slowly.",
     "Keep your torso upright."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "opengym"
 }

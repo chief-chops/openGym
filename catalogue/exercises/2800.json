@@ -9,6 +9,7 @@
     "quadriceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated alternate leg raise with a barbell across the thighs and hands on the bench. Works the abs and hip flexors.",
   "instructions": [
     "Sit on a bench with your back straight and hold a barbell across your thighs.",
@@ -17,6 +18,17 @@
     "Lower the leg back down and repeat with the other leg.",
     "Continue alternating legs for the desired number of repetitions."
   ],
-  "textSource": "exercisedb",
-  "maleVariant": "2799"
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
+  "maleVariant": "2799",
+  "textSource": "exercisedb"
 }

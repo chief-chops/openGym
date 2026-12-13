@@ -12,6 +12,7 @@
     "side delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A one-arm overhead press holding the kettlebell upside down, which demands wrist and shoulder control.",
   "instructions": [
     "Hold a kettlebell upside down by the handle at shoulder height.",
@@ -20,5 +21,25 @@
     "Lower it back to your shoulder with control.",
     "Finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "opengym"
 }

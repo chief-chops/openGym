@@ -11,6 +11,7 @@
     "rear delts"
   ],
   "category": "calisthenics",
+  "mergedInto": "0499",
   "description": "An inverted row with extra weight placed on your body for added back challenge.",
   "instructions": [
     "Set a bar at waist height and lie under it with extra weight on your torso.",
@@ -19,5 +20,27 @@
     "Pull your chest to the bar.",
     "Lower under control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

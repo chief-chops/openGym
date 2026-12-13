@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "From a plank, you hop your feet side to side. It challenges the core and gets your heart rate up.",
   "instructions": [
     "Start in a high plank with hands under your shoulders.",
@@ -19,5 +20,23 @@
     "Jump them back through the centre to the other side.",
     "Keep a steady rhythm for 20-30 seconds."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

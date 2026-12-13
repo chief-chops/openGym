@@ -10,6 +10,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A plank where your feet jump apart and together like a jumping jack. It trains the core and raises your heart rate.",
   "instructions": [
     "Start in a forearm or high plank with your body in a straight line.",
@@ -18,6 +19,24 @@
     "Keep your hips level and your abs tight throughout.",
     "Continue for the planned reps or time."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "femaleVariant": "4642",
   "textSource": "opengym"
 }

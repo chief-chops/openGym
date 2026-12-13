@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Pulling a heavy truck with a rope over a distance, building leg drive and grip.",
   "instructions": [
     "Stand facing away from the truck with the rope held across your body.",

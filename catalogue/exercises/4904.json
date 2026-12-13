@@ -9,6 +9,7 @@
     "feet"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "Quick small hops on the balls of your feet. It trains the calves and ankles and builds a springy stride.",
   "instructions": [
     "Stand tall with feet close together and knees slightly bent.",
@@ -18,5 +19,21 @@
     "Keep your hops small and rhythmic.",
     "Continue for 20-30 seconds."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

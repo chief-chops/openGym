@@ -1,6 +1,6 @@
 {
   "id": "10503",
-  "name": "cable reverse narrow grip lat pulldown",
+  "name": "cable supinated grip close grip pulldown",
   "bodyPart": "back",
   "equipment": "cable",
   "target": "lats",
@@ -19,5 +19,25 @@
     "Keep your elbows close to your sides.",
     "Return slowly until your arms are fully extended."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

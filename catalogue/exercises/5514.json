@@ -8,6 +8,7 @@
     "lower abs"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Crunch with legs raised and a rotation at the top that hits the abs and obliques.",
   "instructions": [
     "Lie on your back with knees bent and legs raised.",
@@ -16,6 +17,18 @@
     "Lower with control and repeat to the other side.",
     "Do not pull on your neck."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "femaleVariant": "0819",
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A straight-arm cable pulldown from the side, one arm at a time. It isolates the lats without bending the elbow much.",
   "instructions": [
     "Stand facing a high cable with one handle in your hand.",
@@ -18,5 +19,21 @@
     "Hold briefly.",
     "Let it rise slowly and switch sides after your set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats"
+    ],
+    "secondaries": [
+      "rear-delts",
+      "triceps",
+      "upper-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "rear-delts": 0.4,
+      "triceps": 0.3,
+      "upper-back": 0.3
+    }
+  },
   "textSource": "opengym"
 }

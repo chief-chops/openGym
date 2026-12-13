@@ -1,6 +1,6 @@
 {
   "id": "9870",
-  "name": "cable incline single arm y raise with back support",
+  "name": "cable incline single arm y-raise",
   "bodyPart": "shoulders",
   "equipment": "cable",
   "target": "rear delts",
@@ -18,5 +18,21 @@
     "Pause with your thumb up.",
     "Lower slowly, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts",
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "side-delts": 1,
+      "trapezius": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

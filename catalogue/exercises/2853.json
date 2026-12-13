@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "A roll up from lying with your hands behind your head, training the abs.",
   "instructions": [
     "Lie on your back with hands behind your head.",

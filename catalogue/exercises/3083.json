@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0294",
   "description": "A seated curl that keeps the body steady while the biceps do the work.",
   "instructions": [
     "Sit on a bench with a dumbbell in each hand.",
@@ -17,5 +18,19 @@
     "Squeeze at the top and keep elbows pinned.",
     "Lower slowly to full extension."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A standing fly motion without weights, squeezing the arms together. It teaches chest engagement and works as a warm-up.",
   "instructions": [
     "Stand with your feet hip-width apart and your arms out wide with slightly bent elbows.",
@@ -18,5 +19,17 @@
     "Squeeze your pecs hard for a second.",
     "Open your arms back out with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

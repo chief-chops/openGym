@@ -11,6 +11,7 @@
     "upper back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Squat paired with an explosive pull on the straps, linking legs and back in one move.",
   "instructions": [
     "Hold the straps with arms extended and sink into a squat.",
@@ -19,6 +20,32 @@
     "As you rise, pull the straps toward your chest.",
     "Lower your arms and sit back into the next squat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "femaleVariant": "1142",
   "textSource": "opengym"
 }

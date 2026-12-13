@@ -1,6 +1,6 @@
 {
   "id": "7586",
-  "name": "cable ipsilateral glute dominant step up",
+  "name": "cable ipsilateral glute dominant step-up",
   "bodyPart": "upper legs",
   "equipment": "cable",
   "target": "glutes",
@@ -19,5 +19,21 @@
     "Lower slowly.",
     "Finish all reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

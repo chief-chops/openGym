@@ -10,6 +10,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "mergedInto": "0334",
   "description": "A seated lateral raise lifting one dumbbell at a time. Sitting reduces body swing so the side delts do the work.",
   "instructions": [
     "Sit upright on a bench with a dumbbell in each hand at your sides.",
@@ -19,5 +20,23 @@
     "Keep your torso still and avoid shrugging.",
     "Alternate sides for your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

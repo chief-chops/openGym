@@ -1,6 +1,6 @@
 {
   "id": "2283",
-  "name": "lever neck left side flexion (plate loaded)",
+  "name": "plate loaded machine neck side flexion",
   "bodyPart": "neck",
   "equipment": "leverage machine",
   "machineKind": "other",
@@ -19,5 +19,14 @@
     "Return slowly to the centre.",
     "Repeat for the planned reps with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "trapezius"
+    ],
+    "secondaries": [],
+    "weights": {
+      "trapezius": 1
+    }
+  },
   "textSource": "opengym"
 }

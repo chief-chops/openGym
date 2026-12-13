@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "6424",
   "description": "Holding a kettlebell at your chest, you hinge at the hips to train hamstrings, glutes and your lower back.",
   "instructions": [
     "Stand with feet hip-width apart, holding a kettlebell at your chest.",
@@ -18,5 +19,23 @@
     "Lower until you feel your hamstrings stretch.",
     "Squeeze your glutes to return upright."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "adductors",
+      "abs"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "adductors": 0.4,
+      "abs": 0.3
+    }
+  },
   "textSource": "opengym"
 }

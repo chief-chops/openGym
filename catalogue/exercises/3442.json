@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "An explosive overhead throw with a medicine ball, working the upper body and trunk.",
   "instructions": [
     "Stand with feet shoulder-width apart holding the ball overhead.",

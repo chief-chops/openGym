@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A superman variation with the feet in suspension straps, lifting opposite arm and leg in turn. It trains the lower back and core.",
   "instructions": [
     "Place your feet in the suspension straps and get into a plank face down.",
@@ -19,5 +20,19 @@
     "Move slowly and avoid sagging your lower back.",
     "Alternate sides for the full set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lower-back"
+    ],
+    "secondaries": [
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lower-back": 1,
+      "gluteal": 0.6,
+      "hamstring": 0.6
+    }
+  },
   "textSource": "opengym"
 }

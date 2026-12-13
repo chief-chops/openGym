@@ -1,6 +1,6 @@
 {
   "id": "0023",
-  "name": "barbell alternate biceps curl",
+  "name": "barbell biceps curl",
   "bodyPart": "upper arms",
   "equipment": "barbell",
   "target": "biceps",
@@ -17,5 +17,19 @@
     "Inhale as you slowly begin to lower the barbells back to the starting position.",
     "Repeat for the desired number of repetitions, alternating arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

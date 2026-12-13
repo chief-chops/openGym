@@ -10,6 +10,7 @@
     "hip flexors"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A dynamic lunge warm-up drill (part 7 of 7) that opens the hips and prepares your legs.",
   "instructions": [
     "Stand tall with your feet hip-width apart and your core braced.",
@@ -19,5 +20,31 @@
     "Return to standing and repeat on the other side.",
     "Do 8-10 slow reps per side as part of a warm-up."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

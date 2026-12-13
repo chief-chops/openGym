@@ -10,6 +10,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A pullover with one dumbbell while your upper back rests on a stability ball. It stretches the chest and lats and asks your core to stay braced.",
   "instructions": [
     "Sit on an exercise ball with your feet flat on the ground and your knees bent at a 90-degree angle.",
@@ -18,5 +19,23 @@
     "Pause for a moment, then raise the dumbbell back to the starting position.",
     "Repeat for the desired number of repetitions, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "lats"
+    ],
+    "secondaries": [
+      "abs",
+      "triceps",
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "lats": 1,
+      "abs": 0.4,
+      "triceps": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

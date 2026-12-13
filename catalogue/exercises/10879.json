@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A second version of the overhead dumbbell crunch. It builds ab strength with a loaded reach.",
   "instructions": [
     "Lie on your back with knees bent and feet flat.",
@@ -17,6 +18,18 @@
     "Squeeze your abs at the top.",
     "Lower with control and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "femaleVariant": "10880",
   "textSource": "opengym"
 }

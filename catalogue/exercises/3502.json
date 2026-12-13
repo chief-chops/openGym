@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A dynamic warm-up swinging one leg forward and back. It loosens the hips and hamstrings.",
   "instructions": [
     "Stand tall beside a wall or support and hold it for balance.",

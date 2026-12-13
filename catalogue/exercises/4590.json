@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A rising punch with the left hand thrown to a partner's pad, using leg and hip drive.",
   "instructions": [
     "Face your partner, who holds a pad low in front of them.",

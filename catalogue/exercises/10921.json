@@ -9,6 +9,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "hidden": true,
   "description": "A seated band-resisted knee extension that you hold at the top. It builds quad endurance.",
   "instructions": [
     "Sit on a chair with a band anchored around one ankle behind you.",
@@ -17,5 +18,14 @@
     "Keep the thigh tight and your back upright.",
     "Lower slowly and switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "quadriceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "quadriceps": 1
+    }
+  },
   "textSource": "opengym"
 }

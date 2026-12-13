@@ -10,6 +10,7 @@
     "upper back"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A defensive boxing guard that covers your head and body from incoming punches.",
   "instructions": [
     "Stand in a boxing stance with feet staggered and knees slightly bent.",

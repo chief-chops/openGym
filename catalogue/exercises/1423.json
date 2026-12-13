@@ -1,6 +1,6 @@
 {
   "id": "1423",
-  "name": "reverse hyper on flat bench",
+  "name": "reverse hyperextension on flat bench",
   "bodyPart": "upper legs",
   "equipment": "body weight",
   "target": "glutes",
@@ -18,5 +18,19 @@
     "Slowly lower your legs back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "lower-back",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "lower-back": 0.8,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "exercisedb"
 }

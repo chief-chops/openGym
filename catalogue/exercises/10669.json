@@ -11,6 +11,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "1299",
   "description": "A seated press on an incline lever machine with a weight stack. It emphasises the upper chest.",
   "instructions": [
     "Adjust the seat so the handles are at upper-chest height.",
@@ -20,5 +21,21 @@
     "Return slowly to a stretch across your chest.",
     "Keep your back against the pad."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.5,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -11,6 +11,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A chin up with added load, building pulling strength in your lats and biceps.",
   "instructions": [
     "Attach the weight with a belt and grip the bar with palms facing you.",
@@ -19,5 +20,27 @@
     "Pause with your chin above the bar.",
     "Lower under control to full extension."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.6,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

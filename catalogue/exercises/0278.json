@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "mergedInto": "0279",
   "description": "A push-up with your feet on a stability ball, so your hands sit lower than your feet. It challenges the upper chest, shoulders and balance.",
   "instructions": [
     "Place your shins or feet on a stability ball and your hands on the floor under your shoulders.",
@@ -20,5 +21,23 @@
     "Brace your core to keep the ball steady.",
     "Keep your elbows at about 45 degrees."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

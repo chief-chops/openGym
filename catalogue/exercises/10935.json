@@ -10,6 +10,7 @@
     "triceps"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Using a stick to guide the arm out and back behind you. It improves shoulder range.",
   "instructions": [
     "Stand tall holding a stick behind your back.",

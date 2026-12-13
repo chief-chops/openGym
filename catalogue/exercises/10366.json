@@ -10,6 +10,7 @@
     "feet"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated move that pulls the toes toward the shins against a band to strengthen the front of the lower leg.",
   "instructions": [
     "Sit on the floor with your legs out and loop a band around your foot, anchored in front.",
@@ -18,5 +19,14 @@
     "Hold briefly, then slowly release.",
     "Do all reps on one foot, then switch."
   ],
+  "muscleMap": {
+    "primaries": [
+      "tibialis"
+    ],
+    "secondaries": [],
+    "weights": {
+      "tibialis": 1
+    }
+  },
   "textSource": "opengym"
 }

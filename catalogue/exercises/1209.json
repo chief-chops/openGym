@@ -11,6 +11,7 @@
     "side delts"
   ],
   "category": "strength",
+  "mergedInto": "0219",
   "description": "An overhead cable press where you rotate your torso as you push. It works the shoulders and the core together.",
   "instructions": [
     "Set a cable low and stand sideways, holding the handle at your shoulder.",
@@ -19,6 +20,26 @@
     "Lower the handle back to your shoulder with control.",
     "Finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "femaleVariant": "2542",
   "textSource": "opengym"
 }

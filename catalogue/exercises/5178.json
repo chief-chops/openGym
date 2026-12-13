@@ -1,6 +1,6 @@
 {
   "id": "5178",
-  "name": "lever single leg extension (plate loaded)",
+  "name": "plate loaded machine single leg leg extension",
   "bodyPart": "upper legs",
   "equipment": "leverage machine",
   "machineKind": "leg-extension",
@@ -17,5 +17,14 @@
     "Pause briefly and squeeze your quads.",
     "Lower slowly, finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "quadriceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "quadriceps": 1
+    }
+  },
   "textSource": "opengym"
 }

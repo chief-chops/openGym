@@ -1,6 +1,6 @@
 {
   "id": "3320",
-  "name": "dumbbell hammer grip incline bench two arm row",
+  "name": "dumbbell incline neutral grip bench row",
   "bodyPart": "back",
   "equipment": "dumbbell",
   "target": "upper back",
@@ -19,6 +19,28 @@
     "Squeeze your shoulder blades together at the top.",
     "Lower slowly to full arm extension and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "femaleVariant": "3901",
   "textSource": "opengym"
 }

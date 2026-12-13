@@ -8,6 +8,7 @@
     "rotator cuff"
   ],
   "category": "strength",
+  "mergedInto": "3684",
   "description": "A seated rotator cuff exercise using a light dumbbell. It strengthens the small muscles that stabilize the shoulder.",
   "instructions": [
     "Sit on a bench holding a light dumbbell.",
@@ -17,5 +18,17 @@
     "Lower slowly back to the start.",
     "Finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -1,6 +1,6 @@
 {
   "id": "3294",
-  "name": "archer push up",
+  "name": "archer push-up",
   "bodyPart": "chest",
   "equipment": "body weight",
   "target": "pectorals",
@@ -19,5 +19,23 @@
     "Repeat on the other side, extending the opposite arm out to the side.",
     "Continue alternating sides for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "exercisedb"
 }

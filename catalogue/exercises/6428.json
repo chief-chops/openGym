@@ -8,6 +8,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lying on your back with your knees bent, you reach side to side to tap your heels, working your obliques.",
   "instructions": [
     "Lie on your back with knees bent and feet flat.",
@@ -16,5 +17,16 @@
     "Switch and reach your left hand to your left heel.",
     "Keep your core tight and continue alternating."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

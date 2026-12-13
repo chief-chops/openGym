@@ -1,6 +1,6 @@
 {
   "id": "0585",
-  "name": "lever leg extension",
+  "name": "machine leg extension",
   "bodyPart": "upper legs",
   "equipment": "leverage machine",
   "machineKind": "leg-extension",
@@ -22,7 +22,10 @@
     "primaries": [
       "quadriceps"
     ],
-    "secondaries": []
+    "secondaries": [],
+    "weights": {
+      "quadriceps": 1
+    }
   },
   "femaleVariant": "2256",
   "textSource": "exercisedb"

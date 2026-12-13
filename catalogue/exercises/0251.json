@@ -1,6 +1,6 @@
 {
   "id": "0251",
-  "name": "chest dip",
+  "name": "dip",
   "bodyPart": "chest",
   "equipment": "body weight",
   "target": "pectorals",
@@ -16,6 +16,24 @@
     "Push yourself back up to the starting position by straightening your arms.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "triceps"
+    ],
+    "secondaries": [
+      "front-delts",
+      "abs",
+      "upper-back"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 1,
+      "front-delts": 0.5,
+      "abs": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "femaleVariant": "3599",
   "textSource": "exercisedb"
 }

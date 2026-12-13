@@ -11,6 +11,7 @@
     "forearms"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Pull-up with palms facing each other at shoulder width, a joint-friendly grip that builds the lats and arms.",
   "instructions": [
     "Grab neutral-grip handles about shoulder width apart and hang with arms straight.",
@@ -19,5 +20,27 @@
     "Lower yourself slowly to a full hang.",
     "Avoid swinging or kicking."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

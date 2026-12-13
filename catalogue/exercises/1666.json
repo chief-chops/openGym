@@ -11,6 +11,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "1671",
   "description": "A one-arm hammer curl lying chest down on a bench. It trains the brachialis and biceps.",
   "instructions": [
     "Lie face down on a flat bench with a dumbbell in one hand, palm facing your body and arm fully extended.",
@@ -18,5 +19,19 @@
     "Pause for a moment at the top, then slowly lower the dumbbell back to the starting position.",
     "Repeat for the desired number of repetitions, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

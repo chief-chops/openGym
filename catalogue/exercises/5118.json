@@ -8,6 +8,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0243",
   "description": "Rotate your torso against a cable. It strengthens the obliques and builds control of your trunk rotation.",
   "instructions": [
     "Set a cable at chest height and stand sideways to it.",
@@ -16,5 +17,19 @@
     "Keep your hips facing forward.",
     "Return slowly, then switch sides after your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

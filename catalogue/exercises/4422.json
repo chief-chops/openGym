@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "0038",
   "description": "A curl where the bar drags up your torso with elbows pulled back. It keeps tension on the biceps and reduces shoulder help.",
   "instructions": [
     "Stand holding an ez bar with an underhand grip at your thighs.",
@@ -18,5 +19,19 @@
     "Let the bar slide up your torso to chest height.",
     "Lower slowly under control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

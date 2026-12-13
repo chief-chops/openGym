@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "3668",
   "description": "A floor press with the dumbbells pressed together. The squeeze keeps your chest working throughout the lift.",
   "instructions": [
     "Lie on the floor with a dumbbell in each hand, pressed together above your chest.",
@@ -18,5 +19,21 @@
     "Keep your wrists straight and elbows tucked.",
     "Lower slowly each rep."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

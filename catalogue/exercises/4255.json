@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "mergedInto": "1060",
   "description": "A hip bridge with your legs straight and heels on the floor. It shifts more work to the hamstrings and glutes.",
   "instructions": [
     "Lie on your back with your legs straight and heels on the floor.",
@@ -19,5 +20,21 @@
     "Squeeze your glutes at the top.",
     "Lower slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

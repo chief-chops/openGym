@@ -8,6 +8,7 @@
     "soleus"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A self-massage for the calves using a barbell to roll over tight spots.",
   "instructions": [
     "Sit on the floor with one calf resting on a barbell.",

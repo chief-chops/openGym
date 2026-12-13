@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "From a side-facing plank position with the straps, you twist to hit the obliques.",
   "instructions": [
     "Place your feet in the straps and set a high plank.",
@@ -18,5 +19,19 @@
     "Twist to the other side.",
     "Keep your shoulders square."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

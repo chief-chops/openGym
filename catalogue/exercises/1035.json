@@ -1,6 +1,6 @@
 {
   "id": "1035",
-  "name": "lever side hip adduction",
+  "name": "machine side hip adduction",
   "bodyPart": "upper legs",
   "equipment": "leverage machine",
   "machineKind": "hip-abduction",
@@ -18,5 +18,23 @@
     "Return slowly to the start.",
     "Keep your hips level and avoid leaning. Finish the reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "adductors"
+    ],
+    "secondaries": [
+      "quadriceps",
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "adductors": 1,
+      "quadriceps": 0.3,
+      "gluteal": 0.2,
+      "hamstring": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

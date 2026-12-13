@@ -14,6 +14,7 @@
   "needs": [
     "pull-up bar"
   ],
+  "hidden": true,
   "description": "A pullover-style move hanging under a bar, with the legs helping a bit. It builds the lats and shoulder strength.",
   "instructions": [
     "Set a sturdy bar at hip height or lower and hang beneath it with an overhand grip.",
@@ -23,5 +24,23 @@
     "Reverse slowly back to the start.",
     "Use your legs only as needed."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "lats"
+    ],
+    "secondaries": [
+      "abs",
+      "triceps",
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "lats": 1,
+      "abs": 0.4,
+      "triceps": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

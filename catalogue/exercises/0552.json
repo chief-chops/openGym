@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "olympic",
+  "hidden": true,
   "description": "You pull a kettlebell from between your thighs up to the rack position with both hands. Trains hip power, back and shoulders.",
   "instructions": [
     "Stand with your feet shoulder-width apart, holding a kettlebell in front of your thighs with both hands, palms facing towards you.",
@@ -20,19 +21,35 @@
   "muscleMap": {
     "bodyPart": "full body",
     "primaries": [
-      "quadriceps",
       "gluteal",
       "hamstring",
-      "trapezius"
+      "quadriceps"
     ],
     "secondaries": [
-      "calves",
-      "forearm",
-      "front-delts",
+      "trapezius",
       "lower-back",
       "abs",
+      "adductors",
+      "front-delts",
+      "upper-back",
+      "calves",
+      "forearm",
       "obliques"
-    ]
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "quadriceps": 1,
+      "trapezius": 0.7,
+      "lower-back": 0.6,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "front-delts": 0.4,
+      "upper-back": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "obliques": 0.2
+    }
   },
   "textSource": "exercisedb"
 }

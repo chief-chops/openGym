@@ -12,6 +12,7 @@
     "calves"
   ],
   "category": "strength",
+  "mergedInto": "0740",
   "description": "A 45 degree sled leg press with a wide foot position that brings in the inner thighs and glutes.",
   "instructions": [
     "Sit in the sled with your back flat on the pad and feet wide on the platform, toes slightly out.",
@@ -22,20 +23,26 @@
   ],
   "muscleMap": {
     "primaries": [
-      "quadriceps",
+      "adductors",
       "gluteal",
-      "adductors"
+      "quadriceps"
     ],
     "secondaries": [
       "hamstring",
-      "calves"
+      "lower-back",
+      "calves",
+      "obliques",
+      "abs"
     ],
     "weights": {
-      "quadriceps": 1,
-      "gluteal": 1,
       "adductors": 1,
-      "hamstring": 0.4,
-      "calves": 0
+      "gluteal": 1,
+      "quadriceps": 1,
+      "hamstring": 0.5,
+      "lower-back": 0.4,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "abs": 0.1
     }
   },
   "textSource": "opengym"

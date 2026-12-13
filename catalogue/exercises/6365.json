@@ -9,6 +9,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "mergedInto": "0104",
   "description": "A wrist curl with the EZ bar held behind your back, training your forearms and grip.",
   "instructions": [
     "Stand holding an EZ bar behind your back with an underhand grip.",
@@ -17,5 +18,14 @@
     "Squeeze at the top.",
     "Lower with control and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

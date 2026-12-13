@@ -1,6 +1,6 @@
 {
   "id": "9863",
-  "name": "cable side lying floor single leg kickback",
+  "name": "cable side lying single leg glute kickback",
   "bodyPart": "upper legs",
   "equipment": "cable",
   "target": "glutes",
@@ -18,5 +18,23 @@
     "Return slowly.",
     "Do your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

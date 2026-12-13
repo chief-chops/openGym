@@ -12,6 +12,7 @@
     "forearms"
   ],
   "category": "calisthenics",
+  "mergedInto": "0652",
   "description": "A pull-up where a band under your foot or knee takes some of your weight, so you can build up to full reps.",
   "instructions": [
     "Loop a band over the pull-up bar and place a foot or knee in it.",
@@ -21,6 +22,28 @@
     "Lower slowly until your arms are straight again.",
     "Use a thinner band as you get stronger."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "femaleVariant": "3844",
   "textSource": "opengym"
 }

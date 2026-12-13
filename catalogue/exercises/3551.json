@@ -11,6 +11,7 @@
     "adductors"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "A lateral shuttle run at speed to raise the heart rate.",
   "instructions": [
     "Stand with knees bent in an athletic stance.",

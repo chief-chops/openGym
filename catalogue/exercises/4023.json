@@ -11,6 +11,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A forearm or high plank where you reach a foot out to tap the floor. It trains core stability and hip control.",
   "instructions": [
     "Start in a front plank with your body in a straight line from head to heels.",
@@ -19,5 +20,23 @@
     "Bring the foot back to the start.",
     "Repeat on the other leg and keep alternating."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

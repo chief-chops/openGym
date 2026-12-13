@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A hip hinge with one foot staggered slightly behind. It biases one leg to train the hamstrings and glutes and builds balance.",
   "instructions": [
     "Stand with one foot flat and the other slightly behind, toe resting on the floor.",
@@ -18,5 +19,23 @@
     "Go down until you feel a stretch in the hamstring of the front leg.",
     "Return to standing and switch legs after your set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "adductors",
+      "abs"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "adductors": 0.4,
+      "abs": 0.3
+    }
+  },
   "textSource": "opengym"
 }

@@ -1,6 +1,6 @@
 {
   "id": "1162",
-  "name": "barbell standing military press",
+  "name": "barbell shoulder press",
   "bodyPart": "shoulders",
   "equipment": "barbell",
   "target": "front delts",
@@ -19,5 +19,25 @@
     "Lock out overhead with the bar over your mid-foot.",
     "Lower the bar back to your collarbone with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "opengym"
 }
