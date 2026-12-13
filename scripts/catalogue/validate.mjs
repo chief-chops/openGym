@@ -34,7 +34,7 @@ export const NEEDS = list('bench, pull-up bar')
 export const MACHINE_EQUIPMENT = list('leverage machine, sled machine, smith machine, assisted')
 export const MACHINE_KINDS = list('leg-press, hack-squat, squat-machine, belt-squat, leg-extension, leg-curl, calf-raise, hip-thrust, hip-abduction, glute-machine, chest-press, pec-deck, shoulder-press, lateral-raise, triceps-machine, lat-pulldown, seated-row, t-bar-row, biceps-curl, back-extension, smith, assisted-pullup, ab-machine, push-sled, cardio, pilates, other, none')
 export const LANGS = list('ar, bn, cs, da, de, es, fa, fr, hi, hu, it, ko, pl, pt, pt-BR, ru, sv, th, tr, uk, zh, zh-TW')
-const KEYS = ['id', 'name', 'bodyPart', 'equipment', 'machineKind', 'target', 'secondaryMuscles', 'category', 'hold', 'track', 'needs', 'description', 'instructions', 'muscleMap', 'femaleVariant', 'maleVariant', 'variantOf', 'textSource']
+const KEYS = ['id', 'name', 'bodyPart', 'equipment', 'machineKind', 'target', 'secondaryMuscles', 'category', 'hold', 'track', 'needs', 'hidden', 'mergedInto', 'description', 'instructions', 'muscleMap', 'femaleVariant', 'maleVariant', 'variantOf', 'textSource']
 const I18N_KEYS = ['name', 'description', 'instructions']
 
 export function validateCatalogue(dir) {
@@ -69,6 +69,11 @@ export function validateCatalogue(dir) {
     if (e.track != null && e.hold) say(file, '"track" and "hold" do not go together: a hold is logged by time')
     if (e.needs != null && (!Array.isArray(e.needs) || !e.needs.length || e.needs.some(x => !NEEDS.includes(x)) || new Set(e.needs).size !== e.needs.length))
       say(file, `"needs" is a list of: ${NEEDS.join(', ')} (kit the name does not mention), or left out`)
+    // An id is never deleted (workouts store it), so an exercise this catalogue no longer offers is
+    // kept and marked: "hidden" leaves it out of the lists, "mergedInto" also sends a search for
+    // its name to the exercise that replaces it.
+    if (e.hidden != null && e.hidden !== true) say(file, '"hidden" is true (left out of the lists) or left out')
+    if (e.mergedInto != null && (typeof e.mergedInto !== 'string' || e.hidden)) say(file, '"mergedInto" is the id of the exercise that replaces this one, and never together with "hidden"')
     if (typeof e.description !== 'string') say(file, '"description" must be text (may be empty)')
     if (!Array.isArray(e.instructions) || e.instructions.some(s => !isText(s))) say(file, '"instructions" must be a list of steps (text)')
     if (e.textSource !== 'exercisedb') {
@@ -94,10 +99,15 @@ export function validateCatalogue(dir) {
     if (e.femaleVariant && fem?.variantOf !== e.id && fem?.maleVariant !== e.id) say(file, `"femaleVariant" ${e.femaleVariant} must be an entry with "variantOf": "${e.id}" or "maleVariant": "${e.id}"`)
     if (e.maleVariant && ids.get(e.maleVariant)?.femaleVariant !== e.id) say(file, `"maleVariant" ${e.maleVariant} must name this entry as its "femaleVariant"`)
     if (e.variantOf && ids.get(e.variantOf)?.femaleVariant !== e.id) say(file, `"variantOf" ${e.variantOf} must name this entry as its "femaleVariant"`)
+    if (e.mergedInto) {
+      const to = ids.get(e.mergedInto)
+      if (!to || to.variantOf || to.hidden || to.mergedInto || to.id === e.id) say(file, `"mergedInto" ${e.mergedInto} must be an exercise that is itself shown (not hidden, merged or a drawing)`)
+    }
   }
   const seen = new Map()
   for (const e of exercises) {
-    if (e.variantOf || typeof e.name !== 'string') continue
+    // A hidden or merged entry keeps its old name: two of them may share one with a shown exercise.
+    if (e.variantOf || e.hidden || e.mergedInto || typeof e.name !== 'string') continue
     if (seen.has(e.name) && e.textSource !== 'exercisedb') say(`catalogue/exercises/${e.id}.json`, `name "${e.name}" is already used by ${seen.get(e.name)}`)
     else seen.set(e.name, e.id)
   }

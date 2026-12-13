@@ -23,7 +23,7 @@ const SKIP = /stretch|form check|scapular|\bhold\b|\bassist(ed)?\b|\bbench\b|\bf
 const PATTERNS = [
   [/\b(pull[- ]?ups?|chin[- ]?ups?|muscle[- ]?ups?)\b/i, 1],
   [/\bdips?\b/i, 1],
-  [/push[- ]?ups?.*\bknees?\b|\bknees?\b.*push[- ]?ups?/i, 0.49],
+  [/push[- ]?ups?.*\b(?:knees?|kneeling)\b|\b(?:knees?|kneeling)\b.*push[- ]?ups?/i, 0.49],
   [/\bincline\b.*push[- ]?ups?/i, 0.41],
   [/\bdecline\b.*push[- ]?ups?/i, 0.74],
   [/push[- ]?ups?/i, 0.64],
