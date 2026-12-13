@@ -120,7 +120,7 @@ describe('parseHevyWorkouts', () => {
     expect(elliptical).toBeTruthy()
     expect(elliptical.sets[0]).toMatchObject({ min: 3, done: true })
 
-    const pulldown = entries.find(e => e.id === '6392')
+    const pulldown = entries.find(e => e.id === '0198')
     expect(pulldown).toBeTruthy()
     expect(pulldown.sets[0]).toMatchObject({ w: 25, r: 15, phase: 'warmup' })
     expect(pulldown.sets[1]).toMatchObject({ w: 52, r: 15, rpe: 8 })
@@ -146,7 +146,7 @@ describe('parseHevyWorkouts', () => {
 
   it('converts kg weights into a lb profile', () => {
     const parsed = parseHevyWorkouts([WORKOUT], TEMPLATES, { unit: 'lb' })
-    const pulldown = parsed.workouts[0].entries.find(e => e.id === '6392')
+    const pulldown = parsed.workouts[0].entries.find(e => e.id === '0198')
     expect(pulldown.sets.find(s => s.r === 15 && !s.phase).w).toBeCloseTo(114.6, 0)
     expect(parsed.converted).toBe(true)
   })
@@ -287,7 +287,7 @@ describe('parseHevyRoutines', () => {
     const [cardio, pull, row] = parsed.routines[0].ex
     expect(cardio.id).toBe('2141')
     expect(cardio).toMatchObject({ sets: 1, min: 3 })
-    expect(pull.id).toBe('6392')
+    expect(pull.id).toBe('0198')
     expect(pull).toMatchObject({ sets: 3, reps: 15, weight: 52, warmupSets: 1 })
     expect(row.id).toBe('0327')
     expect(pull.sg).toBeTruthy()

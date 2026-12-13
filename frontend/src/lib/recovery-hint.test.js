@@ -4,7 +4,7 @@ import { recoveryHint, lastWorked, HINT_NEGLECT_DAYS, hintText, hintDay } from '
 import { fatigueOf } from './recovery.js'
 import { activityStimuli } from './activities.js'
 
-const SQUAT = '0043', BENCH = '0025', ROW = '0027', RDL = '0085', OHP = '0091'
+const SQUAT = '0043', BENCH = '0025', ROW = '0861', RDL = '0085', OHP = '0091'
 // Wednesday 28 Oct 2026, 09:00.
 const TODAY = '2026-10-28'
 const NOW = new Date(2026, 9, 28, 9).getTime()

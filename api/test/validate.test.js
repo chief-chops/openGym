@@ -238,7 +238,7 @@ test('an added routine with a null or junk entry goes back for repair instead of
 test('adding an exercise requires a real library id', () => {
   const ok = review([change({ type: 'add-exercise', target: { routineId: 'r1' }, after: { id: '0009', sets: 3, reps: 12 } })]);
   assert.equal(ok.ok, true);
-  assert.equal(ok.proposal.changes[0].after.name, 'assisted chest dip (kneeling)');
+  assert.equal(ok.proposal.changes[0].after.name, 'assisted kneeling dip');
   assert.equal(review([change({ type: 'add-exercise', target: { routineId: 'r1' }, after: { id: 'made-up' } })]).ok, false);
 });
 
@@ -668,7 +668,7 @@ test('a numeric after.id is read as the padded catalogue id it means', () => {
   const r = review([change({ type: 'add-exercise', target: { routineId: 'r1' }, after: { id: 9, sets: 3, reps: 10 } })]);
   assert.equal(r.ok, true, (r.errors || []).join(' | '));
   assert.equal(r.proposal.changes[0].after.id, '0009');
-  assert.equal(r.proposal.changes[0].after.name, 'assisted chest dip (kneeling)');
+  assert.equal(r.proposal.changes[0].after.name, 'assisted kneeling dip');
 });
 
 test('an unpadded string after.id is read as the padded catalogue id it means', () => {

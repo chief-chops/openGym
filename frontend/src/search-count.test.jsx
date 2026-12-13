@@ -11,7 +11,7 @@ import { useUI } from './store/useUI.js'
 import { exercisePicker } from './sheets.jsx'
 import Library from './views/Library.jsx'
 import { registerExerciseAliases } from './lib/exercise-aliases.js'
-import { EXDB, searchExercises } from './lib/exercises.js'
+import { SHOWN_CATALOGUE, searchExercises } from './lib/exercises.js'
 
 globalThis.IS_REACT_ACT_ENVIRONMENT = true
 const mounted = []
@@ -46,7 +46,7 @@ beforeEach(() => {
 afterEach(() => { act(() => { mounted.splice(0).forEach(root => root.unmount()) }) })
 
 // The screens run the same search over the same catalogue, so the expected numbers come from it.
-const matches = q => searchExercises(EXDB, q).length
+const matches = q => searchExercises(SHOWN_CATALOGUE, q).length
 
 describe('exercise search result count', () => {
   for (const [where, open] of [
@@ -64,7 +64,7 @@ describe('exercise search result count', () => {
       for (const query of ['Zentara lift', 'ZENTARA LIFT', 'zentara', 'lift zentara', 'zentara barbell']) {
         act(() => type(input, query))
         expect(count(host).textContent).toBe('1')
-        expect(host.textContent.toLowerCase()).toContain('barbell standing military press')
+        expect(host.textContent.toLowerCase()).toContain('barbell shoulder press')
       }
       act(() => type(input, 'Harbour lift'))
       expect(count(host).textContent).toBe('1')
@@ -80,7 +80,7 @@ describe('exercise search result count', () => {
       expect(count(host).textContent).toBe('1')
       update(s => { s.exAliases['1162'] = [] })
       expect(count(host).textContent).toBe('0')
-      act(() => type(input, 'barbell standing military press'))
+      act(() => type(input, 'barbell shoulder press'))
       expect(Number(count(host).textContent)).toBeGreaterThan(0)
     })
 
@@ -107,9 +107,9 @@ describe('exercise search result count', () => {
     it(`${where}: counts a body-part filter too, and reads "1 exercise" for one`, () => {
       const host = open()
       act(() => chip(host, 'neck').click())
-      const neck = EXDB.filter(e => e.bp === 'neck').length
+      const neck = SHOWN_CATALOGUE.filter(e => e.bp === 'neck').length
       expect(Number(count(host).textContent)).toBe(neck)
-      const one = EXDB.find(e => searchExercises(EXDB, e.n).length === 1)
+      const one = SHOWN_CATALOGUE.find(e => searchExercises(SHOWN_CATALOGUE, e.n).length === 1)
       act(() => allParts(host).click())
       act(() => type(host.querySelector('.search input'), one.n))
       expect(count(host).textContent).toBe('1')

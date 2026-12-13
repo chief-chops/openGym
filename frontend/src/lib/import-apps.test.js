@@ -35,7 +35,7 @@ describe('Liftosaur CSV', () => {
     expect(p.workouts).toHaveLength(2)
     const [a, b] = p.workouts
     expect(a.name).toBe('GZCLP · Day 1')
-    const squat = entry(a, '0043')
+    const squat = entry(a, '3593')
     expect(squat.sets).toHaveLength(2)
     expect(squat.sets[0].phase).toBe('warmup')
     expect(squat.sets[1]).toMatchObject({ w: 100, r: 5, rpe: 8 })
@@ -173,7 +173,7 @@ describe('Liftosaur JSON', () => {
     const r = p.routines
     expect(r.routines.map(x => x.name)).toEqual(['Basic · Workout A', 'Basic · Workout B'])
     const [a, b] = r.routines
-    const squat = a.ex.find(e => e.id === '0043')
+    const squat = a.ex.find(e => e.id === '3593')
     expect(squat).toMatchObject({ sets: 3, reps: 5, weight: 60, mode: 'reps', note: 'progress: lp(2.5kg)' })
     const db = a.ex.find(e => e.id === '0289')
     expect(db).toMatchObject({ sets: 3, reps: 8, weight: 20, warmupSets: 0, note: '3x8-12' })
@@ -184,9 +184,9 @@ describe('Liftosaur JSON', () => {
     expect(dl).toMatchObject({ sets: 3, pyramid: [5, 3, 1], weight: 0 })
     expect(dl.note).toBe('1x5, 1x3, 1x1 / progress: custom() {…}')
     expect(r.skippedLines).toBe(2)          // the line that is not Liftoscript, the program without a planner
-    expect(b.ex[0]).toMatchObject({ id: '0091', sets: 5, reps: 5, weight: 45.36 })
+    expect(b.ex[0]).toMatchObject({ id: '1162', sets: 5, reps: 5, weight: 45.36 })
     // A profile in lb gets the numbers in lb.
-    const lb = parseImportFile(LIFTOSAUR_JSON, { unit: 'lb' }).routines.routines[0].ex.find(e => e.id === '0043')
+    const lb = parseImportFile(LIFTOSAUR_JSON, { unit: 'lb' }).routines.routines[0].ex.find(e => e.id === '3593')
     expect(lb.weight).toBeCloseTo(132.28, 2)
   })
 
@@ -205,8 +205,8 @@ describe('Liftosaur JSON', () => {
   })
 
   it('reads one day of Liftoscript on its own', () => {
-    const day = liftoscriptDay('main: Squat[1-4] / 4x5, 1x5+ / 100kg', { unit: 'kg', resolve: () => '0043' })
-    expect(day.ex[0]).toMatchObject({ id: '0043', sets: 5, reps: 5, weight: 100, note: '4x5, 1x5+' })
+    const day = liftoscriptDay('main: Squat[1-4] / 4x5, 1x5+ / 100kg', { unit: 'kg', resolve: () => '3593' })
+    expect(day.ex[0]).toMatchObject({ id: '3593', sets: 5, reps: 5, weight: 100, note: '4x5, 1x5+' })
   })
 })
 
@@ -271,7 +271,7 @@ describe('StrongLifts 5×5 CSV', () => {
     expect(a).toMatchObject({ d: '2026-02-03', name: 'Workout A' })
     expect(hhmm(a.start)).toBe('06:10')
     expect(hhmm(a.end)).toBe('06:40')
-    expect(entry(a, '0043').sets).toHaveLength(2)
+    expect(entry(a, '3593').sets).toHaveLength(2)
     expect(entry(a, '0025').note).toBe('grip')
     expect(b.d).toBe('2026-02-03')
     expect(hhmm(b.start)).toBe('23:50')
@@ -282,7 +282,7 @@ describe('StrongLifts 5×5 CSV', () => {
     const lb = STRONGLIFTS.replace(/Set (\d) \(KG\)/g, 'Set $1 (LB)')
     const p = parseImportFile(lb, { unit: 'kg' })
     expect(p.fileUnit).toBe('lb')
-    expect(entry(p.workouts[0], '0043').sets[0].w).toBeCloseTo(27.22, 2)
+    expect(entry(p.workouts[0], '3593').sets[0].w).toBeCloseTo(27.22, 2)
   })
 
   it('fails clearly without set columns', () => {

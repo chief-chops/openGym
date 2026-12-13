@@ -67,12 +67,12 @@ describe('exercise picker type filter', () => {
   it('keeps the type across a muscle group that has none of it, and picks it back up', () => {
     exercisePicker(vi.fn())
     const host = renderTop()
-    act(() => chipByText(host, 'yoga').click())
-    // Lower arms have no yoga: the row drops the choice for this view instead of listing nothing.
+    act(() => chipByText(host, 'calisthenics').click())
+    // Lower arms have no calisthenics: the row drops the choice for this view instead of listing nothing.
     act(() => chipByText(host, 'lower arms').click())
-    expect(chipByText(host, 'yoga')).toBeFalsy()
+    expect(chipByText(host, 'calisthenics')).toBeFalsy()
     expect(listed(host).length).toBeGreaterThan(0)
     act(() => chipByText(host, 'back').click())
-    expect(isOn(chipByText(host, 'yoga'))).toBe(true)
+    expect(isOn(chipByText(host, 'calisthenics'))).toBe(true)
   })
 })

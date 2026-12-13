@@ -44,8 +44,9 @@
         "step": 2.5,
         "muscles": {
           "chest": 1,
+          "triceps": 0.6,
           "front-delts": 0.4,
-          "triceps": 0.4
+          "abs": 0.2
         }
       },
       {
@@ -74,18 +75,16 @@
         "step": 2.5,
         "muscles": {
           "abs": 1,
-          "hip-flexors": 0.4,
-          "lower-back": 0.4
+          "hip-flexors": 1
         }
       }
     ],
     "muscleNames": {
       "chest": "Chest",
-      "front-delts": "Front delts",
       "triceps": "Triceps",
+      "front-delts": "Front delts",
       "abs": "Abs",
-      "hip-flexors": "Hip flexors",
-      "lower-back": "Lower back"
+      "hip-flexors": "Hip flexors"
     },
     "healthType": "strength_training",
     "activeAt": 1761742950000

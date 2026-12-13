@@ -12,8 +12,8 @@ const { gymMachines, machineAllows, LIBRARY, swapSlice } = await import('../coac
 const { handleFor } = await import('../coach/handle.js');
 
 const byName = n => LIBRARY.find(e => e.n === n);
-const LEG_EXT = byName('lever leg extension').id;
-const LEG_PRESS = byName('sled 45° leg press').id;
+const LEG_EXT = byName('machine leg extension').id;
+const LEG_PRESS = byName('sled 45 degree leg press').id;
 const mkOf = id => LIBRARY.find(e => e.id === id)?.mk;
 const gymState = (machines, on = true) => ({
   equipFilterOn: on, activeEquipId: 'g',

@@ -35,7 +35,7 @@ describe('the catalogue names the head', () => {
     expect(Object.keys(musclesOf(raise))).toContain('side-delts')
     const face = EXDB.find(e => /face pull/.test(e.n) && e.tg)
     expect(musclesOf(face)['rear-delts']).toBe(1)
-    const press = EXDB.find(e => /^barbell (standing )?(overhead|military) press$/.test(e.n) && e.tg)
+    const press = EXDB.find(e => /^barbell shoulder press$/.test(e.n) && e.tg)
     const m = musclesOf(press)
     expect(m['front-delts']).toBe(1)
     expect(m['side-delts']).toBeGreaterThan(0)
@@ -44,7 +44,8 @@ describe('the catalogue names the head', () => {
   it('a pull-up trains the lats, a row the lats and the upper back, a bench press the front delts', () => {
     const pull = EXIDX['0652']
     expect(musclesOf(pull).lats).toBe(1)
-    expect(musclesOf(pull)['upper-back'] || 0).toBe(0)
+    // This fork's pull-up profile counts the upper back as a primary too.
+    expect(musclesOf(pull)['upper-back']).toBe(1)
     const row = EXIDX['0027']
     expect(musclesOf(row).lats).toBeGreaterThan(0)
     expect(musclesOf(row)['upper-back']).toBeGreaterThan(0)

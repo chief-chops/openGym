@@ -30,7 +30,7 @@ it('a named lift is unchanged: "bench press" still starts with the barbell bench
 it('a bare word that means one exercise opens on it: plank, crunch, row', () => {
   expect(top('plank', 1)[0].id).toBe('0463')
   expect(top('planks', 1)[0].id).toBe('0463')
-  expect(top('crunch', 1)[0].id).toBe('0274')
+  expect(top('crunch', 1)[0].id).toBe('0832')
   expect(top('row', 1)[0].id).toBe('0027')
   // A more precise search still gets what it says.
   expect(top('side plank', 1)[0].id).toBe('0715')

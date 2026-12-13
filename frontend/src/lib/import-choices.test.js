@@ -3,7 +3,7 @@ import { parseWorkoutCSV, mergeImport, matchExercise } from './import-csv.js'
 import { parseImportFile } from './import-apps.js'
 import { parseHevyWorkouts, parseHevyRoutines, parseHevyAccount } from './import-hevy.js'
 import { aliasMatches, choiceOpts, combineNames, nameKey, pickFor, rememberPicks } from './import-choices.js'
-import { EXIDX } from './exercises.js'
+import { EXIDX, canonicalExId } from './exercises.js'
 
 // #931 (check each exercise's match before importing, remember the pick) and #849 (choose what
 // comes along: exercises, dates, notes, effort). Every parser reads the same options.
@@ -16,7 +16,8 @@ const CSV = [HEAD,
   '2026-01-16 10:00:00,Legs,Squat (Barbell),1,100,5,0,,,',
 ].join('\n')
 const bench = matchExercise('Bench Press (Barbell)')
-const squat = matchExercise('Squat (Barbell)')
+// The raw match is a squat this catalogue merged into the barbell squat, where an import now lands.
+const squat = canonicalExId(matchExercise('Squat (Barbell)'))
 const S0 = () => ({ unit: 'kg', workouts: [], customEx: [], exWeights: {}, exAliases: {} })
 
 describe('the names a parse reports', () => {

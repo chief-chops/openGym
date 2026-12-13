@@ -6,6 +6,7 @@ import { useStore } from './store/useStore.js'
 import { useUI } from './store/useUI.js'
 import { importFromApp } from './sheets.jsx'
 import { matchExercise } from './lib/import-csv.js'
+import { canonicalExId } from './lib/exercises.js'
 
 // The summary's "Check and choose" (#931, #849): untick an exercise, keep a name as your own, and
 // Import writes only that, remembering the pick.
@@ -49,7 +50,7 @@ describe('the import summary’s choices', () => {
     act(() => btn('Import').click())
     const S = useStore.getState().S
     expect(S.customEx).toEqual([])
-    expect(S.workouts.flatMap(w => w.entries.map(e => e.id))).toEqual([matchExercise('Bench Press (Barbell)'), matchExercise('Squat (Barbell)')])
+    expect(S.workouts.flatMap(w => w.entries.map(e => e.id))).toEqual([matchExercise('Bench Press (Barbell)'), matchExercise('Squat (Barbell)')].map(canonicalExId))
   })
 
   it('keeps a matched name as your own, from the menu', async () => {

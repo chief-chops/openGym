@@ -133,7 +133,7 @@ it('shows a labelled suggestions section for Dead Hang Stretch with a gym profil
   const host = renderTop()
   const section = host.querySelector('section[aria-label="Suggested substitutes"]')
   expect(section).not.toBeNull()
-  expect(section.textContent).toContain('Same muscle and exercise type. The movement may differ.')
+  expect(section.textContent).toContain('Same muscle, different exercise type. Check suitability.')
   expect(section.querySelectorAll('.item')).toHaveLength(3)
   expect(section.textContent).not.toContain('dead hang stretch')
   // the list under the suggestions is the same-muscle one the swap opened on (#473)
@@ -174,7 +174,7 @@ describe('gym selection in a swap', () => {
     // switch and everything else are exactly as they were.
     expect(useStore.getState().S).toEqual(baseline)
     chooseGym(host, 'All equipment')
-    expect(suggestedNames(host)).toContain('band bench press')
+    expect(suggestedNames(host)).toContain('cable bench press')
     expect(useStore.getState().S).toEqual(baseline)
   })
   it('opens the next swap on the gym from Settings again', () => {
