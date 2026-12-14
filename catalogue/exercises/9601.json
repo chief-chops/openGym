@@ -10,7 +10,6 @@
     "calves"
   ],
   "category": "calisthenics",
-  "hidden": true,
   "description": "A step-down drill that builds knee and hip control. It strengthens the quads and glutes.",
   "instructions": [
     "Stand on a low step on one leg.",
@@ -20,5 +19,21 @@
     "Push through the standing leg to rise.",
     "Do your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

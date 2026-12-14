@@ -52820,6 +52820,22 @@
    "front-delts": 0.2
   }
  },
+ "9601": {
+  "primaries": [
+   "gluteal",
+   "quadriceps"
+  ],
+  "secondaries": [
+   "obliques",
+   "calves"
+  ],
+  "muscleWeights": {
+   "gluteal": 1,
+   "quadriceps": 1,
+   "obliques": 0.4,
+   "calves": 0.2
+  }
+ },
  "9606": {
   "primaries": [
    "gluteal",
