@@ -11,6 +11,7 @@
     "triceps"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "You do a push-up, then rotate into a side plank. Works the chest, arms, shoulders and obliques.",
   "instructions": [
     "Start in a push-up position with your hands shoulder-width apart and your body in a straight line.",
@@ -21,6 +22,24 @@
     "Repeat the push-up and side plank on the opposite side.",
     "Continue alternating sides for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "obliques"
+    ],
+    "secondaries": [
+      "abs",
+      "gluteal",
+      "lower-back",
+      "front-delts"
+    ],
+    "weights": {
+      "obliques": 1,
+      "abs": 0.6,
+      "gluteal": 0.4,
+      "lower-back": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "femaleVariant": "0682",
   "textSource": "exercisedb"
 }

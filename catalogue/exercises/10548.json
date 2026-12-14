@@ -10,6 +10,7 @@
     "feet"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A one-legged calf raise performed slowly with full focus. It builds calf strength and ankle control.",
   "instructions": [
     "Stand on one leg and hold a wall or rail lightly.",
@@ -18,5 +19,14 @@
     "Pause for a second at the top.",
     "Lower slowly, finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

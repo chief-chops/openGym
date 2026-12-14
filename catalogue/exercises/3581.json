@@ -11,6 +11,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A lunge followed by lifting the back leg, working the glutes and balance.",
   "instructions": [
     "Stand tall and step one leg forward into a lunge.",
@@ -19,6 +20,17 @@
     "Hold briefly with your core tight.",
     "Lower and repeat, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "femaleVariant": "3807",
   "textSource": "opengym"
 }

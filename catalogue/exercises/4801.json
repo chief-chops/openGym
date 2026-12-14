@@ -11,6 +11,7 @@
     "hamstrings"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A table top bridge with an arm sweep and trunk rotation. It trains the glutes while opening the chest and challenging balance.",
   "instructions": [
     "Set up in a table top bridge with hips lifted and hands under your shoulders.",
@@ -19,5 +20,19 @@
     "Keep your hips high and level throughout.",
     "Return the arm to the floor and repeat, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

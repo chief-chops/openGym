@@ -1,6 +1,6 @@
 {
   "id": "4163",
-  "name": "cable one arm wrist curl",
+  "name": "cable single arm wrist curl",
   "bodyPart": "lower arms",
   "equipment": "cable",
   "target": "forearms",
@@ -18,5 +18,14 @@
     "Lower slowly under control.",
     "Complete all reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A kneeling upward press using a band. It targets the upper chest and shoulders.",
   "instructions": [
     "Anchor the band low behind you and kneel facing away from it.",
@@ -19,5 +20,21 @@
     "Squeeze your chest at the top.",
     "Return slowly with control and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

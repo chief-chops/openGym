@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A squat straddling the bar, with one foot ahead of the other. Works the glutes, quads and core.",
   "instructions": [
     "Stand with your feet shoulder-width apart and toes slightly turned out.",
@@ -19,5 +20,31 @@
     "Push through your heels to stand back up to the starting position.",
     "Repeat the movement, alternating your forward and back foot with each repetition."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

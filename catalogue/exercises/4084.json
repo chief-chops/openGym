@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A band curl done with the band pulling horizontally, which keeps constant tension on your biceps through the whole range.",
   "instructions": [
     "Anchor the band at chest height and face away from the anchor, holding the ends.",
@@ -17,5 +18,19 @@
     "Squeeze your biceps, then slowly extend your arms again.",
     "Keep your elbows level with your shoulders the whole time."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

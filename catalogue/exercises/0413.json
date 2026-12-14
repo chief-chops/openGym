@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "strength",
+  "mergedInto": "1760",
   "description": "Holding a dumbbell at your chest or sides, you squat down and stand back up. It builds the thighs and glutes.",
   "instructions": [
     "Stand with your feet shoulder-width apart, holding a dumbbell in each hand at your sides.",
@@ -20,17 +21,29 @@
   ],
   "muscleMap": {
     "primaries": [
-      "quadriceps",
       "gluteal",
-      "adductors"
+      "quadriceps"
     ],
     "secondaries": [
+      "adductors",
       "hamstring",
-      "calves",
       "lower-back",
       "abs",
-      "obliques"
-    ]
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
   },
   "femaleVariant": "2220",
   "textSource": "exercisedb"

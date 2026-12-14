@@ -18,5 +18,16 @@
     "Pause for a moment at the top, then slowly lower your upper body back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "exercisedb"
 }

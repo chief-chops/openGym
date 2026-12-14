@@ -11,6 +11,7 @@
     "adductors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A single-leg squat down to a box. The box gives you a target for depth as you build strength.",
   "instructions": [
     "Stand in front of a box with one leg extended forward.",

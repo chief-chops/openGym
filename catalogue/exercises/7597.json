@@ -1,6 +1,6 @@
 {
   "id": "7597",
-  "name": "cable high row with chest support",
+  "name": "cable high row chest supported",
   "bodyPart": "back",
   "equipment": "cable",
   "target": "lats",
@@ -19,5 +19,27 @@
     "Squeeze your shoulder blades together at the end.",
     "Let your arms extend slowly to the start."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

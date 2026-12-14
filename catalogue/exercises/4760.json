@@ -1,6 +1,6 @@
 {
   "id": "4760",
-  "name": "elevated standing calf raise",
+  "name": "elevated calf raise",
   "bodyPart": "lower legs",
   "equipment": "body weight",
   "target": "calves",
@@ -18,5 +18,14 @@
     "Rise up as high as you can on your toes.",
     "Pause at the top, then lower slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

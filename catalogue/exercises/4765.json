@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A one-leg hyperextension on the glute ham bench. It strengthens the glutes and hamstrings and the lower back.",
   "instructions": [
     "Set up on the bench with one foot planted and the other lifted behind you.",
@@ -19,5 +20,19 @@
     "Raise to a straight line, squeezing your glute.",
     "Finish the reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "lower-back",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "lower-back": 0.8,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

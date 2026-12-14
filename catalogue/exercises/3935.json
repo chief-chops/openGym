@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push-up from your knees with the lower body elevated, shifting the work to the upper chest and shoulders.",
   "instructions": [
     "Kneel with your knees on a bench or step and hands on the floor.",
@@ -18,5 +19,23 @@
     "Press back up.",
     "Keep your core tight and your elbows at about 45 degrees."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

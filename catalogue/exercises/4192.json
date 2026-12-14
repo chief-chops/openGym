@@ -11,6 +11,7 @@
     "wrist flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push up on your knuckles to keep wrists straight. It builds chest and arm strength.",
   "instructions": [
     "Make fists and place them under your shoulders.",
@@ -20,5 +21,23 @@
     "Keep wrists neutral.",
     "Brace your core."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

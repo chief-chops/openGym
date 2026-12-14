@@ -10,6 +10,7 @@
     "glutes"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Standing leg movement against a band that squeezes the thigh inward. It strengthens the inner thigh.",
   "instructions": [
     "Anchor the band low and loop it around the ankle nearest the anchor.",
@@ -18,6 +19,24 @@
     "Pause for a moment and return slowly.",
     "Finish all reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "adductors"
+    ],
+    "secondaries": [
+      "quadriceps",
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "adductors": 1,
+      "quadriceps": 0.3,
+      "gluteal": 0.2,
+      "hamstring": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "femaleVariant": "0900",
   "textSource": "opengym"
 }

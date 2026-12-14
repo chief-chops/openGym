@@ -11,6 +11,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "mergedInto": "2805",
   "description": "A one leg deadlift with the rear foot resting on a step box for balance. Works hamstrings and glutes with less wobble.",
   "instructions": [
     "Hold a dumbbell and rest the toes of one foot on a step box behind you.",
@@ -19,6 +20,38 @@
     "Drive your hips forward to stand tall.",
     "Complete all reps, then switch legs."
   ],
-  "textSource": "opengym",
-  "femaleVariant": "2805"
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back",
+      "abs",
+      "adductors",
+      "quadriceps",
+      "calves",
+      "forearm",
+      "lats",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "trapezius": 0.7,
+      "upper-back": 0.5,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "quadriceps": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "lats": 0.2,
+      "obliques": 0.2
+    }
+  },
+  "femaleVariant": "2805",
+  "textSource": "opengym"
 }

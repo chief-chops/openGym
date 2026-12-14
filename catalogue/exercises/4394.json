@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A wall-supported drill to improve overhead reach, one arm at a time, while keeping the back flat against the wall.",
   "instructions": [
     "Stand with your back, head and hips against a wall.",

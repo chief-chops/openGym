@@ -11,6 +11,7 @@
     "lats"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A dead bug with a band held in the hands, pulling it as the arms move. It builds core stability.",
   "instructions": [
     "Lie on your back with knees bent over your hips, holding a band in both hands above your chest.",
@@ -20,5 +21,23 @@
     "Keep your ribs down and core braced.",
     "Move slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

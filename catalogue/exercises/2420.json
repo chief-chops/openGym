@@ -10,6 +10,7 @@
     "lower abs"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A bicycle crunch with a band adding resistance to the leg movement.",
   "instructions": [
     "Lie on your back with a band looped around your feet.",
@@ -19,5 +20,17 @@
     "Keep your lower back flat.",
     "Continue for the planned reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

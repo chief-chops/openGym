@@ -10,10 +10,10 @@ import {
 import { MACHINE_KINDS as CATALOGUE_KINDS, MACHINE_EQUIPMENT } from '../../../scripts/catalogue/validate.mjs'
 
 const byName = n => EXDB.find(e => e.n === n)
-const LEG_PRESS_45 = byName('sled 45° leg press')
-const LEVER_LEG_PRESS = byName('lever seated leg press')
-const LEG_EXTENSION = byName('lever leg extension')
-const SMITH_SQUAT = byName('smith squat')
+const LEG_PRESS_45 = byName('sled 45 degree leg press')
+const LEVER_LEG_PRESS = byName('machine seated leg press')
+const LEG_EXTENSION = byName('machine leg extension')
+const SMITH_SQUAT = byName('smith machine squat')
 const PARTNER_STRETCH = byName('assisted lying hamstring stretch')
 
 // The invariant asked for in #923: a machine exercise always says which machine it is on, so
@@ -40,7 +40,7 @@ describe('every machine exercise has its machine', () => {
   it('a kind spans equipment values: the leg press is lever and sled alike, a Smith leg press is the Smith', () => {
     expect(machineKindOf(LEG_PRESS_45)).toBe('leg-press')
     expect(machineKindOf(LEVER_LEG_PRESS)).toBe('leg-press')
-    expect(machineKindOf(byName('smith leg press'))).toBe('smith')
+    expect(machineKindOf(byName('smith machine leg press'))).toBe('smith')
     expect(machineKindOf(byName('dumbbell bench press'))).toBeNull()
     // a custom exercise on a machine carries no kind and is left to its equipment
     expect(machineKindOf({ id: 'c1', n: 'my press', eq: 'leverage machine', custom: true })).toBeNull()

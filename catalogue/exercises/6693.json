@@ -8,6 +8,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0223",
   "description": "A kneeling crunch to the side against a high cable. It targets the obliques with steady resistance.",
   "instructions": [
     "Attach a rope to a high pulley and kneel beside the stack.",
@@ -16,5 +17,17 @@
     "Pause and squeeze your side.",
     "Return slowly, then switch sides after your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

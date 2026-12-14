@@ -9,6 +9,7 @@
     "rear delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A bodyweight row with suspension handles, leaning back and pulling the chest to the hands. It trains the back and biceps.",
   "instructions": [
     "Set up a suspension trainer at an appropriate height.",
@@ -27,8 +28,19 @@
     "secondaries": [
       "biceps",
       "rear-delts",
+      "trapezius",
+      "abs",
       "forearm"
-    ]
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
   },
   "textSource": "exercisedb"
 }

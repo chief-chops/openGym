@@ -11,6 +11,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push-up variation where one hand slides on a towel, shifting load to one side of the chest.",
   "instructions": [
     "Start in a push-up position with one hand on a towel on the floor.",
@@ -20,5 +21,23 @@
     "Slide the towel hand back in.",
     "Switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

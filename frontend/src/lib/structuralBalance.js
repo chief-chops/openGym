@@ -218,7 +218,15 @@ const overrideFor = (S, template, role) => {
 // role, otherwise the role's curated whitelist.
 export function exerciseIdsFor(S, template, role) {
   const override = overrideFor(S, template, role)
-  return override ? [override] : role.exerciseIds
+  return override ? [override] : withKeepers(role.exerciseIds)
+}
+
+// A whitelisted exercise the catalogue merged into another ("mergedInto") is read together with
+// that one, where the lifts are now logged.
+const withKeepers = ids => {
+  const out = [...ids]
+  for (const id of ids) { const into = EXIDX[id]?.mi; if (into && !out.includes(into)) out.push(into) }
+  return out
 }
 
 // Actual percentage a role's current reading represents, given its evaluation mode. Returns

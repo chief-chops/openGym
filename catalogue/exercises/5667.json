@@ -1,6 +1,6 @@
 {
   "id": "5667",
-  "name": "dumbbell z press",
+  "name": "dumbbell z-press",
   "bodyPart": "shoulders",
   "equipment": "dumbbell",
   "target": "front delts",
@@ -20,5 +20,27 @@
     "Press the weights overhead until your arms are straight.",
     "Lower them back to your shoulders with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts",
+      "triceps"
+    ],
+    "secondaries": [
+      "side-delts",
+      "abs",
+      "hip-flexors",
+      "obliques",
+      "trapezius"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 1,
+      "side-delts": 0.4,
+      "abs": 0.2,
+      "hip-flexors": 0.2,
+      "obliques": 0.2,
+      "trapezius": 0.2
+    }
+  },
   "textSource": "opengym"
 }

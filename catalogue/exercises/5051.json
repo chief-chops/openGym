@@ -11,6 +11,7 @@
     "lower back"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Hips lifted into a bridge, you twist from side to side. It trains the trunk rotators and glutes.",
   "instructions": [
     "Lie on your back with knees bent, feet flat and arms out wide.",
@@ -19,5 +20,19 @@
     "Return to center and rotate to the other side.",
     "Stay controlled and keep your shoulders on the floor."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

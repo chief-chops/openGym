@@ -9,6 +9,7 @@
     "lower back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A weighted russian twist, rotating a weight side to side while leaning back. Works the abs and obliques.",
   "instructions": [
     "Sit on the ground with your knees bent and feet flat on the floor.",
@@ -18,5 +19,19 @@
     "Pause for a moment, then twist your torso to the left, bringing the weight towards the left side of your body.",
     "Continue alternating sides for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "exercisedb"
 }

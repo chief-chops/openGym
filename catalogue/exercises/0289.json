@@ -24,13 +24,13 @@
     "secondaries": [
       "triceps",
       "front-delts",
-      "biceps"
+      "abs"
     ],
     "weights": {
       "chest": 1,
+      "triceps": 0.6,
       "front-delts": 0.4,
-      "triceps": 0.4,
-      "biceps": 0
+      "abs": 0.2
     }
   },
   "femaleVariant": "2254",

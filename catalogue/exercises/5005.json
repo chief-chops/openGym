@@ -11,6 +11,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Seated row using a band and an underhand grip. This grip adds extra work for the lats and biceps.",
   "instructions": [
     "Sit with your legs extended and the band looped around your feet.",
@@ -19,5 +20,27 @@
     "Squeeze your shoulder blades together.",
     "Return slowly to the start."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "rear-delts",
+      "biceps",
+      "trapezius",
+      "forearm",
+      "lower-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "rear-delts": 0.5,
+      "biceps": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

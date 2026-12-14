@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A powerful straight punch with the rear hand, driven by a turn of the hips and back foot.",
   "instructions": [
     "Stand in a boxing stance with hands up.",

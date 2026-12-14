@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "isometric",
+  "hidden": true,
   "description": "A simple standing contraction that wakes up the glutes and helps you feel them working before heavier lifts.",
   "instructions": [
     "Stand tall with your feet hip width apart and your arms relaxed.",

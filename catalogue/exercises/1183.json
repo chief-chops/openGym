@@ -1,6 +1,6 @@
 {
   "id": "1183",
-  "name": "smith kneeling rear kick",
+  "name": "smith machine kneeling glute kickback",
   "bodyPart": "upper legs",
   "equipment": "smith machine",
   "machineKind": "smith",
@@ -19,5 +19,23 @@
     "Squeeze your glute at the top, then lower under control.",
     "Finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

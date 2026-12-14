@@ -1,6 +1,6 @@
 {
   "id": "1289",
-  "name": "dumbbell one arm incline chest press",
+  "name": "dumbbell incline single arm bench press",
   "bodyPart": "chest",
   "equipment": "dumbbell",
   "target": "pectorals",
@@ -9,6 +9,7 @@
     "triceps"
   ],
   "category": "strength",
+  "mergedInto": "1281",
   "description": "Press one dumbbell up on an incline bench to train the upper chest and front shoulder. Working one arm at a time helps balance both sides.",
   "instructions": [
     "Adjust the incline bench to a 45-degree angle.",
@@ -18,5 +19,21 @@
     "Pause for a moment at the top, then slowly lower the dumbbell back down to the starting position.",
     "Repeat for the desired number of repetitions, then switch to the other arm."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.5,
+      "abs": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -1,6 +1,6 @@
 {
   "id": "5524",
-  "name": "cable standing one arm face pull",
+  "name": "cable single arm face-pull",
   "bodyPart": "shoulders",
   "equipment": "cable",
   "target": "rear delts",
@@ -17,5 +17,25 @@
     "Rotate your hand back slightly at the end.",
     "Return slowly and switch sides after the set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back",
+      "biceps",
+      "trapezius",
+      "forearm",
+      "lats"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.6,
+      "biceps": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lats": 0.2
+    }
+  },
   "textSource": "opengym"
 }

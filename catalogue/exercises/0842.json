@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A pullover with a weight while lying across a stability ball. It stretches and works the lats and chest.",
   "instructions": [
     "Lie with your upper back on the ball, hips lifted.",
@@ -18,5 +19,23 @@
     "Pull it back up over your chest.",
     "Keep your core tight and hips high."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "lats"
+    ],
+    "secondaries": [
+      "abs",
+      "triceps",
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "lats": 1,
+      "abs": 0.4,
+      "triceps": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

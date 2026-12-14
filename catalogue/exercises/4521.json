@@ -1,6 +1,6 @@
 {
   "id": "4521",
-  "name": "kettlebell press up",
+  "name": "kettlebell push-up deficit",
   "bodyPart": "chest",
   "equipment": "kettlebell",
   "target": "pectorals",
@@ -18,5 +18,23 @@
     "Keep your body in a straight line.",
     "Press back up until your arms are straight and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

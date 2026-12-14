@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A hanging or reclined rollout that drives the knees in under the rings. It strongly trains the lower abs and core.",
   "instructions": [
     "Set up in a push-up position with your feet in the ring straps.",
@@ -19,5 +20,25 @@
     "Pause with your hips lifted and abs tight.",
     "Extend your legs back to a straight plank slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "lats",
+      "obliques",
+      "triceps",
+      "gluteal",
+      "hip-flexors"
+    ],
+    "weights": {
+      "abs": 1,
+      "lats": 0.4,
+      "obliques": 0.4,
+      "triceps": 0.4,
+      "gluteal": 0.2,
+      "hip-flexors": 0.2
+    }
+  },
   "textSource": "opengym"
 }

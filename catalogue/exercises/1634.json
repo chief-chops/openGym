@@ -11,6 +11,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "0183",
   "description": "A biceps curl lying on your back with a cable. It keeps tension constant through the whole motion.",
   "instructions": [
     "Attach a straight bar to a low pulley cable machine.",
@@ -22,6 +23,20 @@
     "Inhale and slowly lower the bar back to the starting position, fully extending your arms.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "femaleVariant": "3055",
   "textSource": "exercisedb"
 }

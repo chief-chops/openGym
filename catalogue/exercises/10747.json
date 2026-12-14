@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "Run in place with feet moving in and out quickly. It boosts your heart rate.",
   "instructions": [
     "Stand tall with feet together.",

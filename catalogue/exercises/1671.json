@@ -1,6 +1,6 @@
 {
   "id": "1671",
-  "name": "dumbbell one arm standing hammer curl",
+  "name": "dumbbell single arm hammer curl",
   "bodyPart": "upper arms",
   "equipment": "dumbbell",
   "target": "biceps",
@@ -16,5 +16,19 @@
     "Pause, then lower slowly.",
     "Finish the reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

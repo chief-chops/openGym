@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0861",
   "description": "A seated row with a rope attachment on a cable station. The neutral grip works the upper back, lats and biceps.",
   "instructions": [
     "Sit on the rowing machine with your feet flat on the footrests and knees slightly bent.",
@@ -20,26 +21,24 @@
   ],
   "muscleMap": {
     "primaries": [
+      "lats",
       "upper-back"
     ],
     "secondaries": [
-      "biceps",
       "rear-delts",
-      "forearm",
+      "biceps",
       "trapezius",
-      "chest",
-      "triceps",
-      "lats"
+      "forearm",
+      "lower-back"
     ],
     "weights": {
-      "lats": 0.4,
+      "lats": 1,
       "upper-back": 1,
+      "rear-delts": 0.5,
       "biceps": 0.4,
-      "rear-delts": 0.4,
-      "forearm": 0.4,
       "trapezius": 0.4,
-      "chest": 0,
-      "triceps": 0
+      "forearm": 0.2,
+      "lower-back": 0.2
     }
   },
   "textSource": "exercisedb"

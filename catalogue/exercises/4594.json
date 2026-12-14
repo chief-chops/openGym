@@ -11,6 +11,7 @@
     "calves"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A front push kick aimed at a partner's pad, training leg power, balance and timing.",
   "instructions": [
     "Face your partner, who holds a kick pad at body height.",

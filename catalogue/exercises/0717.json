@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lying on your side, you push your body away from the floor with one arm. Works the chest, shoulder and triceps.",
   "instructions": [
     "Start by lying on your side with your legs extended and stacked on top of each other.",
@@ -19,5 +20,23 @@
     "Lower your body back down to the starting position with control.",
     "Repeat for the desired number of repetitions, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "exercisedb"
 }

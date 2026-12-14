@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A sit-up that adds a twist while holding an EZ bar. Works the abs and obliques together.",
   "instructions": [
     "Lie on your back with knees bent and hold the EZ bar over your chest.",
@@ -19,5 +20,16 @@
     "Alternate sides each rep.",
     "Keep the weight light enough to move smoothly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

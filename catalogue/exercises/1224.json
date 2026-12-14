@@ -11,6 +11,7 @@
     "side delts"
   ],
   "category": "strength",
+  "mergedInto": "0766",
   "description": "A standing overhead press on the Smith machine. The fixed bar path lets you focus on pushing.",
   "instructions": [
     "Set the bar at shoulder height and stand under it with a shoulder width grip.",
@@ -19,5 +20,25 @@
     "Lower the bar back to your shoulders slowly.",
     "Brace your core and keep your ribs down."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -1,6 +1,6 @@
 {
   "id": "7864",
-  "name": "lever overhead triceps extension",
+  "name": "machine overhead triceps extension",
   "bodyPart": "upper arms",
   "equipment": "leverage machine",
   "machineKind": "triceps-machine",
@@ -18,5 +18,14 @@
     "Squeeze your triceps at the top.",
     "Lower slowly behind your head."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

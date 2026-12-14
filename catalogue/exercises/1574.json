@@ -1,6 +1,6 @@
 {
   "id": "1574",
-  "name": "lever seated wide squat",
+  "name": "machine seated wide stance squat",
   "bodyPart": "upper legs",
   "equipment": "leverage machine",
   "machineKind": "squat-machine",
@@ -19,5 +19,31 @@
     "Keep your knees pointing in the same direction as your toes.",
     "Press through your heels to stand back up."
   ],
+  "muscleMap": {
+    "primaries": [
+      "adductors",
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back",
+      "abs",
+      "upper-back",
+      "calves",
+      "obliques"
+    ],
+    "weights": {
+      "adductors": 1,
+      "gluteal": 1,
+      "quadriceps": 1,
+      "hamstring": 0.5,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "upper-back": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

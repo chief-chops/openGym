@@ -1,6 +1,6 @@
 {
   "id": "0113",
-  "name": "barbell standing wide-grip curl",
+  "name": "barbell wide grip biceps curl",
   "bodyPart": "upper arms",
   "equipment": "barbell",
   "target": "biceps",
@@ -19,5 +19,19 @@
     "Inhale and slowly begin to lower the barbell back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

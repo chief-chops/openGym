@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "Explosive lunge-and-drive-knee movement off a bosu ball that trains leg power and balance.",
   "instructions": [
     "Stand with one foot on the bosu dome and the other behind you.",
@@ -19,5 +20,31 @@
     "Land softly and balanced, then repeat.",
     "Switch legs after your set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Hold a side plank and lift the top leg to work the outer hips and the side of your trunk.",
   "instructions": [
     "Lie on your side and prop yourself up on one forearm with elbow under the shoulder.",
@@ -18,5 +19,23 @@
     "Lower it a little without dropping your hips.",
     "Finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "obliques"
+    ],
+    "secondaries": [
+      "abs",
+      "gluteal",
+      "lower-back",
+      "front-delts"
+    ],
+    "weights": {
+      "obliques": 1,
+      "abs": 0.6,
+      "gluteal": 0.4,
+      "lower-back": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

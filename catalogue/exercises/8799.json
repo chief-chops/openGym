@@ -1,6 +1,6 @@
 {
   "id": "8799",
-  "name": "leverage single leg deadlift on hack squat machine",
+  "name": "machine single leg deadlift on hack squat",
   "bodyPart": "upper legs",
   "equipment": "leverage machine",
   "machineKind": "hack-squat",
@@ -20,5 +20,37 @@
     "Squeeze your glute at the top.",
     "Do your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back",
+      "abs",
+      "adductors",
+      "quadriceps",
+      "calves",
+      "forearm",
+      "lats",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "trapezius": 0.7,
+      "upper-back": 0.5,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "quadriceps": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "lats": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

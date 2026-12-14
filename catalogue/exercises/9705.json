@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "4227",
   "description": "Lying on the floor, you lift a cable handle up in front of you to isolate the front delts.",
   "instructions": [
     "Lie on your back with your feet toward a low pulley and hold the handle.",
@@ -17,5 +18,25 @@
     "Pause at the top.",
     "Lower slowly and repeat, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "side-delts",
+      "chest",
+      "trapezius",
+      "biceps",
+      "rear-delts"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "side-delts": 0.4,
+      "chest": 0.3,
+      "trapezius": 0.3,
+      "biceps": 0.2,
+      "rear-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "strength",
+  "mergedInto": "4742",
   "description": "A loaded hip bridge that targets your glutes. Resting a dumbbell on your hips adds resistance.",
   "instructions": [
     "Lie on your back with knees bent and feet flat on the floor.",
@@ -18,6 +19,22 @@
     "Squeeze your glutes hard at the top.",
     "Lower your hips slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "femaleVariant": "3427",
   "textSource": "opengym"
 }

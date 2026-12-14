@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A one-legged hip thrust with your upper back on a bench, a second variation. It hits the glutes hard without any equipment.",
   "instructions": [
     "Rest your upper back on a bench with one foot flat on the floor.",
@@ -18,5 +19,21 @@
     "Lower your hips under control.",
     "Finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

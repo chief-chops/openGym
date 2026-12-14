@@ -9,6 +9,7 @@
     "lower back"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lying face down, you lift one leg at a time. It strengthens the glutes and the muscles along your lower back.",
   "instructions": [
     "Lie face down with arms by your sides or under your forehead.",
@@ -18,5 +19,19 @@
     "Lift the other leg and alternate.",
     "Avoid arching your lower back."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.4,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -8,6 +8,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0382",
   "description": "A dumbbell curl using an overhand grip. It trains the brachialis and forearms along with the biceps.",
   "instructions": [
     "Stand up straight with a dumbbell in each hand, palms facing down and arms fully extended.",
@@ -17,6 +18,20 @@
     "Inhale and slowly begin to lower the dumbbells back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "femaleVariant": "2644",
   "textSource": "exercisedb"
 }

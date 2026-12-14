@@ -14,6 +14,7 @@
   "needs": [
     "bench"
   ],
+  "hidden": true,
   "description": "Pressing dumbbells from the chest while driving one knee up like a sprinter. It combines upper body strength with a core-driven leg movement.",
   "instructions": [
     "Lie on a bench holding dumbbells at your chest.",
@@ -22,5 +23,21 @@
     "Lower the dumbbells and switch legs.",
     "Keep a steady rhythm."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

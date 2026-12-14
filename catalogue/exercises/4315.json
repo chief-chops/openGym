@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "A seated pilates stretch where you round forward over your legs, one vertebra at a time. It mobilizes the spine and stretches the hamstrings.",
   "instructions": [
     "Sit tall with legs extended hip-width apart and arms reaching forward.",

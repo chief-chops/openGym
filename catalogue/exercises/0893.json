@@ -9,6 +9,7 @@
     "trapezius"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A bent-over raise to the sides with a band. It focuses on the rear delts.",
   "instructions": [
     "Stand on the band and hold the ends in each hand.",
@@ -17,5 +18,19 @@
     "Squeeze your shoulder blades at the top.",
     "Lower slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

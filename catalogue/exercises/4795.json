@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A step-up onto a bench using one leg at a time. It builds strength in the thighs and glutes and helps balance.",
   "instructions": [
     "Stand facing a sturdy bench and place one foot fully on top.",
@@ -19,5 +20,21 @@
     "Avoid pushing off the trailing foot.",
     "Complete your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "triceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A one-arm incline cable fly on an exercise ball. It trains the upper chest.",
   "instructions": [
     "Sit on an exercise ball with your feet flat on the ground and your back against an incline bench.",
@@ -17,5 +18,17 @@
     "Pause for a moment, then squeeze your chest muscles to bring your arm back to the starting position.",
     "Repeat for the desired number of repetitions, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "exercisedb"
 }

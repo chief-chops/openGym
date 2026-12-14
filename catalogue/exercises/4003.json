@@ -9,6 +9,7 @@
     "lower abs"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A V up finishing with a clap above the legs. It trains the core and coordination.",
   "instructions": [
     "Lie flat with arms overhead.",
@@ -17,6 +18,17 @@
     "Lower with control.",
     "Repeat smoothly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "femaleVariant": "4271",
   "textSource": "opengym"
 }

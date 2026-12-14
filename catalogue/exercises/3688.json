@@ -10,6 +10,7 @@
     "wrist extensors"
   ],
   "category": "strength",
+  "mergedInto": "0382",
   "description": "A seated curl with an overhand grip that hits the forearms and brachialis hard along with the biceps.",
   "instructions": [
     "Sit on a bench with a dumbbell in each hand, palms facing down, arms hanging at your sides.",
@@ -18,5 +19,19 @@
     "Lower the dumbbells slowly until your arms are fully extended.",
     "Use a lighter weight than a normal curl."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

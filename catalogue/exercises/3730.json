@@ -10,6 +10,7 @@
     "upper back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A shrug with the bar held behind your thighs, which shifts the load slightly to the mid traps.",
   "instructions": [
     "Stand holding a barbell behind your back with straight arms.",
@@ -18,5 +19,21 @@
     "Pause at the top.",
     "Lower slowly without rolling your shoulders."
   ],
+  "muscleMap": {
+    "primaries": [
+      "trapezius"
+    ],
+    "secondaries": [
+      "forearm",
+      "upper-back",
+      "lower-back"
+    ],
+    "weights": {
+      "trapezius": 1,
+      "forearm": 0.4,
+      "upper-back": 0.4,
+      "lower-back": 0.3
+    }
+  },
   "textSource": "opengym"
 }

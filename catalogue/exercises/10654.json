@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "Straighten your knees on a reformer with feet on toes. It trains the front thighs.",
   "instructions": [
     "Lie on the carriage with feet on the bar, on your toes.",
@@ -18,5 +19,14 @@
     "Return under control.",
     "Keep your hips still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "quadriceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "quadriceps": 1
+    }
+  },
   "textSource": "opengym"
 }

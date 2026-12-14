@@ -18,5 +18,19 @@
     "Raise up until your body forms a straight line.",
     "Avoid overarching at the top."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "lower-back",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "lower-back": 0.8,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

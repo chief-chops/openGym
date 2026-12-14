@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A second take on the band glute kickback, balancing on one leg while the other presses back.",
   "instructions": [
     "Place the band around your ankles and stand tall on one leg.",
@@ -19,5 +20,23 @@
     "Return slowly without leaning forward.",
     "Finish all reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

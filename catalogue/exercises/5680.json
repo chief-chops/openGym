@@ -11,6 +11,7 @@
     "rear delts"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "A mountain climber where the knees drive toward the elbows on the side. It raises your heart rate and works the obliques and hips.",
   "instructions": [
     "Start in a high plank with hands under your shoulders.",
@@ -19,5 +20,23 @@
     "Keep your hips low and your core tight.",
     "Continue at a brisk pace for the set time."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

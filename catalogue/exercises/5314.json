@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0431",
   "description": "A step-up with a forward lean and a high box that shifts the work onto the glutes.",
   "instructions": [
     "Hold a dumbbell in each hand and face a bench or box.",
@@ -19,5 +20,21 @@
     "Lower with control.",
     "Finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

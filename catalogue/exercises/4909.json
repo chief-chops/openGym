@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A squat that starts with feet together and steps out to a wide stance. It trains the glutes and legs.",
   "instructions": [
     "Stand with your feet together and arms in front.",

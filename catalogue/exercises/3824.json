@@ -11,6 +11,7 @@
     "upper chest"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push-up with your hands near your hips and your body leaning forward. It strongly loads shoulders and chest.",
   "instructions": [
     "Start in a plank with your hands turned out beside your lower ribs.",
@@ -19,5 +20,23 @@
     "Press up while keeping the lean.",
     "Keep your core braced."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

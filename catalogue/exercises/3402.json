@@ -11,6 +11,7 @@
     "side delts"
   ],
   "category": "calisthenics",
+  "mergedInto": "2921",
   "description": "A pike push-up with your hands on two chairs so your head can drop lower.",
   "instructions": [
     "Set two sturdy chairs shoulder-width apart and grip them.",
@@ -20,5 +21,23 @@
     "Press back up.",
     "Make sure the chairs are stable."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

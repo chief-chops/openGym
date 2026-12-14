@@ -9,6 +9,7 @@
     "chest"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A dip where your hands rest on a bench behind you and your feet stay on the floor. It builds the back of the upper arms.",
   "instructions": [
     "Sit on the floor with your back to a bench and place your hands on its edge.",
@@ -17,5 +18,23 @@
     "Press back up until your arms are straight.",
     "Keep your shoulders away from your ears."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "triceps"
+    ],
+    "secondaries": [
+      "front-delts",
+      "abs",
+      "upper-back"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 1,
+      "front-delts": 0.5,
+      "abs": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

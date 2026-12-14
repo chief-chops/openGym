@@ -1,6 +1,6 @@
 {
   "id": "6733",
-  "name": "lever good morning on the hack squat machine",
+  "name": "machine goodmorning on the hack squat machine",
   "bodyPart": "upper legs",
   "equipment": "leverage machine",
   "machineKind": "hack-squat",
@@ -19,5 +19,23 @@
     "Drive your hips forward to stand.",
     "Keep your knees slightly bent throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "adductors",
+      "abs"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "adductors": 0.4,
+      "abs": 0.3
+    }
+  },
   "textSource": "opengym"
 }

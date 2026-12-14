@@ -17,5 +17,14 @@
     "Pause for a moment, then slowly return to the starting position by bending your elbows.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "exercisedb"
 }

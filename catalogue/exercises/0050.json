@@ -1,6 +1,6 @@
 {
   "id": "0050",
-  "name": "barbell incline shoulder raise",
+  "name": "barbell incline chest shrug",
   "bodyPart": "chest",
   "equipment": "barbell",
   "target": "serratus anterior",
@@ -19,5 +19,19 @@
     "Pause for a moment at the top, then slowly lower the barbell back to shoulder height.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "serratus"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "serratus": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "exercisedb"
 }

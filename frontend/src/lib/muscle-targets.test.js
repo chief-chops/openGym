@@ -15,7 +15,7 @@ describe('weekly sets per muscle', () => {
     ] }
     const rows = Object.fromEntries(weeklyMuscleSets(S, TODAY).map(r => [r.slug, r]))
     expect(rows.chest).toMatchObject({ sets: 4, lo: 10, hi: 20, status: 'below' })
-    expect(rows.triceps.sets).toBeCloseTo(1.6)
+    expect(rows.triceps.sets).toBeCloseTo(2.4)
     expect(rows.quadriceps.sets).toBe(3)
     expect(Object.keys(rows)).toEqual(Object.keys(DEFAULT_TARGETS))
   })

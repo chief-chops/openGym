@@ -12,6 +12,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "mergedInto": "1237",
   "description": "A plate-loaded seated row with an overhand grip. Targets the upper back and lats.",
   "instructions": [
     "Sit at the machine with your chest on the pad.",
@@ -21,5 +22,27 @@
     "Return slowly until your arms extend.",
     "Keep your torso steady."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "rear-delts",
+      "biceps",
+      "trapezius",
+      "forearm",
+      "lower-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "rear-delts": 0.5,
+      "biceps": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

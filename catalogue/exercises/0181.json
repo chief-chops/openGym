@@ -1,6 +1,6 @@
 {
   "id": "0181",
-  "name": "cable lying close grip curl",
+  "name": "cable lying close grip biceps curl",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "biceps",
@@ -18,5 +18,19 @@
     "Lower the bar slowly until your arms are straight again.",
     "Don't let your elbows drift away from your sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

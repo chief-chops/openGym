@@ -10,6 +10,7 @@
     "feet"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A calf raise with a band that builds lower leg strength.",
   "instructions": [
     "Sit or stand with the band under the balls of your feet.",
@@ -19,5 +20,14 @@
     "Lower your heels slowly.",
     "Repeat for the planned reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

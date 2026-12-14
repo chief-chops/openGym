@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A dumbbell curl on an exercise ball with one leg raised. It trains the biceps while testing balance.",
   "instructions": [
     "Sit on an exercise ball with your feet flat on the ground and your back straight.",
@@ -18,5 +19,19 @@
     "While performing the bicep curl, raise one leg off the ground and hold it in the air for the duration of the exercise.",
     "Repeat for the desired number of repetitions, then switch legs and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

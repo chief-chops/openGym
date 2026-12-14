@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "strength",
+  "mergedInto": "3692",
   "description": "A dumbbell squat to a bench. Touching the bench gives a consistent depth and works the glutes and thighs.",
   "instructions": [
     "Place a dumbbell on the ground in front of a bench.",
@@ -18,6 +19,32 @@
     "Once your glutes touch the bench, push through your heels to stand back up to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "femaleVariant": "2217",
   "textSource": "exercisedb"
 }

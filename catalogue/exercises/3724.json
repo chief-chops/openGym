@@ -18,5 +18,21 @@
     "Pause briefly.",
     "Press the bar back up to full extension."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

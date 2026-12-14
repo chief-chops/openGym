@@ -12,6 +12,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "0030",
   "description": "A close-grip press from a lying position. Targets the triceps with chest involvement.",
   "instructions": [
     "Lie flat on a bench with your feet flat on the ground and your back pressed against the bench.",
@@ -21,5 +22,21 @@
     "Pause for a moment when the barbell touches your chest, then push it back up to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [
+      "chest",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "triceps": 1,
+      "chest": 0.8,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

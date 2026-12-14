@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A standing kickback with a straight leg that targets the glutes.",
   "instructions": [
     "Stand tall and hold a support for balance.",
@@ -18,5 +19,19 @@
     "Squeeze the glute at the top.",
     "Lower with control and switch legs after your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.4,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

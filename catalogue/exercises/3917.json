@@ -11,6 +11,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A floor press with a reverse grip, which shifts more work to the triceps and upper chest.",
   "instructions": [
     "Lie on the floor with a barbell above your chest, hands in an underhand grip.",
@@ -20,5 +21,21 @@
     "Press the bar back up.",
     "Keep your wrists straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

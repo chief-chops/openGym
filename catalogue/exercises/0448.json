@@ -9,6 +9,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "mergedInto": "0035",
   "description": "Lying on a decline bench, you lower an EZ bar toward your face with a close grip and press up. It strongly works the triceps.",
   "instructions": [
     "Lie on a decline bench with your head lower than your feet.",
@@ -18,6 +19,15 @@
     "Pause for a moment, then press the barbell back up to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "2884",
   "textSource": "exercisedb"
 }

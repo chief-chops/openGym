@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "A reformer split stance with the carriage sliding. It works the legs, glutes and balance.",
   "instructions": [
     "Place one foot on the carriage and one on the platform.",

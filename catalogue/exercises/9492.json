@@ -10,6 +10,7 @@
     "upper back"
   ],
   "category": "strength",
+  "mergedInto": "4225",
   "description": "An upright row done lying on your back with a cambered bar on a low cable. It hits the delts and traps with steady tension.",
   "instructions": [
     "Lie on your back with your feet toward a low pulley and grip the SZ bar.",
@@ -18,5 +19,25 @@
     "Pause when your elbows reach shoulder height.",
     "Lower the bar slowly to the start."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts",
+      "trapezius"
+    ],
+    "secondaries": [
+      "biceps",
+      "front-delts",
+      "forearm",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 1,
+      "biceps": 0.3,
+      "front-delts": 0.3,
+      "forearm": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

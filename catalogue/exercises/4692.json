@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A kneeling leg movement combining a rear lift with a side kick to work the glutes and hips.",
   "instructions": [
     "Start on all fours with a flat back.",
@@ -17,6 +18,24 @@
     "Return the knee under control.",
     "Switch legs after the set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "obliques": 0.4
+    }
+  },
   "femaleVariant": "4668",
   "textSource": "opengym"
 }

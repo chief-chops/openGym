@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push up where one arm does most of the work while the other extends out to the side. It builds unilateral chest and arm strength.",
   "instructions": [
     "Start in a wide push up position with hands well outside your shoulders.",
@@ -19,5 +20,23 @@
     "Push back up and shift to the centre.",
     "Alternate or complete reps on one side, then switch."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

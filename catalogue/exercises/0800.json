@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "A step up that finishes with a twist, bringing an elbow toward the opposite knee. It trains the legs, trunk and coordination.",
   "instructions": [
     "Stand facing a sturdy step with hands by your head.",
@@ -18,5 +19,21 @@
     "Step down carefully and reset.",
     "Repeat on the other side, alternating."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

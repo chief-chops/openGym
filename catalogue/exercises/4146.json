@@ -10,6 +10,7 @@
     "biceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A one arm band row where you rotate the torso as you pull. It trains the lats and back while the trunk resists and controls the twist.",
   "instructions": [
     "Anchor the band at chest height and hold the handle in one hand.",
@@ -19,5 +20,27 @@
     "Return slowly, untwisting as your arm extends.",
     "Finish all reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

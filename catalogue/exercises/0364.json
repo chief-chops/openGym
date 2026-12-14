@@ -1,6 +1,6 @@
 {
   "id": "0364",
-  "name": "dumbbell one arm wrist curl",
+  "name": "dumbbell single arm wrist curl",
   "bodyPart": "lower arms",
   "equipment": "dumbbell",
   "target": "forearms",
@@ -17,6 +17,15 @@
     "Slowly curl your wrist back up, bringing the dumbbell towards your forearm.",
     "Repeat for the desired number of repetitions, then switch to the other hand."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "femaleVariant": "2686",
   "textSource": "exercisedb"
 }

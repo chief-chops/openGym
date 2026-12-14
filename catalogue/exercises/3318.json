@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "A rotating movement that swings the arms and torso in a full circle. It gets the heart rate up and loosens the trunk.",
   "instructions": [
     "Stand with your feet shoulder-width apart and knees slightly bent.",

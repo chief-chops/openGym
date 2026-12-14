@@ -9,6 +9,7 @@
     "lower back"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A bridge with heels planted that emphasises the back of the thighs. Good for the hamstrings and glutes.",
   "instructions": [
     "Lie on your back with knees bent and heels on the floor, a bit further from your hips.",
@@ -17,5 +18,21 @@
     "Squeeze your hamstrings and glutes at the top.",
     "Lower slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

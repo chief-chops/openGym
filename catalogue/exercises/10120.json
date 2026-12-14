@@ -11,6 +11,7 @@
     "calves"
   ],
   "category": "strength",
+  "mergedInto": "10048",
   "description": "A single leg step up with cable resistance that builds leg strength and balance one side at a time.",
   "instructions": [
     "Face a box with the cable handle held at your chest or by your side.",
@@ -19,5 +20,21 @@
     "Lower your trailing foot back to the floor slowly.",
     "Keep your knee tracking over your toes. Finish the reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -12,6 +12,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "hidden": true,
   "description": "Holding a load out in front of your body, building shoulder and core endurance.",
   "instructions": [
     "Pick up the weights and stand tall.",

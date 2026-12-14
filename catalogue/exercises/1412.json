@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "0126",
   "description": "Sit with your forearms on a bench, palms up, and curl a barbell with your wrists. It strengthens the front of the forearms and grip.",
   "instructions": [
     "Sit on a bench with your feet flat on the ground and hold a barbell with an underhand grip, palms facing up.",
@@ -17,6 +18,15 @@
     "Hold the contracted position for a brief pause, then inhale and slowly lower the barbell back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "femaleVariant": "2682",
   "textSource": "exercisedb"
 }

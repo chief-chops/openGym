@@ -8,6 +8,7 @@
     "hip flexors"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A V-up with a band, lifting legs and torso together. It trains the abs and hip flexors.",
   "instructions": [
     "Lie flat on your back with your legs straight and your arms extended overhead, holding the band.",
@@ -15,5 +16,16 @@
     "Pause for a moment at the top, then slowly lower your legs and upper body back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "exercisedb"
 }

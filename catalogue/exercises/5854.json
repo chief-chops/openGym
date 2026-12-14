@@ -10,6 +10,7 @@
     "feet"
   ],
   "category": "strength",
+  "mergedInto": "0417",
   "description": "A standing calf raise holding a kettlebell for resistance. It builds calf strength and ankle stability.",
   "instructions": [
     "Hold a kettlebell in one hand and stand on the balls of your feet on a step if you like.",
@@ -18,6 +19,15 @@
     "Pause at the top.",
     "Lower your heels slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "femaleVariant": "6697",
   "textSource": "opengym"
 }

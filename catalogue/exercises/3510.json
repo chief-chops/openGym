@@ -10,6 +10,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A floor ab move where knees and arms come together in a frog-like crunch. It works the abs.",
   "instructions": [
     "Lie on your back with arms and legs extended.",
@@ -19,5 +20,17 @@
     "Extend back out without resting on the floor.",
     "Keep your lower back pressed down."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

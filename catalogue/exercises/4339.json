@@ -13,6 +13,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "0073",
   "description": "A pullover with a barbell lying on a bench. It stretches and strengthens the lats and chest.",
   "instructions": [
     "Lie on a bench holding a barbell over your chest with a close grip.",
@@ -21,5 +22,23 @@
     "Pull it back over your chest using your lats.",
     "Keep your core braced and your ribs down."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "lats"
+    ],
+    "secondaries": [
+      "abs",
+      "triceps",
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "lats": 1,
+      "abs": 0.4,
+      "triceps": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "mergedInto": "0276",
   "description": "A dead bug holding a medicine ball overhead to add trunk control demand.",
   "instructions": [
     "Lie on your back holding a medicine ball above your chest, knees bent over your hips.",
@@ -18,5 +19,23 @@
     "Return to the start.",
     "Alternate sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

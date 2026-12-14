@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0423",
   "description": "Overhead triceps extension with one dumbbell while seated on a stability ball. The ball adds a core challenge.",
   "instructions": [
     "Sit tall on a stability ball and hold a dumbbell overhead in one hand.",
@@ -17,5 +18,14 @@
     "Extend your arm back up.",
     "Finish the reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

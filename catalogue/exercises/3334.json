@@ -1,6 +1,6 @@
 {
   "id": "3334",
-  "name": "dumbbell one arm floor fly",
+  "name": "dumbbell single arm floor fly",
   "bodyPart": "chest",
   "equipment": "dumbbell",
   "target": "pectorals",
@@ -18,5 +18,17 @@
     "Squeeze your chest to bring the dumbbell back above you.",
     "Finish all reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

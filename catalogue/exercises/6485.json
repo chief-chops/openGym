@@ -1,6 +1,6 @@
 {
   "id": "6485",
-  "name": "weighted plate standing lateral raise",
+  "name": "weight plate lateral raise",
   "bodyPart": "shoulders",
   "equipment": "weight plate",
   "target": "side delts",
@@ -17,5 +17,23 @@
     "Pause briefly.",
     "Lower slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

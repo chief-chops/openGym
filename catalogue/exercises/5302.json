@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "rehab",
+  "hidden": true,
   "description": "Standing on a balance board to train stability. It strengthens the ankles and the small stabilisers in the feet.",
   "instructions": [
     "Place the board on a flat, non-slip surface.",

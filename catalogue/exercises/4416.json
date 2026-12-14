@@ -11,6 +11,7 @@
     "front delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A bird dog variation where the leg slides along the floor, improving core stability and coordination.",
   "instructions": [
     "Start on all fours with a sliding disc or towel under one foot.",
@@ -19,5 +20,23 @@
     "Return to the start in a controlled way.",
     "Complete your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "Start on your knees and explosively swing your arms to jump up onto your feet. It builds power in the glutes and hips.",
   "instructions": [
     "Start by kneeling on the ground with your feet hip-width apart and your toes pointing forward.",
@@ -19,5 +20,31 @@
     "Land softly back on the ground, bending your knees to absorb the impact.",
     "Immediately go into the next repetition, repeating the jump squat motion."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

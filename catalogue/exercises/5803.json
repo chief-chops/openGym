@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "6145",
   "description": "Lie face down over a bench and lift your legs behind you. It strengthens the glutes and lower back.",
   "instructions": [
     "Lie face down on a bench with your hips at the edge and legs hanging.",
@@ -18,5 +19,19 @@
     "Pause at the top.",
     "Lower your legs slowly without swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "lower-back",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "lower-back": 0.8,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

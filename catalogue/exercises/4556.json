@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A quadruped drill that threads one arm under the body to free up the upper back and shoulders.",
   "instructions": [
     "Start on all fours with hands under shoulders and knees under hips.",

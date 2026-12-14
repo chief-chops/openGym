@@ -18,5 +18,23 @@
     "Pause, then lower back down the same path with control.",
     "Keep your ribs down and avoid shrugging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

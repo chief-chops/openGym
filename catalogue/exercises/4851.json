@@ -1,6 +1,6 @@
 {
   "id": "4851",
-  "name": "barbell pin good morning",
+  "name": "barbell pin goodmorning",
   "bodyPart": "upper legs",
   "equipment": "barbell",
   "target": "hamstrings",
@@ -18,5 +18,23 @@
     "Return the bar to the pins.",
     "Stand tall and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "adductors",
+      "abs"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "adductors": 0.4,
+      "abs": 0.3
+    }
+  },
   "textSource": "opengym"
 }

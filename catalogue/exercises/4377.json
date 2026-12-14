@@ -12,6 +12,7 @@
     "upper back"
   ],
   "category": "olympic",
+  "hidden": true,
   "description": "An explosive lift that takes a dumbbell from the hang to your shoulder and then overhead. It builds power through the hips, legs and shoulders.",
   "instructions": [
     "Stand with feet hip-width apart, holding a dumbbell hanging in front of your thighs.",
@@ -20,5 +21,41 @@
     "Dip a little, then drive up through your legs and press the dumbbell overhead.",
     "Lower it back to your shoulder, then to the hang under control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts",
+      "gluteal",
+      "hamstring",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "trapezius",
+      "triceps",
+      "lower-back",
+      "abs",
+      "adductors",
+      "side-delts",
+      "upper-back",
+      "calves",
+      "forearm",
+      "obliques"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "gluteal": 1,
+      "hamstring": 1,
+      "quadriceps": 1,
+      "trapezius": 0.7,
+      "triceps": 0.7,
+      "lower-back": 0.6,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "side-delts": 0.4,
+      "upper-back": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

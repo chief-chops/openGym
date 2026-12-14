@@ -19,5 +19,25 @@
     "Pause at the top.",
     "Lower slowly until your arms are straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts",
+      "trapezius"
+    ],
+    "secondaries": [
+      "biceps",
+      "front-delts",
+      "forearm",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 1,
+      "biceps": 0.3,
+      "front-delts": 0.3,
+      "forearm": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

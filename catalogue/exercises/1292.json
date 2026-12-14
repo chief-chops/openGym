@@ -9,6 +9,7 @@
     "triceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A dumbbell fly on a stability ball with one leg lifted, which makes balance harder. It works the chest and trains core stability.",
   "instructions": [
     "Sit on an exercise ball with a dumbbell in each hand, palms facing each other.",
@@ -18,5 +19,17 @@
     "Pause for a moment at the bottom, then squeeze your chest muscles to bring the dumbbells back up to the starting position.",
     "Repeat for the desired number of repetitions, then switch legs and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "exercisedb"
 }

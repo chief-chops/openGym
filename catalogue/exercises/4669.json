@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A hip thrust from a kneeling position. It works the glutes and teaches strong hip extension.",
   "instructions": [
     "Kneel upright with your hips over your knees and your arms by your sides.",
@@ -18,5 +19,21 @@
     "Stand tall at the top without leaning back.",
     "Return slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

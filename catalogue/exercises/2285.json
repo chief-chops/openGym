@@ -1,6 +1,6 @@
 {
   "id": "2285",
-  "name": "lever pullover",
+  "name": "machine pullover",
   "bodyPart": "back",
   "equipment": "leverage machine",
   "machineKind": "other",
@@ -19,5 +19,23 @@
     "Pause for a moment at the peak contraction, then slowly return to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "lats"
+    ],
+    "secondaries": [
+      "abs",
+      "triceps",
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "lats": 1,
+      "abs": 0.4,
+      "triceps": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -10,6 +10,7 @@
     "wrist extensors"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A standing curl with an overhand grip on a band. It strengthens the forearms and brachialis.",
   "instructions": [
     "Stand on a band holding the ends with an overhand grip.",
@@ -19,5 +20,19 @@
     "Lower slowly.",
     "Keep your wrists straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

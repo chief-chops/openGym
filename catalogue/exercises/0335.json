@@ -9,6 +9,7 @@
     "biceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A combination raise that goes out to the side and then to the front. It works all the delts in one move.",
   "instructions": [
     "Stand with your feet shoulder-width apart, holding a dumbbell in each hand with your palms facing your body.",
@@ -19,5 +20,25 @@
     "Pause for a moment at the top, then slowly lower your arms back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "side-delts",
+      "chest",
+      "trapezius",
+      "biceps",
+      "rear-delts"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "side-delts": 0.4,
+      "chest": 0.3,
+      "trapezius": 0.3,
+      "biceps": 0.2,
+      "rear-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -12,6 +12,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A standing band pulldown done one arm at a time with a trunk twist. It trains your lats and adds core work.",
   "instructions": [
     "Anchor a band high in front of you and hold both handles with arms overhead.",
@@ -20,5 +21,25 @@
     "Keep your elbow tucked and shoulder down.",
     "Return slowly and switch to the other arm."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

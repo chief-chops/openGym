@@ -9,6 +9,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A steeper decline sit-up that increases the load on the abs.",
   "instructions": [
     "Set a decline bench to a steep angle and hook your feet under the pads.",
@@ -17,5 +18,16 @@
     "Squeeze your abs at the top.",
     "Lower slowly back down."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -11,6 +11,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0310",
   "description": "Raise a dumbbell in front of you all the way overhead and catch it with control. It trains the front shoulder.",
   "instructions": [
     "Stand tall holding a dumbbell with both hands in front of your thighs.",
@@ -19,5 +20,25 @@
     "Lower it slowly back down.",
     "Use a moderate weight and avoid arching your back."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "side-delts",
+      "chest",
+      "trapezius",
+      "biceps",
+      "rear-delts"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "side-delts": 0.4,
+      "chest": 0.3,
+      "trapezius": 0.3,
+      "biceps": 0.2,
+      "rear-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

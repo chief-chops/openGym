@@ -8,6 +8,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0313",
   "description": "Alternating hammer curls while seated. The neutral grip trains the brachialis and forearms.",
   "instructions": [
     "Sit on a bench with a dumbbell in each hand, palms facing your torso and arms extended down.",
@@ -18,6 +19,20 @@
     "Repeat the movement with your left arm.",
     "Continue alternating arms for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "femaleVariant": "2643",
   "textSource": "exercisedb"
 }

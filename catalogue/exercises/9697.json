@@ -13,6 +13,7 @@
   ],
   "category": "strength",
   "track": "distance",
+  "hidden": true,
   "description": "Carrying a kettlebell upside down overhead with one arm. It builds shoulder stability and a strong grip.",
   "instructions": [
     "Clean a kettlebell so it is upside down with the bell above your fist.",
@@ -21,5 +22,23 @@
     "Walk slowly in a straight line.",
     "Lower it safely and switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm",
+      "trapezius"
+    ],
+    "secondaries": [
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "forearm": 1,
+      "trapezius": 1,
+      "abs": 0.4,
+      "obliques": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

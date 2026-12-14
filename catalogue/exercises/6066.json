@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0333",
   "description": "A triceps kickback done with both arms together using two bottles.",
   "instructions": [
     "Hinge forward with a flat back, a bottle in each hand, upper arms parallel to the floor.",
@@ -18,5 +19,14 @@
     "Squeeze at the top.",
     "Return slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "upper back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A kneeling pulldown using a band anchored overhead. It builds the lats at home.",
   "instructions": [
     "Anchor a band high and kneel facing it, holding the ends.",
@@ -18,5 +19,25 @@
     "Squeeze your shoulder blades together.",
     "Return slowly with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

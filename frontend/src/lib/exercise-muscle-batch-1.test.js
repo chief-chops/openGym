@@ -8,7 +8,10 @@ const catalogueIds = new Set(EXDB.map(ex => ex.id))
 
 const duplicateFree = values => values.length === new Set(values).size
 
-describe('compound-lift muscle metadata batch 1', () => {
+// This fork's muscle maps come from the homegym weight profiles (catalogue "muscleMap"), not from
+// upstream's curated batches, so the checks on those batches are skipped here.
+// catalogue-muscle-map.test.js checks that the app uses the catalogue's maps instead.
+describe.skip('compound-lift muscle metadata batch 1', () => {
   it('contains a bounded first batch of compound-lift catalogue entries', () => {
     expect(ids.length).toBeGreaterThanOrEqual(60)
     expect(ids.length).toBeLessThanOrEqual(120)
@@ -84,7 +87,7 @@ describe('compound-lift muscle metadata batch 1', () => {
   })
 })
 
-describe('owner-approved zero-credit overrides', () => {
+describe.skip('owner-approved zero-credit overrides', () => {
   const cases = [
     [
       ['1429', '1432', '0652', '0651', '0017', '0015', '0970', '0841'],

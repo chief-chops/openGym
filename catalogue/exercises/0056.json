@@ -1,6 +1,6 @@
 {
   "id": "0056",
-  "name": "barbell lying close-grip triceps extension",
+  "name": "barbell close grip skullcrusher",
   "bodyPart": "upper arms",
   "equipment": "barbell",
   "target": "triceps",
@@ -20,6 +20,15 @@
     "Pause for a moment at the bottom, then extend your arms back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "2607",
   "textSource": "exercisedb"
 }

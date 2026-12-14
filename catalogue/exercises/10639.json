@@ -11,6 +11,7 @@
     "glutes"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A full-range sit-up on a glute ham developer. The extended range makes the abs and hip flexors work through a long path.",
   "instructions": [
     "Lock your feet in the machine and sit with your hips on the pad.",
@@ -20,5 +21,16 @@
     "Lower back slowly with a braced core.",
     "Avoid yanking on your neck."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

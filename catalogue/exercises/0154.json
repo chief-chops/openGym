@@ -9,6 +9,7 @@
     "trapezius"
   ],
   "category": "strength",
+  "mergedInto": "0204",
   "description": "A reverse fly using crossed cables. Targets the rear delts and upper back.",
   "instructions": [
     "Attach a D-handle to each low pulley cable and stand in the middle of the cable crossover machine.",
@@ -25,7 +26,12 @@
     "secondaries": [
       "trapezius",
       "upper-back"
-    ]
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
   },
   "femaleVariant": "2492",
   "textSource": "exercisedb"

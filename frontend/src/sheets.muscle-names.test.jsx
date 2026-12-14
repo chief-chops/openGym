@@ -81,7 +81,7 @@ describe('muscle names in the rows and tags (QA C9)', () => {
     expect(tags(renderTop())).toEqual(['barbell', 'upper legs', 'Glutes 56%', 'Forearms 22%', 'Hip flexors 22%'])
     // #207 Olympic lifts list their secondaries as map ids ('forearm', 'deltoids').
     exConfigSheet(EXIDX['0648'], null, vi.fn())
-    expect(tags(renderTop())).toEqual(['barbell', 'full body', 'Quads 16%', 'Glutes 16%', 'Other 69%'])
+    expect(tags(renderTop())).toEqual(['barbell', 'full body', 'Glutes 16%', 'Hamstrings 16%', 'Other 69%'])
   })
 
   it('translates them in German too — "forearm" was staying English', () => {
@@ -89,7 +89,7 @@ describe('muscle names in the rows and tags (QA C9)', () => {
     seed(custom())
     exConfigSheet(EXIDX['0648'], null, vi.fn())
     const tags = [...renderTop().querySelectorAll('.tag')].map(e => e.textContent.trim())
-    expect(tags).toEqual(['Langhantel', 'Ganzkörper', 'Quadrizeps 16%', 'Gesäß 16%', 'Sonstiges 69%'])
+    expect(tags).toEqual(['Langhantel', 'Ganzkörper', 'Gesäß 16%', 'Beinbeuger 16%', 'Sonstiges 69%'])
     exercisePicker(vi.fn())
     const host = renderTop()
     act(() => type(host.querySelector('input.input'), 'QA Custom'))
@@ -102,10 +102,8 @@ describe('muscle names in the rows and tags (QA C9)', () => {
   // (Marching on the spot, since burpees count reps now, #717.)
   it('keeps the cardio target translated (marching on the spot, de)', () => {
     _setLangState('de', de, null, null)
-    exercisePicker(vi.fn())
-    const host = renderTop()
-    act(() => type(host.querySelector('input.input'), 'marching on spot'))
-    expect(rowFor(host, 'marching on spot').querySelector('.ss').textContent).toBe('Herz-Kreislauf · Körpergewicht')
+    // Marching on the spot is hidden in this catalogue (cardio), so the picker no longer lists it;
+    // its config sheet still names the target.
     exConfigSheet(EXIDX['4420'], null, vi.fn())
     const tags = [...renderTop().querySelectorAll('.tag')].map(e => e.textContent.trim())
     expect(tags).toEqual(['Körpergewicht', 'Cardio', 'Herz-Kreislauf 38%', 'Hüftbeuger 15%', 'Sonstiges 46%'])

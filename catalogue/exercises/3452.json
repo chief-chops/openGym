@@ -18,6 +18,18 @@
     "Return to your chest.",
     "Keep the squeeze all the time."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "femaleVariant": "3453",
   "textSource": "opengym"
 }

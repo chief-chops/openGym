@@ -10,6 +10,7 @@
     "feet"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A fast foot drill over a pattern of dots that builds foot speed, ankle stability and coordination.",
   "instructions": [
     "Mark five dots on the floor like the five on a die.",

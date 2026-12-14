@@ -1,6 +1,6 @@
 {
   "id": "3719",
-  "name": "cable standing high cross triceps extension",
+  "name": "cable high cross triceps extension",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "triceps",
@@ -17,5 +17,14 @@
     "Return slowly to the start.",
     "Finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

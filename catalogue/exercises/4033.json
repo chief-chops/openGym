@@ -9,6 +9,7 @@
     "glutes"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Standing leg curl using a band around the ankle. It isolates the hamstrings.",
   "instructions": [
     "Anchor the band low and loop it around one ankle.",
@@ -17,6 +18,22 @@
     "Keep your thighs together and hips still.",
     "Lower slowly, finish the reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "hamstring"
+    ],
+    "secondaries": [
+      "calves",
+      "gluteal",
+      "lower-back"
+    ],
+    "weights": {
+      "hamstring": 1,
+      "calves": 0.4,
+      "gluteal": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "femaleVariant": "0925",
   "textSource": "opengym"
 }

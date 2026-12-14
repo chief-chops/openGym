@@ -10,6 +10,7 @@
     "upper chest"
   ],
   "category": "strength",
+  "mergedInto": "0070",
   "description": "A preacher style curl performed standing at an angled pad. Isolates the biceps with strict form.",
   "instructions": [
     "Stand facing a preacher pad and hold an EZ bar with an underhand grip.",
@@ -18,5 +19,19 @@
     "Squeeze your biceps at the top.",
     "Lower slowly until the arms are almost straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

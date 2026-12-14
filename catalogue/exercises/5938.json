@@ -10,6 +10,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A seated twist with a diagonal chopping arm motion. Works the abs and obliques.",
   "instructions": [
     "Sit with your knees bent and lean back slightly.",
@@ -18,5 +19,19 @@
     "Return to center and chop the other way.",
     "Keep your chest tall and your core tight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "calves"
   ],
   "category": "calisthenics",
+  "mergedInto": "0697",
   "description": "Kneeling with your heels anchored, you lower your body forward under hamstring control and use your hands to help you back up. Uses only your body weight.",
   "instructions": [
     "Kneel on a mat and hook your heels under a bench or other sturdy support behind you.",
@@ -17,5 +18,21 @@
     "Catch yourself with your hands when you can no longer hold the descent.",
     "Push off lightly with your hands and pull yourself back up with your hamstrings."
   ],
+  "muscleMap": {
+    "primaries": [
+      "hamstring"
+    ],
+    "secondaries": [
+      "calves",
+      "gluteal",
+      "lower-back"
+    ],
+    "weights": {
+      "hamstring": 1,
+      "calves": 0.4,
+      "gluteal": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

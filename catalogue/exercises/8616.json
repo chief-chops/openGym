@@ -8,6 +8,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated chest fly with bent elbows that squeezes the pecs by pressing the arms together.",
   "instructions": [
     "Sit tall near the front of a sturdy chair with your feet flat on the floor.",
@@ -17,5 +18,17 @@
     "Open them out again under control.",
     "Keep your shoulders away from your ears."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

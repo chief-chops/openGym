@@ -10,6 +10,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "mergedInto": "4217",
   "description": "A wide, neutral grip pulldown on a cable machine that builds the lats and upper back.",
   "instructions": [
     "Sit at the pulldown station with your thighs under the pads.",
@@ -19,5 +20,25 @@
     "Squeeze your lats at the bottom.",
     "Let the handles rise slowly with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "rear-delts",
+      "biceps",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "rear-delts": 0.4,
+      "biceps": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

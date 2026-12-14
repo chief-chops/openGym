@@ -12,6 +12,7 @@
     "triceps"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A plank-position mountain climber driving knee across the body. Works the abs and obliques, and raises your heart rate.",
   "instructions": [
     "Start in a high plank position with your hands directly under your shoulders and your body in a straight line.",
@@ -22,6 +23,24 @@
     "Maintain a steady breathing pattern throughout the exercise.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "femaleVariant": "0141",
   "textSource": "exercisedb"
 }

@@ -12,6 +12,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "hidden": true,
   "description": "A hold with a heavy weight in each hand, arms held out to the sides, building shoulder and grip endurance.",
   "instructions": [
     "Pick up a weight in each hand and stand tall.",

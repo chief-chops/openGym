@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A hooking kick with the lead leg that swings the heel across the target, building balance and hip control.",
   "instructions": [
     "Stand in a fighting stance with your hands up.",

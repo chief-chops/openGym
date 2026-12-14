@@ -9,6 +9,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "mergedInto": "0079",
   "description": "A standing wrist curl with an overhand grip. It builds the forearm extensors.",
   "instructions": [
     "Stand holding a barbell with an overhand grip.",
@@ -18,5 +19,14 @@
     "Lower slowly.",
     "Keep your arms still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

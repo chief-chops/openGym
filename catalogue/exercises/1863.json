@@ -1,6 +1,6 @@
 {
   "id": "1863",
-  "name": "lever cable rear pulldown",
+  "name": "machine behind the neck pulldown",
   "bodyPart": "back",
   "equipment": "leverage machine",
   "machineKind": "lat-pulldown",
@@ -19,5 +19,25 @@
     "Squeeze your shoulder blades together at the bottom.",
     "Return slowly to full stretch."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

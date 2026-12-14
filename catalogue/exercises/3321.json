@@ -10,6 +10,7 @@
     "trapezius"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A band version of the reverse fly that works the back of your shoulders and upper back, handy for posture.",
   "instructions": [
     "Hold the band in both hands in front of you with arms straight.",
@@ -18,5 +19,19 @@
     "Squeeze your shoulder blades together at the end.",
     "Return slowly to the start without letting the band snap back."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

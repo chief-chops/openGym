@@ -11,6 +11,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "hidden": true,
   "description": "A lying hip adduction hold squeezing a ball between the knees. It trains the inner thighs.",
   "instructions": [
     "Lie on your back with your knees bent.",
@@ -20,5 +21,23 @@
     "Release slowly.",
     "Repeat for several reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "adductors"
+    ],
+    "secondaries": [
+      "quadriceps",
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "adductors": 1,
+      "quadriceps": 0.3,
+      "gluteal": 0.2,
+      "hamstring": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

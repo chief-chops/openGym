@@ -9,6 +9,7 @@
     "wrist flexors"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A gentle wrist movement that tilts the hand toward the thumb side. It improves wrist mobility.",
   "instructions": [
     "Rest your forearm on a table with your hand off the edge.",

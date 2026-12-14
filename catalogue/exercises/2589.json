@@ -12,6 +12,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "0351",
   "description": "A classic lying extension that isolates the triceps by bending only at the elbows.",
   "instructions": [
     "Lie on a bench holding a dumbbell in each hand above your chest, palms facing in.",
@@ -20,5 +21,14 @@
     "Straighten your arms back to the start.",
     "Keep your elbows pointing at the ceiling."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

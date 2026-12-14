@@ -10,6 +10,7 @@
     "biceps"
   ],
   "category": "strength",
+  "mergedInto": "0227",
   "description": "A standing cable fly where your hands cross in front of the chest. It focuses on squeezing the pecs.",
   "instructions": [
     "Set the pulleys at a high position and grab a handle in each hand.",
@@ -18,5 +19,17 @@
     "Squeeze your chest as your hands cross.",
     "Return slowly to a stretch."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

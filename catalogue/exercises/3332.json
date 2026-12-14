@@ -10,6 +10,7 @@
     "lower abs"
   ],
   "category": "strength",
+  "mergedInto": "0832",
   "description": "A crunch over a stability ball while holding a weight, using the ball for a longer range of motion in your abs.",
   "instructions": [
     "Sit on a stability ball and walk your feet out until your back is supported.",
@@ -18,5 +19,17 @@
     "Curl up until your upper back clears the ball.",
     "Lower slowly back into the stretch and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A one-legged bridge with your heel planted that works the hamstrings and glutes.",
   "instructions": [
     "Lie on your back with one foot flat and the other leg raised.",
@@ -19,5 +20,21 @@
     "Lower slowly.",
     "Finish the reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

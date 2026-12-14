@@ -1,6 +1,6 @@
 {
   "id": "3913",
-  "name": "dumbbell one arm front raise",
+  "name": "dumbbell single arm front raise",
   "bodyPart": "shoulders",
   "equipment": "dumbbell",
   "target": "front delts",
@@ -19,6 +19,26 @@
     "Lower slowly.",
     "Switch arms after your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "side-delts",
+      "chest",
+      "trapezius",
+      "biceps",
+      "rear-delts"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "side-delts": 0.4,
+      "chest": 0.3,
+      "trapezius": 0.3,
+      "biceps": 0.2,
+      "rear-delts": 0.2
+    }
+  },
   "femaleVariant": "7430",
   "textSource": "opengym"
 }

@@ -11,6 +11,7 @@
     "front delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push-up where you pull a knee toward your chest on each rep. It adds core and conditioning work.",
   "instructions": [
     "Start in a plank with your hands under your shoulders.",
@@ -20,5 +21,23 @@
     "Return that foot to the plank.",
     "Alternate legs each rep."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

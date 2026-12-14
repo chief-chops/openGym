@@ -1,6 +1,6 @@
 {
   "id": "5099",
-  "name": "kettlebell unilateral farmers walk",
+  "name": "kettlebell carry single hand farmers",
   "bodyPart": "full body",
   "equipment": "kettlebell",
   "target": "forearms",
@@ -20,6 +20,24 @@
     "Walk for a set distance or time.",
     "Switch hands and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm",
+      "trapezius"
+    ],
+    "secondaries": [
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "forearm": 1,
+      "trapezius": 1,
+      "abs": 0.4,
+      "obliques": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "femaleVariant": "4529",
   "textSource": "opengym"
 }

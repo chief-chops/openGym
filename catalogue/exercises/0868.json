@@ -1,6 +1,6 @@
 {
   "id": "0868",
-  "name": "cable curl",
+  "name": "cable biceps curl",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "biceps",
@@ -18,6 +18,20 @@
     "Inhale and slowly lower the cable attachment back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "femaleVariant": "0156",
   "textSource": "exercisedb"
 }

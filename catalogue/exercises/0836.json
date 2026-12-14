@@ -9,6 +9,7 @@
     "quadriceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A crunch where your legs extend as you curl up, holding a weight. It hits the abs and lower abs hard.",
   "instructions": [
     "Lie on your back holding a weight at your chest.",
@@ -17,5 +18,17 @@
     "Bring your knees back in as you lower.",
     "Keep your lower back pressed to the floor."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

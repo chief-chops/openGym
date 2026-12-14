@@ -10,6 +10,7 @@
     "feet"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Press the top of your foot upward against resistance while seated. It strengthens the shin muscle.",
   "instructions": [
     "Sit with one foot resting flat and the other leg crossed over it.",
@@ -18,5 +19,14 @@
     "Pause at the top, then lower slowly.",
     "Finish your reps, then switch feet."
   ],
+  "muscleMap": {
+    "primaries": [
+      "tibialis"
+    ],
+    "secondaries": [],
+    "weights": {
+      "tibialis": 1
+    }
+  },
   "textSource": "opengym"
 }

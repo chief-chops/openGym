@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "From a plank with feet in the straps, you pull the knees in and curl the hips up, a direct ab move.",
   "instructions": [
     "Put your feet in the straps and set a straight-arm plank.",
@@ -19,5 +20,17 @@
     "Extend your legs back to plank slowly.",
     "Avoid dropping the hips as you return."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

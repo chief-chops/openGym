@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A band curl with a narrow hand position to emphasize the outer biceps.",
   "instructions": [
     "Stand on the band and grip it close to your feet with a narrow hold.",
@@ -17,5 +18,19 @@
     "Squeeze the top.",
     "Lower slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

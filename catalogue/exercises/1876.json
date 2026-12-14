@@ -1,6 +1,6 @@
 {
   "id": "1876",
-  "name": "lever lateral raise (plate loaded)",
+  "name": "plate loaded machine lateral raise",
   "bodyPart": "shoulders",
   "equipment": "leverage machine",
   "machineKind": "lateral-raise",
@@ -18,5 +18,23 @@
     "Pause at the top.",
     "Lower slowly to the start."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

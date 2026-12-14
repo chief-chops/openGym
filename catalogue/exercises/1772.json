@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A floor push-up variation that lifts the upper body with elbows close to your sides. Works the upper back and posture muscles.",
   "instructions": [
     "Start by lying face down on the ground with your legs extended and your hands placed directly under your shoulders.",
@@ -17,5 +18,23 @@
     "Slowly lower your body back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "exercisedb"
 }

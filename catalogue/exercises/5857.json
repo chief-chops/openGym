@@ -10,6 +10,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "mergedInto": "0294",
   "description": "A standard curl holding a kettlebell, which pulls the weight slightly forward of the hand. It builds the biceps and grip.",
   "instructions": [
     "Stand holding a kettlebell by the handle with both hands or one.",
@@ -18,5 +19,19 @@
     "Squeeze your biceps.",
     "Lower with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

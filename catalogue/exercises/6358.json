@@ -9,6 +9,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "mergedInto": "0126",
   "description": "Wrist curls with an EZ bar held in front of you, targeting the muscles on the underside of your forearms.",
   "instructions": [
     "Stand holding an EZ bar with an underhand grip, arms hanging in front.",
@@ -17,5 +18,14 @@
     "Squeeze at the top.",
     "Lower the bar slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

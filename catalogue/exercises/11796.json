@@ -8,6 +8,7 @@
     "rotator cuff"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A gentle shoulder mobility drill for external rotation.",
   "instructions": [
     "Stand tall with your elbow bent to 90 degrees at your side.",
@@ -16,5 +17,17 @@
     "Return slowly and repeat 8-12 times.",
     "Switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

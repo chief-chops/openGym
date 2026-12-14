@@ -10,6 +10,7 @@
     "rotator cuff"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated raise that combines a side raise and a front raise in one rep. It builds the delts from two angles.",
   "instructions": [
     "Sit tall on a bench holding light dumbbells at your sides.",
@@ -19,5 +20,25 @@
     "Lower and repeat.",
     "Avoid leaning back or swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "side-delts",
+      "chest",
+      "trapezius",
+      "biceps",
+      "rear-delts"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "side-delts": 0.4,
+      "chest": 0.3,
+      "trapezius": 0.3,
+      "biceps": 0.2,
+      "rear-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

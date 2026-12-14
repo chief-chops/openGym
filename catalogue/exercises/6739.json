@@ -18,5 +18,14 @@
     "Pause briefly at the top.",
     "Lower with control, then switch legs after your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [],
+    "weights": {
+      "gluteal": 1
+    }
+  },
   "textSource": "opengym"
 }

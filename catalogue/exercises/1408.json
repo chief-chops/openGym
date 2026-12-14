@@ -9,6 +9,7 @@
     "quadriceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Lie on your back with a band around your thighs and lift your hips. It strengthens the glutes and the outer hips.",
   "instructions": [
     "Lie on your back with your knees bent and feet flat on the ground.",
@@ -18,5 +19,21 @@
     "Pause for a moment at the top, then slowly lower your hips back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "With your heels on a ball and hips lifted, you curl it in with one leg. It hits the hamstrings and glutes hard.",
   "instructions": [
     "Lie on your back with one heel on the ball and the other leg raised.",
@@ -19,5 +20,21 @@
     "Extend the leg slowly back out.",
     "Finish the reps and switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "hamstring"
+    ],
+    "secondaries": [
+      "calves",
+      "gluteal",
+      "lower-back"
+    ],
+    "weights": {
+      "hamstring": 1,
+      "calves": 0.4,
+      "gluteal": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A simple hinge pattern drill using a pipe along your spine to check posture while you bend at the hips.",
   "instructions": [
     "Hold a PVC pipe vertically along your spine, one hand at the neck and one at the lower back.",

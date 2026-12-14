@@ -9,6 +9,7 @@
     "triceps"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A kneeling plank where you tap the opposite shoulder with one hand at a time. It trains the abs and shoulder stability.",
   "instructions": [
     "Start in a kneeling position with your hands on the ground, shoulder-width apart.",
@@ -17,5 +18,23 @@
     "Return the hand to the ground and repeat with the other hand.",
     "Continue alternating sides for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

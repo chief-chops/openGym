@@ -10,6 +10,7 @@
     "hip flexors"
   ],
   "category": "yoga",
+  "hidden": true,
   "description": "From hands and knees, you extend one leg back and curl the knee toward your nose. Works the abs and mobilizes the spine.",
   "instructions": [
     "Start on hands and knees with a neutral spine.",
@@ -18,5 +19,19 @@
     "Extend again and repeat for 6-8 reps.",
     "Switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "trapezius"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A band pull-apart with an overhand grip and arms at 90 degrees that hits the rear delts and upper back.",
   "instructions": [
     "Stand holding a band in front of you at shoulder height with an overhand grip.",
@@ -18,5 +19,17 @@
     "Squeeze your shoulder blades together.",
     "Return slowly to the start."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

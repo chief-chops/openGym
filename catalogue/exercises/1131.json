@@ -10,6 +10,7 @@
     "hamstrings"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A lunge stepping out to the side and across, with straps for support, training the glutes and inner thighs.",
   "instructions": [
     "Hold the handles and stand tall.",
@@ -19,5 +20,31 @@
     "Keep your knee in line with your toes.",
     "Switch sides after your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

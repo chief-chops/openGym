@@ -11,6 +11,7 @@
     "trapezius"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A raise lying face down on a bench or floor with one arm. It targets the lower and middle traps and shoulder blade control.",
   "instructions": [
     "Lie face down with one arm hanging or reaching overhead, thumb up.",
@@ -19,5 +20,25 @@
     "Pause at the top.",
     "Lower slowly, finish the reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "side-delts",
+      "chest",
+      "trapezius",
+      "biceps",
+      "rear-delts"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "side-delts": 0.4,
+      "chest": 0.3,
+      "trapezius": 0.3,
+      "biceps": 0.2,
+      "rear-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

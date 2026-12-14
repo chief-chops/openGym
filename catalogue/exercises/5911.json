@@ -1,6 +1,6 @@
 {
   "id": "5911",
-  "name": "safety bar good morning",
+  "name": "safety bar goodmorning",
   "bodyPart": "upper legs",
   "equipment": "barbell",
   "target": "hamstrings",
@@ -18,5 +18,23 @@
     "Keep your back flat and neck neutral.",
     "Drive your hips forward to stand tall."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "adductors",
+      "abs"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "adductors": 0.4,
+      "abs": 0.3
+    }
+  },
   "textSource": "opengym"
 }

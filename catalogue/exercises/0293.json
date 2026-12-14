@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "2325",
   "description": "A two-arm dumbbell row done bent over. You pull the weights to the chest to build the upper back.",
   "instructions": [
     "Stand with your feet shoulder-width apart, knees slightly bent, and hold a dumbbell in each hand with your palms facing your body.",
@@ -26,8 +27,23 @@
     "secondaries": [
       "biceps",
       "rear-delts",
-      "forearm"
-    ]
+      "trapezius",
+      "abs",
+      "forearm",
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2,
+      "gluteal": 0.2,
+      "hamstring": 0.2
+    }
   },
   "femaleVariant": "2482",
   "textSource": "exercisedb"

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "An incline push-up with a drop and explosive rebound. It builds chest power and quickness.",
   "instructions": [
     "Find an elevated surface, such as a bench or step, and place your hands shoulder-width apart on the edge.",
@@ -19,5 +20,23 @@
     "Jump off the edge of the surface, landing softly with your knees slightly bent.",
     "Repeat the push-up and depth jump for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "exercisedb"
 }

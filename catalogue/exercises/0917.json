@@ -9,6 +9,7 @@
     "biceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A curl with an overhand grip using a band. It builds the forearms and brachialis.",
   "instructions": [
     "Stand on the band and hold the ends with palms down.",
@@ -17,5 +18,19 @@
     "Lower slowly.",
     "Avoid swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

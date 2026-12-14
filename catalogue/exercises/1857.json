@@ -1,6 +1,6 @@
 {
   "id": "1857",
-  "name": "lever total abdominal crunch",
+  "name": "machine total abdominal crunch",
   "bodyPart": "waist",
   "equipment": "leverage machine",
   "machineKind": "ab-machine",
@@ -18,5 +18,17 @@
     "Pause at the bottom.",
     "Return slowly to the start without letting the weight drop."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

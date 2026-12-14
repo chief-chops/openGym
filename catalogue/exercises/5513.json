@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "calisthenics",
+  "mergedInto": "0830",
   "description": "Bench dip with your feet on a stability ball for extra instability, hammering the triceps.",
   "instructions": [
     "Sit on a bench edge with hands beside your hips and heels on a stability ball.",
@@ -17,5 +18,23 @@
     "Press back up until your arms are straight.",
     "Keep your shoulders down and the ball steady."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "triceps"
+    ],
+    "secondaries": [
+      "front-delts",
+      "abs",
+      "upper-back"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 1,
+      "front-delts": 0.5,
+      "abs": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

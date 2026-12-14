@@ -10,6 +10,7 @@
     "quadriceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A lying leg raise with the legs lifted straight up and lowered with control. Works the lower abs.",
   "instructions": [
     "Lie flat on your back with your legs extended and your arms by your sides.",
@@ -21,5 +22,16 @@
     "Raise your legs back up to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "exercisedb"
 }

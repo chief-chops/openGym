@@ -12,6 +12,7 @@
   "needs": [
     "bench"
   ],
+  "hidden": true,
   "description": "A chest fly with chains adding load.",
   "instructions": [
     "Lie on a bench with chains.",
@@ -21,5 +22,17 @@
     "Bring weights together.",
     "Keep elbows soft."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

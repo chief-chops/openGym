@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A hip hinge with a band across your shoulders. It strengthens the hamstrings, glutes and lower back.",
   "instructions": [
     "Stand on the band and loop it behind your neck across your shoulders.",
@@ -18,5 +19,23 @@
     "Stop when you feel a stretch in the hamstrings.",
     "Drive your hips forward to stand tall again."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "adductors",
+      "abs"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "adductors": 0.4,
+      "abs": 0.3
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A standing press angled upward using a band. It targets the upper chest.",
   "instructions": [
     "Anchor the band low behind you and hold the ends at your chest.",
@@ -18,5 +19,21 @@
     "Squeeze your chest at the top.",
     "Return slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.5,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A jump with a barbell on the back where you switch the front and back leg in the air. It builds leg power.",
   "instructions": [
     "Rest a light bar on your upper back and take a split stance.",
@@ -19,5 +20,21 @@
     "Land softly in the opposite split stance.",
     "Keep your torso upright and continue alternating."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "hamstrings"
   ],
   "category": "strength",
+  "mergedInto": "0763",
   "description": "A smith machine calf raise done with the bar in front of you. It targets the calves and the muscles around the shin.",
   "instructions": [
     "Adjust the smith machine bar to a height just below your shoulders.",
@@ -21,9 +22,12 @@
   ],
   "muscleMap": {
     "primaries": [
-      "calves"
+      "tibialis"
     ],
-    "secondaries": []
+    "secondaries": [],
+    "weights": {
+      "tibialis": 1
+    }
   },
   "textSource": "exercisedb"
 }

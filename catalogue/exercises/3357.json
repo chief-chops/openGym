@@ -11,6 +11,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "mergedInto": "0861",
   "description": "A floor seated cable row using a rope, which lets you pull the hands apart and squeeze the mid back.",
   "instructions": [
     "Sit on the floor facing a low cable with legs extended and the rope in your hands.",
@@ -19,5 +20,27 @@
     "Squeeze your shoulder blades together.",
     "Extend your arms slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "rear-delts",
+      "biceps",
+      "trapezius",
+      "forearm",
+      "lower-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "rear-delts": 0.5,
+      "biceps": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

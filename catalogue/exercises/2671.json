@@ -12,6 +12,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0761",
   "description": "A bent-over row on the smith machine with a narrow grip, working the lats and mid back.",
   "instructions": [
     "Set the bar at knee height and grip it with hands close together.",
@@ -20,5 +21,27 @@
     "Squeeze your back at the top.",
     "Lower the bar under control to full arm extension."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

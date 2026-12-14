@@ -10,6 +10,7 @@
     "hip flexors"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Seated, you hug one knee toward your chest and bend it. It mobilizes the hip and knee gently.",
   "instructions": [
     "Sit tall on a chair with feet flat.",
@@ -18,5 +19,21 @@
     "Hold for a moment, then release.",
     "Finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "hamstring"
+    ],
+    "secondaries": [
+      "calves",
+      "gluteal",
+      "lower-back"
+    ],
+    "weights": {
+      "hamstring": 1,
+      "calves": 0.4,
+      "gluteal": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

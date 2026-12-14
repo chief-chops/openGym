@@ -48,10 +48,10 @@ describe('what the user said becomes the workout Finish would have saved', () =>
   })
 
   it('a name the catalogue spells twice is a question with both answers, not the first of them', () => {
-    const r = build(profile(), { date: TODAY, exercises: [{ exercise: 'lever chest press', sets: [{ reps: 10, weight: 40 }] }] })
+    const r = build(profile(), { date: TODAY, exercises: [{ exercise: 'knee raise', sets: [{ reps: 10, weight: 40 }] }] })
     expect(r.workout).toBeUndefined()
-    expect(r.problems[0].candidates.map(c => c.id)).toEqual(['0576', '0577'])
-    expect(r.problems[0].candidates[0]).toMatchObject({ name: 'lever chest press', equipment: 'leverage machine' })
+    expect(r.problems[0].candidates.map(c => c.id)).toEqual(['2850', '4287'])
+    expect(r.problems[0].candidates[0]).toMatchObject({ name: 'knee raise', equipment: 'body weight' })
   })
 
   it('a name nothing matches offers the closest entries instead of inventing an exercise', () => {
@@ -200,9 +200,9 @@ describe('filed the way Finish files it', () => {
   })
 
   it('today, assisted: less help is the better set, and a warm-up with more help moves nothing', () => {
-    const S = profile({ exWeights: { 1432: { w: 25, d: '2026-10-13' } } })
-    appendLoggedWorkout(S, build(S, { date: TODAY, exercises: [{ exercise: '1432', sets: [{ reps: 8, weight: 35, warmup: true }, { reps: 8, weight: 20 }, { reps: 8, weight: 22.5 }] }] }), { now: NOW })
-    expect(S.exWeights['1432']).toEqual({ w: 20, d: TODAY })
+    const S = profile({ exWeights: { '0017': { w: 25, d: '2026-10-13' } } })
+    appendLoggedWorkout(S, build(S, { date: TODAY, exercises: [{ exercise: '0017', sets: [{ reps: 8, weight: 35, warmup: true }, { reps: 8, weight: 20 }, { reps: 8, weight: 22.5 }] }] }), { now: NOW })
+    expect(S.exWeights['0017']).toEqual({ w: 20, d: TODAY })
   })
 
   it('into the past: confirmed weights stay; badges are held against the history around it', () => {

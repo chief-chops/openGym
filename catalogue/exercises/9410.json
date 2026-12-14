@@ -1,6 +1,6 @@
 {
   "id": "9410",
-  "name": "barbell standing bent knee calf raise from deficit",
+  "name": "barbell standing bent knee calf raise deficit",
   "bodyPart": "lower legs",
   "equipment": "barbell",
   "target": "calves",
@@ -18,5 +18,14 @@
     "Press up onto your toes as high as you can.",
     "Pause briefly at the top, then lower slowly with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -11,6 +11,7 @@
     "triceps"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Hold a V sit and punch across your body. You train the abs and obliques while balancing.",
   "instructions": [
     "Sit with knees bent and lean back, lifting your feet off the floor.",
@@ -19,5 +20,16 @@
     "Return to center and punch with the other arm.",
     "Keep your chest tall and your balance steady."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

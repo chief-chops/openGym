@@ -9,6 +9,7 @@
     "quadriceps"
   ],
   "category": "calisthenics",
+  "mergedInto": "1060",
   "description": "A glute bridge held at the top while you alternate marching the knees. It trains the glutes and core stability.",
   "instructions": [
     "Lie flat on your back with your knees bent and feet flat on the ground.",
@@ -18,5 +19,21 @@
     "Continue alternating legs in a marching motion while maintaining the bridge position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "exercisedb"
 }

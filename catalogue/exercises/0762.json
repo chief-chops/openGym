@@ -1,6 +1,6 @@
 {
   "id": "0762",
-  "name": "smith rear delt row",
+  "name": "smith machine rear delt row",
   "bodyPart": "shoulders",
   "equipment": "smith machine",
   "machineKind": "smith",
@@ -24,10 +24,20 @@
       "rear-delts"
     ],
     "secondaries": [
+      "upper-back",
+      "biceps",
       "trapezius",
-      "lats",
-      "upper-back"
-    ]
+      "forearm",
+      "lats"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.6,
+      "biceps": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lats": 0.2
+    }
   },
   "textSource": "exercisedb"
 }

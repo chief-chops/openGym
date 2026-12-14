@@ -12,6 +12,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "hidden": true,
   "description": "A plank held on the knees. It's an easier version that builds core strength.",
   "instructions": [
     "Kneel and place your forearms on the floor under your shoulders.",
@@ -21,6 +22,24 @@
     "Hold for 20-45 seconds.",
     "Lower and rest."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "femaleVariant": "4996",
   "textSource": "opengym"
 }

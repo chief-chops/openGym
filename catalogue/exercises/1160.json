@@ -12,6 +12,7 @@
     "chest"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "A full-body move: squat, kick back to a plank, push-up, jump up. It builds endurance and strength.",
   "instructions": [
     "Start in a standing position with your feet shoulder-width apart.",

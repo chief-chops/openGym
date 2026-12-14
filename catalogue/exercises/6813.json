@@ -10,6 +10,7 @@
     "upper chest"
   ],
   "category": "strength",
+  "mergedInto": "0025",
   "description": "The barbell bench press seen from the side to check bar path and form. It builds the chest, shoulders and triceps.",
   "instructions": [
     "Lie on a bench with your eyes under the bar and feet planted.",
@@ -18,5 +19,21 @@
     "Touch lightly and press back up over your shoulders.",
     "Keep your shoulder blades pinched throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

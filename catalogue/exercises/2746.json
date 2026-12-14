@@ -1,6 +1,6 @@
 {
   "id": "2746",
-  "name": "lever abduction squat",
+  "name": "machine abduction squat",
   "bodyPart": "upper legs",
   "equipment": "leverage machine",
   "machineKind": "hip-abduction",
@@ -19,5 +19,31 @@
     "Push your knees slightly outward as you rise.",
     "Keep your core braced."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

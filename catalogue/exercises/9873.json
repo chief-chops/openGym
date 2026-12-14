@@ -10,6 +10,7 @@
     "rotator cuff"
   ],
   "category": "strength",
+  "mergedInto": "9874",
   "description": "A one-armed lying lateral raise across the body with a low cable. It isolates a single side delt and lets you fix imbalances.",
   "instructions": [
     "Lie on a flat bench next to a low pulley and take the handle with the far hand.",
@@ -19,5 +20,23 @@
     "Keep your torso still and your shoulder away from your ear.",
     "Finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

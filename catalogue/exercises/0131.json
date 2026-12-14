@@ -10,6 +10,7 @@
     "hip flexors"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A lying twist with bent knees while your upper back is on a stability ball. It trains the obliques and trunk control.",
   "instructions": [
     "Lie with your upper back on a stability ball and your knees bent at 90 degrees.",
@@ -19,5 +20,19 @@
     "Bring them back through the centre and rotate to the other side.",
     "Keep your shoulders square to the ceiling."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -16,6 +16,15 @@
     "Pause for a moment at the top, then slowly lower your heel back down below the step.",
     "Repeat for the desired number of repetitions, then switch to the other leg."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "femaleVariant": "2624",
   "textSource": "exercisedb"
 }

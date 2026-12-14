@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "strength",
+  "mergedInto": "0832",
   "description": "Crunching on a stability ball while holding a medicine ball adds range and load to the abs.",
   "instructions": [
     "Sit on the ball and roll down until your lower back is supported.",
@@ -18,5 +19,17 @@
     "Lower back over the ball with control.",
     "Keep your feet firmly on the floor."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

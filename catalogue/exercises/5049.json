@@ -12,6 +12,7 @@
     "hamstrings"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Face down, lift your chest and legs with arms in a W. It builds the lower back and upper back.",
   "instructions": [
     "Lie face down with elbows bent and hands by your head.",
@@ -20,5 +21,19 @@
     "Pull your shoulder blades together and hold for a second.",
     "Lower slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lower-back"
+    ],
+    "secondaries": [
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lower-back": 1,
+      "gluteal": 0.6,
+      "hamstring": 0.6
+    }
+  },
   "textSource": "opengym"
 }

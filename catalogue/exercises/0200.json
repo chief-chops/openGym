@@ -1,6 +1,6 @@
 {
   "id": "0200",
-  "name": "cable pushdown (with rope attachment)",
+  "name": "cable triceps pushdown rope attachment",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "triceps",
@@ -18,6 +18,15 @@
     "Pause for a moment, then inhale and slowly return to the starting position by allowing your elbows to flex.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "2438",
   "textSource": "exercisedb"
 }

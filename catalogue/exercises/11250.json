@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "0227",
   "description": "A standing cable fly that trains your chest through a wide hugging arc. The constant cable tension keeps the muscle working.",
   "instructions": [
     "Set both pulleys at shoulder height and hold a handle in each hand.",
@@ -17,5 +18,17 @@
     "Squeeze your chest for a moment.",
     "Open your arms slowly until you feel a stretch."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "mergedInto": "5090",
   "description": "A standing v-bar cable row with a twist. You pull and rotate the torso a little to work the upper back and the core.",
   "instructions": [
     "Attach a v-bar attachment to a cable machine at chest height.",
@@ -24,26 +25,24 @@
   ],
   "muscleMap": {
     "primaries": [
+      "lats",
       "upper-back"
     ],
     "secondaries": [
       "biceps",
       "rear-delts",
-      "forearm",
       "trapezius",
-      "chest",
-      "triceps",
-      "lats"
+      "abs",
+      "forearm"
     ],
     "weights": {
-      "lats": 0.4,
+      "lats": 1,
       "upper-back": 1,
-      "biceps": 0.4,
-      "rear-delts": 0.4,
-      "forearm": 0.4,
-      "trapezius": 0.4,
-      "chest": 0,
-      "triceps": 0
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
     }
   },
   "textSource": "exercisedb"

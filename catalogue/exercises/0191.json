@@ -10,6 +10,7 @@
     "trapezius"
   ],
   "category": "strength",
+  "mergedInto": "4122",
   "description": "A one-arm cable raise done bent over, moving the arm out to the side. It works the upper back and rear shoulder with a controlled sweep.",
   "instructions": [
     "Stand with your feet shoulder-width apart, facing a cable machine.",
@@ -19,6 +20,20 @@
     "Slowly bring your arm back to the starting position, maintaining control throughout the movement.",
     "Repeat for the desired number of repetitions, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "femaleVariant": "2513",
   "textSource": "exercisedb"
 }

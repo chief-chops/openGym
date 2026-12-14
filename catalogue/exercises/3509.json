@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A seated leg tuck, with legs pulled in then extended out. It trains the lower abs and hip flexors.",
   "instructions": [
     "Sit on the floor, hands behind you for support.",
@@ -19,6 +20,17 @@
     "Keep your back long and your core tight.",
     "Breathe steadily."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "femaleVariant": "4274",
   "textSource": "opengym"
 }

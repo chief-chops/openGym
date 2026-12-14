@@ -1,6 +1,6 @@
 {
   "id": "0303",
-  "name": "dumbbell decline hammer press",
+  "name": "dumbbell decline neutral grip bench press",
   "bodyPart": "chest",
   "equipment": "dumbbell",
   "target": "pectorals",
@@ -17,5 +17,21 @@
     "Press the dumbbells back up to the starting position, fully extending your arms.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.2,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

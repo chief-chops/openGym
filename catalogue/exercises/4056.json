@@ -11,6 +11,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "0276",
   "description": "Dead bug holding a stability ball between hands and knees. It builds deep core control.",
   "instructions": [
     "Lie on your back and hold the ball above your chest with your knees raised.",
@@ -19,6 +20,24 @@
     "Return to the center.",
     "Alternate sides slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "femaleVariant": "8508",
   "textSource": "opengym"
 }

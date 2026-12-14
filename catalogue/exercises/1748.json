@@ -1,6 +1,6 @@
 {
   "id": "1748",
-  "name": "ez bar lying close grip triceps extension behind head",
+  "name": "ez-barbell close grip behind the neck skullcrusher",
   "bodyPart": "upper arms",
   "equipment": "ez barbell",
   "target": "triceps",
@@ -19,5 +19,14 @@
     "Pause for a moment, then extend your arms back up to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "exercisedb"
 }

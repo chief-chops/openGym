@@ -9,6 +9,7 @@
     "rear delts"
   ],
   "category": "rehab",
+  "hidden": true,
   "description": "Holding a towel behind your back to rotate the shoulder outward. It improves shoulder control.",
   "instructions": [
     "Stand tall holding a towel behind your back with both hands.",
@@ -17,5 +18,17 @@
     "Hold briefly and release.",
     "Finish your reps, then switch hands."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

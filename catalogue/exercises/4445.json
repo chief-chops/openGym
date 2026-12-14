@@ -10,6 +10,7 @@
     "trapezius"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated band pull toward the face that targets the rear delts and upper back. Good for shoulder health and posture.",
   "instructions": [
     "Anchor a band at chest height and sit facing it, holding the ends with both hands.",
@@ -19,5 +20,25 @@
     "Pause briefly, then return slowly with control.",
     "Keep your ribs down and avoid leaning back."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back",
+      "biceps",
+      "trapezius",
+      "forearm",
+      "lats"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.6,
+      "biceps": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lats": 0.2
+    }
+  },
   "textSource": "opengym"
 }

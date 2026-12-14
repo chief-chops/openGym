@@ -9,6 +9,7 @@
     "lower abs"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A Russian twist with a dumbbell and your feet lifted off the floor. It strongly challenges the obliques and balance.",
   "instructions": [
     "Sit down and lean back slightly with a dumbbell held in both hands.",
@@ -17,5 +18,19 @@
     "Twist to the other side in a controlled way.",
     "Keep your chest up and your back long."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

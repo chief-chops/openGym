@@ -11,6 +11,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "mergedInto": "1313",
   "description": "A single-arm row on a seated machine. It lets you load one side of the back at a time.",
   "instructions": [
     "Sit at the machine with your chest on the pad and grab one handle.",
@@ -19,5 +20,27 @@
     "Squeeze your shoulder blade, then return slowly.",
     "Finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "rear-delts",
+      "biceps",
+      "trapezius",
+      "forearm",
+      "lower-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "rear-delts": 0.5,
+      "biceps": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

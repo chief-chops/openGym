@@ -1,6 +1,6 @@
 {
   "id": "4017",
-  "name": "dumbbell standing single spider curl",
+  "name": "dumbbell standing single arm spider biceps curl",
   "bodyPart": "upper arms",
   "equipment": "dumbbell",
   "target": "biceps",
@@ -17,5 +17,19 @@
     "Squeeze.",
     "Lower and switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

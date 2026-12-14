@@ -10,6 +10,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Lying on your back, you loop a towel around your feet and curl it with a hammer grip. It trains your biceps.",
   "instructions": [
     "Lie on your back and loop a towel around both feet.",
@@ -18,5 +19,19 @@
     "Pause, then slowly extend your arms.",
     "Keep your elbows near your sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

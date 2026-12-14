@@ -11,6 +11,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A squat while holding the band out in front of you against sideways pull. It trains your legs and anti-rotation core strength.",
   "instructions": [
     "Anchor the band at chest height and stand side-on to it.",
@@ -19,5 +20,31 @@
     "Stand back up while holding the band steady.",
     "Complete your reps, then turn around and repeat on the other side."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

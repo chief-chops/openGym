@@ -1,6 +1,6 @@
 {
   "id": "1415",
-  "name": "dumbbell one arm seated neutral wrist curl",
+  "name": "dumbbell seated single arm neutral wrist curl",
   "bodyPart": "lower arms",
   "equipment": "dumbbell",
   "target": "forearms",
@@ -17,6 +17,15 @@
     "Lower it slowly as far as is comfortable.",
     "Finish the reps, then switch hands."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "femaleVariant": "2685",
   "textSource": "exercisedb"
 }

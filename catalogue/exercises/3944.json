@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A seated crunch where you bring one knee and the opposite elbow together, then switch sides. It works the abs and obliques.",
   "instructions": [
     "Sit on the floor, lean back slightly and lift your feet.",
@@ -17,5 +18,17 @@
     "Return and repeat on the other side.",
     "Keep your chest open and move with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

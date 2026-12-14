@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A push up followed by a quick kick of one leg through underneath your body. It builds chest strength with coordination.",
   "instructions": [
     "Start in a push up position with hands under your shoulders.",
@@ -19,5 +20,23 @@
     "Repeat the push up and kick on the other side.",
     "Stay controlled and keep your core braced."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

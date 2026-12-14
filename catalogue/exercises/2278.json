@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "1300",
   "description": "A decline-angle machine press that emphasises the lower part of the chest.",
   "instructions": [
     "Adjust the seat and sit with your back against the pad.",
@@ -19,5 +20,21 @@
     "Return slowly under control.",
     "Repeat for the planned reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.2,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

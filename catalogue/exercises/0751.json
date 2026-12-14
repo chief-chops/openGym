@@ -1,6 +1,6 @@
 {
   "id": "0751",
-  "name": "smith close-grip bench press",
+  "name": "smith machine close grip bench press",
   "bodyPart": "upper arms",
   "equipment": "smith machine",
   "machineKind": "smith",
@@ -25,13 +25,13 @@
     "secondaries": [
       "chest",
       "front-delts",
-      "biceps"
+      "abs"
     ],
     "weights": {
       "triceps": 1,
-      "chest": 0.4,
+      "chest": 0.8,
       "front-delts": 0.4,
-      "biceps": 0
+      "abs": 0.2
     }
   },
   "textSource": "exercisedb"

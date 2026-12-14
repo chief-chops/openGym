@@ -1,6 +1,6 @@
 {
   "id": "2327",
-  "name": "dumbbell reverse grip row (female)",
+  "name": "dumbbell supinated grip row",
   "bodyPart": "back",
   "equipment": "dumbbell",
   "target": "upper back",
@@ -17,5 +17,27 @@
     "Squeeze your shoulder blades at the top.",
     "Lower slowly until your arms are straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "trapezius",
+      "rear-delts",
+      "forearm",
+      "lower-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.6,
+      "trapezius": 0.4,
+      "rear-delts": 0.3,
+      "forearm": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

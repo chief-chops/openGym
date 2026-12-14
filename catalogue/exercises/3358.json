@@ -10,6 +10,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "mergedInto": "7583",
   "description": "A lat pulldown done from the floor with a neutral grip, focusing on the lats.",
   "instructions": [
     "Kneel or sit on the floor under a high cable with a parallel grip handle.",
@@ -18,5 +19,25 @@
     "Drive your elbows down and back.",
     "Return slowly to full arm extension."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

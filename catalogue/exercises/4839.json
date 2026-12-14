@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A dead bug with a band around the feet that adds resistance for the legs. It trains the lower abs and anti-extension control.",
   "instructions": [
     "Lie on your back with a band around your feet and legs bent over your hips.",
@@ -18,5 +19,23 @@
     "Return it and switch legs.",
     "Keep your ribs down and your core braced."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

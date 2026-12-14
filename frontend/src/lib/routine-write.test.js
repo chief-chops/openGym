@@ -17,7 +17,7 @@ describe('createRoutine', () => {
     const r = createRoutine(S, { name: 'Legs', exercises: [{ exercise: 'squat', sets: 5, reps: 5, weight: 100, rest_sec: 150 }, { exercise: 'plank', seconds: 60 }], weekdays: ['tuesday', 5] }, { id: 'n1' })
     expect(r.problems).toBeUndefined()
     expect(r.routine).toEqual({ id: 'n1', name: 'Legs', emoji: 'figureStrength', ex: [
-      { id: '0043', sets: 5, reps: 5, weight: 100, mode: 'reps', restSec: 150 },
+      { id: '3593', sets: 5, reps: 5, weight: 100, mode: 'reps', restSec: 150 },
       { id: '0463', sets: 3, sec: 60, weight: 0, mode: 'time', bodyweight: true },
     ] })
     expect(S.routines).toHaveLength(2)
@@ -31,7 +31,7 @@ describe('createRoutine', () => {
   test('every problem at once, and nothing changed', () => {
     const S = base()
     const before = JSON.stringify(S)
-    const r = createRoutine(S, { name: 'Push', exercises: [{ exercise: 'lever chest press' }, { exercise: 'squat', reps: 5, seconds: 30 }, { exercise: 'squat', sets: 99 }], weekdays: ['someday'] })
+    const r = createRoutine(S, { name: 'Push', exercises: [{ exercise: 'knee raise' }, { exercise: 'squat', reps: 5, seconds: 30 }, { exercise: 'squat', sets: 99 }], weekdays: ['someday'] })
     expect(r.routine).toBeUndefined()
     expect(r.problems.map(p => p.field)).toEqual(['name', 'exercises[0].exercise', 'exercises[1]', 'exercises[2].sets', 'weekdays'])
     expect(r.problems[1].candidates.length).toBeGreaterThan(1)

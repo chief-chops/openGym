@@ -1,6 +1,6 @@
 {
   "id": "1571",
-  "name": "lever one leg extension",
+  "name": "machine single leg leg extension",
   "bodyPart": "upper legs",
   "equipment": "leverage machine",
   "machineKind": "leg-extension",
@@ -17,5 +17,14 @@
     "Squeeze your quad at the top.",
     "Lower slowly, finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "quadriceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "quadriceps": 1
+    }
+  },
   "textSource": "opengym"
 }

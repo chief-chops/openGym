@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A squat jump with a band around the thighs to keep the knees driving outward.",
   "instructions": [
     "Place the band above your knees and stand with feet shoulder-width.",
@@ -20,5 +21,31 @@
     "Keep your knees pressing out against the band.",
     "Repeat for the planned reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

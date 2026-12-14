@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0832",
   "description": "A crunch on a bosu ball. The unstable surface asks more from your core.",
   "instructions": [
     "Sit on the bosu ball and lie back so it supports your lower back.",
@@ -17,5 +18,17 @@
     "Hold the top briefly.",
     "Lower slowly and keep your feet planted."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

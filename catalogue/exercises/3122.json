@@ -10,6 +10,7 @@
     "side delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated shoulder press using a resistance band. Builds the shoulders and triceps.",
   "instructions": [
     "Sit on a chair or bench with your back straight and feet flat on the ground.",
@@ -18,6 +19,24 @@
     "Pause for a moment at the top, then slowly lower the band back down to shoulder level.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "femaleVariant": "3133",
   "textSource": "exercisedb"
 }

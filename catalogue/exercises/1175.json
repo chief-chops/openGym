@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0336",
   "description": "A lunge with a forward torso lean that shifts more of the load onto the glutes and hamstrings.",
   "instructions": [
     "Hold a dumbbell in each hand and stand tall with your feet hip width apart.",
@@ -18,5 +19,31 @@
     "Push through the front heel to return to standing.",
     "Alternate legs or finish all reps on one side before switching."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

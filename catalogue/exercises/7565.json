@@ -13,6 +13,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "1316",
   "description": "Pullover with slightly bent arms using a barbell for lats and chest.",
   "instructions": [
     "Lie on a bench holding a barbell above your chest.",
@@ -21,5 +22,23 @@
     "Pull it back over your chest.",
     "Keep your ribs down."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "lats"
+    ],
+    "secondaries": [
+      "abs",
+      "triceps",
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "lats": 1,
+      "abs": 0.4,
+      "triceps": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

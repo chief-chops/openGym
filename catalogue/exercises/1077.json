@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Standing leg raise to the side with one foot in a strap. It works the outer hip and stability muscles.",
   "instructions": [
     "Put one foot in a strap and stand tall on the other leg, holding the anchor for balance.",
@@ -18,5 +19,14 @@
     "Bring it back under control.",
     "Finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [],
+    "weights": {
+      "gluteal": 1
+    }
+  },
   "textSource": "opengym"
 }

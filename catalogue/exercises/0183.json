@@ -1,6 +1,6 @@
 {
   "id": "0183",
-  "name": "cable lying curl",
+  "name": "cable lying biceps curl",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "biceps",
@@ -18,5 +18,19 @@
     "Lower with control to full extension.",
     "Keep your elbows pointing upward and your back flat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

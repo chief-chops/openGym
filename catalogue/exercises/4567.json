@@ -1,6 +1,6 @@
 {
   "id": "4567",
-  "name": "cable bent over single arm neutral grip kickback with rope attachment",
+  "name": "cable bent over single arm triceps kickback rope attachment",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "triceps",
@@ -18,6 +18,15 @@
     "Squeeze at the end of the motion.",
     "Lower slowly, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "9724",
   "textSource": "opengym"
 }

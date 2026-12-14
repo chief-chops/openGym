@@ -1,6 +1,6 @@
 {
   "id": "8881",
-  "name": "cable forearm pronation",
+  "name": "cable wrist pronation",
   "bodyPart": "lower arms",
   "equipment": "cable",
   "target": "forearms",
@@ -18,5 +18,14 @@
     "Keep your elbow still and move only the forearm.",
     "Complete your reps and switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

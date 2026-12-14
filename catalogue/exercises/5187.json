@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "A burpee with a push-up that finishes in a long forward jump. It is a tough full-body conditioning move.",
   "instructions": [
     "Stand tall, then squat and place your hands on the floor.",

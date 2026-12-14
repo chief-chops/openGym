@@ -1,6 +1,6 @@
 {
   "id": "1031",
-  "name": "lever standing hip extension",
+  "name": "machine hip extension",
   "bodyPart": "upper legs",
   "equipment": "leverage machine",
   "machineKind": "glute-machine",
@@ -18,6 +18,20 @@
     "Return slowly to the start.",
     "Keep your torso upright without arching your back. Finish the reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.4,
+      "lower-back": 0.2
+    }
+  },
   "femaleVariant": "3649",
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lift your hips off the floor with your legs raised. It focuses on the lower abs.",
   "instructions": [
     "Lie on your back with your legs raised.",
@@ -17,5 +18,17 @@
     "Lower with control.",
     "Avoid swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "hip-flexors"
+    ],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 0.4
+    }
+  },
   "textSource": "opengym"
 }

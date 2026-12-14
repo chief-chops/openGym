@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A step-up performed side-on to the bench. It works the glutes and quads while challenging your balance.",
   "instructions": [
     "Stand sideways next to a bench or step.",
@@ -18,5 +19,21 @@
     "Bring your other foot up to meet it.",
     "Step back down with control, finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

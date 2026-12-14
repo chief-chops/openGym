@@ -10,6 +10,7 @@
     "grip muscles"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push up supported on your fingertips. It challenges the hands and forearms as well as the chest.",
   "instructions": [
     "Get into a high plank on your fingertips.",
@@ -18,5 +19,23 @@
     "Press up.",
     "Reduce the range if your fingers tire."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

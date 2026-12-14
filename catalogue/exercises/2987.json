@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A weighted close-grip chin-up on a dip cage. Builds the lats, biceps and upper back.",
   "instructions": [
     "Stand in front of the dip cage and grab the parallel bars with an underhand grip, hands shoulder-width apart.",
@@ -18,5 +19,27 @@
     "Slowly lower your body back down to the starting position, fully extending your arms.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

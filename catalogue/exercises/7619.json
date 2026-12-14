@@ -12,6 +12,7 @@
     "core"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "A burpee that finishes with a jumping jack. It raises your heart rate and works the whole body.",
   "instructions": [
     "Stand with your feet shoulder-width apart.",

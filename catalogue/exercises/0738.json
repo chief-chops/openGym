@@ -9,6 +9,7 @@
     "hamstrings"
   ],
   "category": "strength",
+  "mergedInto": "1391",
   "description": "On a 45 degree sled, you press the platform with your toes. Isolates the calves.",
   "instructions": [
     "Adjust the sled machine to a 45-degree angle.",
@@ -18,9 +19,12 @@
     "Repeat for the desired number of repetitions."
   ],
   "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
     "weights": {
-      "calves": 1,
-      "hamstring": 0
+      "calves": 1
     }
   },
   "textSource": "exercisedb"

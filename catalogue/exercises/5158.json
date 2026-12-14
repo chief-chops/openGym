@@ -10,6 +10,7 @@
     "groin"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "From a plank, slide your feet apart and together on towels. It works the core and hips without any impact.",
   "instructions": [
     "Put your feet on towels on a smooth floor and get into a high plank.",
@@ -18,5 +19,23 @@
     "Slide them back together.",
     "Keep your hips level and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

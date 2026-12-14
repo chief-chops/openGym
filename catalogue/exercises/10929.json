@@ -9,6 +9,7 @@
     "rotator cuff"
   ],
   "category": "rehab",
+  "hidden": true,
   "description": "A towel slide that rotates the shoulder inward. It works the rotator cuff gently.",
   "instructions": [
     "Stand side-on to a wall with a towel under your forearm.",
@@ -17,5 +18,17 @@
     "Return slowly.",
     "Finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "chest"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "chest": 0.4
+    }
+  },
   "textSource": "opengym"
 }

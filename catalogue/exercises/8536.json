@@ -9,6 +9,7 @@
     "ankles"
   ],
   "category": "calisthenics",
+  "mergedInto": "9803",
   "description": "A wall-supported toe raise that strengthens the muscles at the front of the shins.",
   "instructions": [
     "Stand with your back against a wall and your feet a bit in front of you.",
@@ -17,5 +18,14 @@
     "Lower slowly to the floor.",
     "Keep the movement smooth and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "tibialis"
+    ],
+    "secondaries": [],
+    "weights": {
+      "tibialis": 1
+    }
+  },
   "textSource": "opengym"
 }

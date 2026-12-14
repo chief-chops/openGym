@@ -1,6 +1,6 @@
 {
   "id": "4862",
-  "name": "barbell standing snatch grip shrug",
+  "name": "barbell snatch grip shrug",
   "bodyPart": "back",
   "equipment": "barbell",
   "target": "traps",
@@ -19,5 +19,21 @@
     "Pause at the top.",
     "Lower slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "trapezius"
+    ],
+    "secondaries": [
+      "forearm",
+      "upper-back",
+      "lower-back"
+    ],
+    "weights": {
+      "trapezius": 1,
+      "forearm": 0.4,
+      "upper-back": 0.4,
+      "lower-back": 0.3
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "biceps"
   ],
   "category": "strength",
+  "mergedInto": "0319",
   "description": "A fly on an incline bench using kettlebells. It stretches and works the upper chest.",
   "instructions": [
     "Lie on an incline bench holding a kettlebell in each hand above your chest.",
@@ -18,5 +19,17 @@
     "Squeeze the chest to bring the weights back together.",
     "Control the weights and keep your wrists stable."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "3668",
   "description": "A floor press with kettlebells. The floor limits range and keeps the focus on the chest and triceps.",
   "instructions": [
     "Lie on the floor holding a kettlebell in each hand at chest level.",
@@ -18,5 +19,21 @@
     "Lower until your upper arms touch the floor.",
     "Press again."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

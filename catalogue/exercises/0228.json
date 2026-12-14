@@ -1,6 +1,6 @@
 {
   "id": "0228",
-  "name": "cable standing hip extension",
+  "name": "cable hip extension",
   "bodyPart": "upper legs",
   "equipment": "cable",
   "target": "glutes",
@@ -24,8 +24,14 @@
       "gluteal"
     ],
     "secondaries": [
-      "hamstring"
-    ]
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.4,
+      "lower-back": 0.2
+    }
   },
   "textSource": "exercisedb"
 }

@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Seated on a bench or floor, you lift one straight leg to train the hip flexors and thigh. It is a simple core and leg exercise.",
   "instructions": [
     "Sit tall on the edge of a bench with your hands beside you.",
@@ -18,5 +19,16 @@
     "Keep your back straight and your core tight.",
     "Finish all reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

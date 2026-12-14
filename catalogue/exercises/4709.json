@@ -11,6 +11,7 @@
     "triceps"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A jump with a shooting arm motion that trains explosive legs and coordination.",
   "instructions": [
     "Stand in an athletic stance with hands at chest height.",
@@ -19,5 +20,21 @@
     "Land softly with bent knees.",
     "Reset and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

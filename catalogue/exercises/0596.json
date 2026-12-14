@@ -10,6 +10,7 @@
     "trapezius"
   ],
   "category": "strength",
+  "mergedInto": "1030",
   "description": "Seated on a machine, you bring the handles together in front of you with arms nearly straight. Isolates the chest.",
   "instructions": [
     "Adjust the seat height and position yourself on the machine with your back against the pad.",
@@ -24,15 +25,11 @@
       "chest"
     ],
     "secondaries": [
-      "front-delts",
-      "biceps",
-      "serratus"
+      "front-delts"
     ],
     "weights": {
       "chest": 1,
-      "front-delts": 0.4,
-      "serratus": 0.4,
-      "biceps": 0
+      "front-delts": 0.3
     }
   },
   "femaleVariant": "2255",

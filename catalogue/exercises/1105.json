@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "From a plank with feet in straps, you twist the hips side to side. It trains the obliques.",
   "instructions": [
     "Start in a plank with your feet in the straps.",
@@ -18,5 +19,19 @@
     "Rotate to the other side.",
     "Keep your shoulders steady."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

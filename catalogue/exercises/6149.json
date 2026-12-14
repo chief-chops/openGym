@@ -10,6 +10,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "mergedInto": "3687",
   "description": "A curl where the elbows move back and the dumbbells drag up along your torso. It hits the biceps with less shoulder help.",
   "instructions": [
     "Sit holding dumbbells with your palms forward.",
@@ -19,5 +20,19 @@
     "Squeeze at the top.",
     "Lower with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

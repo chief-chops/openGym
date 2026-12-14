@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A weighted crunch with a rotation done on a bench that trains the abs and obliques.",
   "instructions": [
     "Lie back on a bench with your knees bent and a weight held on your chest.",
@@ -17,5 +18,17 @@
     "Lower back down slowly without letting go of tension.",
     "Alternate sides each rep."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

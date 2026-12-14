@@ -9,6 +9,7 @@
     "hamstrings"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A back extension with band resistance. It strengthens the lower back and glutes.",
   "instructions": [
     "Anchor the band and secure it across your upper back.",
@@ -17,5 +18,19 @@
     "Squeeze your glutes at the top.",
     "Lower slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lower-back"
+    ],
+    "secondaries": [
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lower-back": 1,
+      "gluteal": 0.6,
+      "hamstring": 0.6
+    }
+  },
   "textSource": "opengym"
 }

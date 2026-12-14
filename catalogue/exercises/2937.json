@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A rollout on a stability ball with a rounded back that trains the abs hard.",
   "instructions": [
     "Kneel in front of a stability ball with forearms on top.",
@@ -18,5 +19,25 @@
     "Pull it back using your abs.",
     "Keep your hips from sagging and move slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "lats",
+      "obliques",
+      "triceps",
+      "gluteal",
+      "hip-flexors"
+    ],
+    "weights": {
+      "abs": 1,
+      "lats": 0.4,
+      "obliques": 0.4,
+      "triceps": 0.4,
+      "gluteal": 0.2,
+      "hip-flexors": 0.2
+    }
+  },
   "textSource": "opengym"
 }

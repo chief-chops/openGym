@@ -1,6 +1,6 @@
 {
   "id": "0572",
-  "name": "lever assisted chin-up",
+  "name": "assisted chin-up",
   "bodyPart": "back",
   "equipment": "leverage machine",
   "machineKind": "assisted-pullup",
@@ -18,5 +18,27 @@
     "Bring your chin above the handles.",
     "Lower slowly until your arms are straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.6,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

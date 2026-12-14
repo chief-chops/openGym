@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A bodyweight biceps curl on suspension straps. It builds the biceps.",
   "instructions": [
     "Hold the straps and lean back.",
@@ -19,5 +20,19 @@
     "Lower slowly.",
     "Keep your body straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

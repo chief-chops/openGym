@@ -8,6 +8,7 @@
     "abdominals"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A crunch with a rotation that adds work for the obliques on top of the abs.",
   "instructions": [
     "Lie on your back with knees bent and hands lightly behind your head.",
@@ -16,6 +17,18 @@
     "Lower with control and repeat on the other side.",
     "Avoid pulling on your neck."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "femaleVariant": "0824",
   "textSource": "opengym"
 }

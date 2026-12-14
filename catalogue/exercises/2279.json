@@ -10,6 +10,7 @@
     "glutes"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "A stationary bike session at a brisk pace, similar to running in effort, to build heart and leg endurance.",
   "instructions": [
     "Adjust the seat so your knees stay slightly bent at the bottom of the stroke.",

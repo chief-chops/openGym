@@ -1,6 +1,6 @@
 {
   "id": "7592",
-  "name": "cable incline rear delt fly with back support",
+  "name": "cable incline rear delt fly back supported",
   "bodyPart": "shoulders",
   "equipment": "cable",
   "target": "rear delts",
@@ -18,5 +18,19 @@
     "Pause and squeeze your rear delts.",
     "Lower slowly without swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

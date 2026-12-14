@@ -1,6 +1,6 @@
 {
   "id": "3186",
-  "name": "barbell military press (with hanging band technique)",
+  "name": "barbell shoulder press hang-bands",
   "bodyPart": "shoulders",
   "equipment": "barbell",
   "target": "front delts",
@@ -21,5 +21,25 @@
     "Lower it slowly back to your shoulders.",
     "Use a lighter load and keep the bar steady."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "opengym"
 }

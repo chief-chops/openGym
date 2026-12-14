@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "1313",
   "description": "A one arm row pulling the loaded end of a barbell anchored at the floor. It works the lats and upper back one side at a time.",
   "instructions": [
     "Anchor one end of a barbell in a corner or landmine and load the other end.",
@@ -17,5 +18,31 @@
     "Row the bar toward your hip, keeping your elbow close to your side.",
     "Lower slowly, finish the reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm",
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2,
+      "gluteal": 0.2,
+      "hamstring": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -9,6 +9,7 @@
     "rear delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A body weight row under a low bar with a narrow underhand grip. It emphasises the biceps and the upper back.",
   "instructions": [
     "Set a bar at about waist height and lie underneath it.",
@@ -17,6 +18,28 @@
     "Pull your chest up to the bar, keeping your elbows close to your sides.",
     "Lower slowly until your arms are straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "femaleVariant": "2694",
   "textSource": "exercisedb"
 }

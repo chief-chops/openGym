@@ -10,6 +10,7 @@
     "triceps"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Move between a forearm plank and a high plank, one arm at a time, to train the core and shoulders.",
   "instructions": [
     "Start in a forearm plank with body in a straight line.",
@@ -18,5 +19,23 @@
     "Keep your hips steady and avoid rocking side to side.",
     "Alternate which arm leads each rep."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

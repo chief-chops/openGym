@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0206",
   "description": "A standing curl with an overhand grip on a cable SZ bar. It targets the brachialis and forearms.",
   "instructions": [
     "Attach an SZ bar to a low pulley and grip it overhand with your hands shoulder-width apart.",
@@ -17,5 +18,19 @@
     "Pause at the top.",
     "Lower slowly and keep your torso still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

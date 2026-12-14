@@ -1,6 +1,6 @@
 {
   "id": "0016",
-  "name": "assisted prone hamstring",
+  "name": "assisted prone hamstring curl",
   "bodyPart": "upper legs",
   "equipment": "assisted",
   "machineKind": "none",
@@ -18,5 +18,21 @@
     "Pause for a moment at the top, then slowly lower your legs back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "hamstring"
+    ],
+    "secondaries": [
+      "calves",
+      "gluteal",
+      "lower-back"
+    ],
+    "weights": {
+      "hamstring": 1,
+      "calves": 0.4,
+      "gluteal": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

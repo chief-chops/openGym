@@ -11,6 +11,7 @@
     "feet"
   ],
   "category": "strength",
+  "mergedInto": "0773",
   "description": "A standing calf raise under the Smith bar with the balls of your feet on a block. The block lets you stretch deeper.",
   "instructions": [
     "Place a block under the Smith bar and rest the bar on your upper back.",
@@ -19,5 +20,14 @@
     "Rise onto your toes as high as you can.",
     "Pause at the top, then lower slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "inner thighs"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A sit-up with the legs in a frog position that works the abs and hip flexors.",
   "instructions": [
     "Lie on your back with the soles of your feet together and knees falling out.",
@@ -19,5 +20,16 @@
     "Lower with control.",
     "Avoid pulling on your neck."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

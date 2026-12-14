@@ -8,6 +8,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A triceps kickback with a band. It isolates the back of the upper arm.",
   "instructions": [
     "Stand on the band, hinge forward and hold the ends.",
@@ -16,5 +17,14 @@
     "Squeeze your triceps at the top.",
     "Bend slowly to return."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

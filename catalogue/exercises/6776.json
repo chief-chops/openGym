@@ -1,6 +1,6 @@
 {
   "id": "6776",
-  "name": "cable standing single delt row",
+  "name": "cable standing single arm rear delt row",
   "bodyPart": "shoulders",
   "equipment": "cable",
   "target": "rear delts",
@@ -18,5 +18,25 @@
     "Squeeze the rear shoulder at the end.",
     "Extend slowly, then switch arms after your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back",
+      "biceps",
+      "trapezius",
+      "forearm",
+      "lats"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.6,
+      "biceps": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lats": 0.2
+    }
+  },
   "textSource": "opengym"
 }

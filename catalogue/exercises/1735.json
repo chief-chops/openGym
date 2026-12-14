@@ -1,6 +1,6 @@
 {
   "id": "1735",
-  "name": "dumbbell lying single extension",
+  "name": "dumbbell single arm skullcrusher",
   "bodyPart": "upper arms",
   "equipment": "dumbbell",
   "target": "triceps",
@@ -18,6 +18,15 @@
     "Pause briefly at the bottom of the movement, then extend your arm back to the starting position.",
     "Repeat for the desired number of repetitions, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "3080",
   "textSource": "exercisedb"
 }

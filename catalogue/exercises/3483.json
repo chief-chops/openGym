@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "isometric",
+  "hidden": true,
   "description": "A face-down superman hold with the arms sweeping in a circle. It strengthens the glutes, lower back and rear shoulders.",
   "instructions": [
     "Lie face down with your arms extended overhead and legs straight.",
@@ -20,5 +21,19 @@
     "Keep your neck neutral and legs lifted throughout.",
     "Lower down with control after your set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lower-back"
+    ],
+    "secondaries": [
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lower-back": 1,
+      "gluteal": 0.6,
+      "hamstring": 0.6
+    }
+  },
   "textSource": "opengym"
 }

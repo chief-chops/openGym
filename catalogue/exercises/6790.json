@@ -9,6 +9,7 @@
     "upper back"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A simple check of how far the shoulder turns outward. Move slowly and stay in a pain-free range.",
   "instructions": [
     "Stand or lie with your elbow bent 90 degrees and tucked at your side.",
@@ -18,5 +19,17 @@
     "Note how far each side goes.",
     "Repeat on the other arm."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

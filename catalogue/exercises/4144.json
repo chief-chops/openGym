@@ -10,6 +10,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Hinge forward and pull a band down toward your hips, like a lat pulldown from a bent over position. It trains the lats and the muscles between your shoulder blades.",
   "instructions": [
     "Anchor the band high and hold it with both hands, arms extended.",
@@ -19,5 +20,25 @@
     "Let the band rise slowly until your arms are straight again.",
     "Keep your torso still and your neck neutral."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -12,6 +12,7 @@
     "obliques"
   ],
   "category": "isometric",
+  "hidden": true,
   "description": "A front plank where you tap one foot out to the side at a time. It challenges core stability and hips.",
   "instructions": [
     "Start in a high plank with your hands under your shoulders.",
@@ -20,5 +21,23 @@
     "Repeat with the other foot.",
     "Keep your body steady and avoid rocking."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

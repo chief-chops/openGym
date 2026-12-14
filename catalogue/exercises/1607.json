@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0868",
   "description": "A standing cable curl with an SZ bar. The cable keeps constant tension on the biceps.",
   "instructions": [
     "Attach an SZ bar to a low pulley and grip it with an underhand grip.",
@@ -17,5 +18,19 @@
     "Squeeze your biceps at the top.",
     "Lower slowly and avoid swinging your body."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

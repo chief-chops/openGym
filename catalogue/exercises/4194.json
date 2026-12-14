@@ -1,6 +1,6 @@
 {
   "id": "4194",
-  "name": "cable half kneeling external rotation",
+  "name": "cable kneeling external shoulder rotation",
   "bodyPart": "shoulders",
   "equipment": "cable",
   "target": "rear delts",
@@ -17,5 +17,17 @@
     "Return slowly.",
     "Switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

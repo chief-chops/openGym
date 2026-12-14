@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "0025",
   "description": "A side-by-side form check for choosing the right grip width on the bench press, showing the common mistake next to the correct technique so you can spot it in your own sets.",
   "instructions": [
     "Lie on the bench and grip the bar at a moderate width.",
@@ -17,5 +18,21 @@
     "Use a mirror or film a set from the side to check your own position.",
     "Fix the cue before adding weight, and rest between sets so form stays clean."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

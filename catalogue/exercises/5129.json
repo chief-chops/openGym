@@ -9,6 +9,7 @@
     "lower back"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A seated twist of the upper body. It mobilises the spine and warms up the obliques.",
   "instructions": [
     "Sit tall with arms crossed on your chest.",
@@ -18,5 +19,19 @@
     "Rotate to the other side.",
     "Move smoothly without forcing the twist."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

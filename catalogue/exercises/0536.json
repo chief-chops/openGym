@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A lunge where you pass the kettlebell around your front leg at the bottom. Works the legs and glutes while challenging your balance and core.",
   "instructions": [
     "Stand with your feet shoulder-width apart, holding a kettlebell in front of your chest with both hands.",
@@ -19,6 +20,32 @@
     "Repeat the lunge on the opposite side, passing the kettlebell under your left thigh.",
     "Continue alternating lunges and passing the kettlebell between hands for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "femaleVariant": "2536",
   "textSource": "exercisedb"
 }

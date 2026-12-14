@@ -10,6 +10,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "hidden": true,
   "description": "A side plank held on an incline, resting on the forearm with the body in a straight line. It trains the obliques and core.",
   "instructions": [
     "Start by lying on your side with your legs extended and stacked on top of each other.",
@@ -18,5 +19,23 @@
     "Hold this position for the desired amount of time.",
     "Lower your hips back down to the ground and repeat on the other side."
   ],
+  "muscleMap": {
+    "primaries": [
+      "obliques"
+    ],
+    "secondaries": [
+      "abs",
+      "gluteal",
+      "lower-back",
+      "front-delts"
+    ],
+    "weights": {
+      "obliques": 1,
+      "abs": 0.6,
+      "gluteal": 0.4,
+      "lower-back": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

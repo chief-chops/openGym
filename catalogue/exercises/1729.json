@@ -11,6 +11,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "0351",
   "description": "Alternating dumbbell triceps extensions while lying down. It isolates each arm in turn.",
   "instructions": [
     "Lie flat on a bench with a dumbbell in each hand, palms facing each other.",
@@ -19,6 +20,15 @@
     "Pause for a moment at the bottom, then raise the dumbbell back up to the starting position.",
     "Repeat with the other arm, alternating sides for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "3940",
   "textSource": "exercisedb"
 }

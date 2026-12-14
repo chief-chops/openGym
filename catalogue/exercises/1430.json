@@ -9,6 +9,7 @@
     "rear delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A chest dip done on a dip station with a forward lean. It works the lower chest, triceps and front shoulders.",
   "instructions": [
     "Adjust the dip bars to a height that allows you to comfortably grip them.",
@@ -20,5 +21,27 @@
     "Push through your palms and extend your elbows to raise your body back up to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

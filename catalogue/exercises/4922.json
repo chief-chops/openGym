@@ -1,6 +1,6 @@
 {
   "id": "4922",
-  "name": "ring chest fly",
+  "name": "ring fly",
   "bodyPart": "chest",
   "equipment": "suspension trainer",
   "target": "pectorals",
@@ -19,5 +19,17 @@
     "Keep your body in a straight line.",
     "Go only as wide as you can control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

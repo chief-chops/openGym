@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "A plank-based Pilates move where you lift one leg at a time, training core stability.",
   "instructions": [
     "Start in a high plank.",

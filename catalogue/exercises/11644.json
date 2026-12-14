@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Lying on your side, you lift the top leg against band resistance to work the outer hip.",
   "instructions": [
     "Lie on your side with the band around your thighs or ankles.",
@@ -18,5 +19,14 @@
     "Lower slowly.",
     "Finish reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [],
+    "weights": {
+      "gluteal": 1
+    }
+  },
   "textSource": "opengym"
 }

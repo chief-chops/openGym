@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "mergedInto": "0832",
   "description": "A crunch performed lying on a bench. It trains your abs with a slightly larger range of motion.",
   "instructions": [
     "Lie on a bench with your knees bent and feet flat.",
@@ -18,6 +19,18 @@
     "Pause briefly at the top.",
     "Lower slowly without pulling on your neck."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "femaleVariant": "0270",
   "textSource": "opengym"
 }

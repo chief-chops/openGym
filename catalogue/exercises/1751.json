@@ -1,6 +1,6 @@
 {
   "id": "1751",
-  "name": "barbell pin presses",
+  "name": "barbell pin shoulder press",
   "bodyPart": "upper arms",
   "equipment": "barbell",
   "target": "triceps",
@@ -19,5 +19,25 @@
     "Push the barbell back up to the starting position, fully extending your arms.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

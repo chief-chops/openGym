@@ -9,6 +9,7 @@
     "hands"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A small hand mobility drill where you curl your fingers while holding the thumb straight. It helps finger and thumb control.",
   "instructions": [
     "Hold one hand out with your palm open.",

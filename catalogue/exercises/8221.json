@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "In a plank, you raise a dumbbell out to the side. It challenges the core and shoulders together.",
   "instructions": [
     "Set up in a plank with your hands on dumbbells.",
@@ -17,5 +18,23 @@
     "Avoid twisting your hips.",
     "Lower and alternate arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

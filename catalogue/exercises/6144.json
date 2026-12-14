@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A crunch with your arms straight overhead holding a dumbbell. The load increases the demand on the abs.",
   "instructions": [
     "Lie on your back with your knees bent.",
@@ -19,5 +20,17 @@
     "Lower slowly.",
     "Keep your lower back on the floor."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

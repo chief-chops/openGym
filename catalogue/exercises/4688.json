@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A pushdown against a band anchored overhead that isolates the triceps.",
   "instructions": [
     "Anchor the band high and hold the handles with elbows bent at your sides.",
@@ -17,6 +18,15 @@
     "Squeeze your triceps for a moment.",
     "Return slowly to the start."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "5268",
   "textSource": "opengym"
 }

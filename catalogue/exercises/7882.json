@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "An explosive push of a weight plate out from your chest for upper-body power.",
   "instructions": [
     "Stand with a weight plate held at your chest, elbows bent.",

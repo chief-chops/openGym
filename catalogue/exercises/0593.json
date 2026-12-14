@@ -1,6 +1,6 @@
 {
   "id": "0593",
-  "name": "lever reverse hyperextension",
+  "name": "machine reverse hyperextension",
   "bodyPart": "upper legs",
   "equipment": "leverage machine",
   "machineKind": "glute-machine",
@@ -21,12 +21,17 @@
   ],
   "muscleMap": {
     "primaries": [
-      "gluteal",
-      "hamstring"
+      "gluteal"
     ],
     "secondaries": [
-      "lower-back"
-    ]
+      "lower-back",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "lower-back": 0.8,
+      "hamstring": 0.4
+    }
   },
   "femaleVariant": "3177",
   "textSource": "exercisedb"

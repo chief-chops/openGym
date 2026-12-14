@@ -11,6 +11,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A squat combined with a Pallof press. It builds leg strength with anti-rotation core work.",
   "instructions": [
     "Anchor a band at chest height and stand side-on, holding it at your chest.",
@@ -20,5 +21,21 @@
     "Bring your hands back to your chest.",
     "Finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "front-delts",
+      "rear-delts"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "front-delts": 0.4,
+      "rear-delts": 0.4
+    }
+  },
   "textSource": "opengym"
 }

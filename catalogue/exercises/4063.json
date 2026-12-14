@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Standing curl using a band under your feet. It builds the biceps with rising tension.",
   "instructions": [
     "Stand on the band and hold the ends with palms forward.",
@@ -17,5 +18,19 @@
     "Squeeze your biceps at the top.",
     "Lower slowly without swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

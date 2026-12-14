@@ -9,6 +9,7 @@
     "lower back"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "A seated Pilates twist that mobilises the spine and strengthens the obliques.",
   "instructions": [
     "Sit tall with your legs extended and arms reaching out to the sides.",
@@ -17,5 +18,19 @@
     "Return to center without sagging in the chest.",
     "Twist to the other side and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "glutes"
   ],
   "category": "isometric",
+  "hidden": true,
   "description": "A side-by-side form check for hip position in a plank, showing the common mistake next to the correct technique so you can spot it in your own sets.",
   "instructions": [
     "Set your forearms on the floor with elbows under the shoulders and legs extended.",
@@ -18,5 +19,23 @@
     "Use a mirror or film a set from the side to check your own position.",
     "Fix the cue before adding weight, and rest between sets so form stays clean."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

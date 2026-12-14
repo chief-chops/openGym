@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Small alternating leg kicks that burn the lower abs.",
   "instructions": [
     "Lie on your back with hands under your hips.",
@@ -17,6 +18,17 @@
     "Press your lower back into the floor.",
     "Continue for 20-40 seconds."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "femaleVariant": "5734",
   "textSource": "opengym"
 }

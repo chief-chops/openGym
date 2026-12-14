@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "6158",
   "description": "A seated overhead triceps extension with one dumbbell. This version uses the left arm.",
   "instructions": [
     "Sit upright holding a dumbbell in your left hand overhead.",
@@ -18,5 +19,14 @@
     "Keep your core braced.",
     "Finish your reps, then switch to the right arm."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

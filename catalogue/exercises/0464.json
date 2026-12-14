@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "isometric",
+  "hidden": true,
   "description": "A front plank with a trunk twist. It works the abs, obliques and shoulders while you stay stable.",
   "instructions": [
     "Start in a high plank position with your hands directly under your shoulders and your body in a straight line from head to toe.",
@@ -19,5 +20,23 @@
     "Repeat the twist on the left side.",
     "Continue alternating sides for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

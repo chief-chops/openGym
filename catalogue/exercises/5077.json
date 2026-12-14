@@ -9,6 +9,7 @@
     "triceps"
   ],
   "category": "isometric",
+  "hidden": true,
   "description": "Press your palms together hard in front of your chest and push them forward and back. It needs no equipment and fires the inner chest.",
   "instructions": [
     "Stand or sit tall with your palms together at chest height.",
@@ -17,5 +18,17 @@
     "Bring them back to your chest while still squeezing.",
     "Keep your shoulders down and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

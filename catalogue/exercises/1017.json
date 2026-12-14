@@ -9,6 +9,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A Y-raise with a band, lifting the arms into a Y shape. It trains the delts and upper back.",
   "instructions": [
     "Stand with your feet shoulder-width apart and hold the band in front of your thighs with your palms facing inwards.",
@@ -17,5 +18,21 @@
     "Slowly lower your arms back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts",
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "side-delts": 1,
+      "trapezius": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "exercisedb"
 }

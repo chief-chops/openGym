@@ -10,6 +10,7 @@
     "obliques"
   ],
   "category": "strength",
+  "mergedInto": "0735",
   "description": "A sit-up holding a dumbbell against your chest for extra resistance.",
   "instructions": [
     "Lie on your back with knees bent and feet flat or anchored.",
@@ -18,6 +19,17 @@
     "Keep your neck neutral.",
     "Lower back down slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "femaleVariant": "10713",
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "mergedInto": "4755",
   "description": "A glute bridge on one leg. It builds glute strength and hip stability.",
   "instructions": [
     "Lie on your back with knees bent.",
@@ -18,5 +19,21 @@
     "Lower with control.",
     "Finish reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

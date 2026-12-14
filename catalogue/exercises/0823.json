@@ -8,6 +8,7 @@
     "abdominals"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A crunch with straight arms reaching across to the side. It focuses on the abs and obliques.",
   "instructions": [
     "Lie on your back with knees bent and arms extended toward the ceiling.",
@@ -16,5 +17,17 @@
     "Lower slowly.",
     "Alternate sides, keeping your neck relaxed."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

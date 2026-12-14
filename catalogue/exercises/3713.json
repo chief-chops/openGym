@@ -10,6 +10,7 @@
     "feet"
   ],
   "category": "strength",
+  "mergedInto": "0409",
   "description": "A one-legged calf raise holding a dumbbell for extra load. It builds calf strength and ankle balance.",
   "instructions": [
     "Hold a dumbbell in one hand and stand on the opposite leg, lightly touching a wall for balance.",
@@ -18,5 +19,14 @@
     "Lower your heel slowly below the start if possible.",
     "Finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

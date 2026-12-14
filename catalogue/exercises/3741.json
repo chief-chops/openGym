@@ -9,6 +9,7 @@
     "rotator cuff"
   ],
   "category": "strength",
+  "mergedInto": "0334",
   "description": "A no-equipment side raise using a towel for resistance, so you can train the delts at home.",
   "instructions": [
     "Hold a towel with both hands and stand on its middle with one foot, or pull its ends apart.",
@@ -17,5 +18,23 @@
     "Lower slowly.",
     "Keep tension on the towel throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

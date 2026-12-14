@@ -10,6 +10,7 @@
     "glutes"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A quick hopping drill where you jump around the corners of an imaginary square. It builds foot speed, agility and leg power.",
   "instructions": [
     "Imagine a square on the floor and stand at one corner.",

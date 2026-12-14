@@ -9,6 +9,7 @@
     "rotator cuff"
   ],
   "category": "strength",
+  "mergedInto": "0334",
   "description": "A lateral raise using a kettlebell, which trains the side delts.",
   "instructions": [
     "Stand holding a kettlebell in one hand at your side.",
@@ -17,5 +18,23 @@
     "Lower it slowly.",
     "Finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

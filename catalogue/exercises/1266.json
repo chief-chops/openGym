@@ -9,6 +9,7 @@
     "triceps"
   ],
   "category": "strength",
+  "mergedInto": "1265",
   "description": "A one-arm incline cable press on an exercise ball. It trains the upper chest and balance.",
   "instructions": [
     "Sit on an exercise ball with your feet flat on the ground and your back resting against an incline bench.",
@@ -17,5 +18,21 @@
     "Pause for a moment at the top, then slowly lower the cable handle back to the starting position.",
     "Repeat for the desired number of repetitions, then switch to the other arm."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.5,
+      "abs": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

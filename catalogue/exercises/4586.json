@@ -11,6 +11,7 @@
     "calves"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A front push kick aimed at a bag that builds leg power, balance and hip flexibility.",
   "instructions": [
     "Stand in a fighting stance facing the bag.",

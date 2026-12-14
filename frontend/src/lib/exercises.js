@@ -53,7 +53,12 @@ for (const [id, to] of Object.entries(EXALIAS)) {
 // The exercise a drawing's id stands for; any other id as it is. For ids on their way in (a plan
 // file, an import, the Coach's output), so the app goes on storing only exercise ids. An id
 // already in state is left alone: rewriting it would move history behind the user's back.
-export const canonicalExId = id => (typeof id === 'string' && Object.hasOwn(EXALIAS, id) && EXIDX[EXALIAS[id]] ? EXALIAS[id] : id)
+// A catalogue exercise merged into another ("mergedInto") stands for that one the same way.
+export const canonicalExId = id => {
+  const drawn = typeof id === 'string' && Object.hasOwn(EXALIAS, id) && EXIDX[EXALIAS[id]] ? EXALIAS[id] : id
+  const into = typeof drawn === 'string' && EXIDX[drawn]?.mi
+  return into && EXIDX[into] ? into : drawn
+}
 export const BODYPARTS = [...new Set(CATALOGUE.map(e => e.bp))].sort()
 
 // Equipment options present in a given list of exercises, most common first (issue #6).
@@ -126,8 +131,12 @@ export function healCustomEx(list) {
 // Full searchable catalogue — customs first so your own exercises are easy to find.
 // Every exercise you can pick: yours, then the catalogue's, less any merged into another (#656,
 // lib/exercise-merge.js): a catalogue exercise cannot be removed, so a merge hides it instead.
+// The catalogue also keeps exercises it no longer offers ("hidden", or "mergedInto" another one):
+// workouts still name them, so EXIDX knows them, but no list offers them.
+export const isRetiredEx = ex => !!ex && BUILTIN.has(ex) && !!(ex.hx || ex.mi)
+export const SHOWN_CATALOGUE = CATALOGUE.filter(e => !e.hx && !e.mi)
 export const allExercises = st => {
-  const all = [...(st?.customEx || []), ...CATALOGUE]
+  const all = [...(st?.customEx || []), ...SHOWN_CATALOGUE]
   const m = st?.exMerged
   if (!m || typeof m !== 'object') return all
   const away = new Set(Object.keys(m).filter(k => m[k] && m[k].into))
@@ -160,7 +169,8 @@ export function searchScore(exercise, query) {
   if (!needle) return 1
   const ex = exercise && typeof exercise === 'object' ? exercise : {}
   const source = { ...ex, aliases: exerciseAliases(ex) }
-  const fields = [['n', 100], ['aliases', 100], ['tg', 40], ['eq', 40], ['sm', 30], ['muscleGroups', 30], ['primaries', 30], ['secondaries', 30], ['desc', 10], ['cues', 10]]
+  // mn: the old names of catalogue exercises merged into this one (scripts/catalogue/build.mjs).
+  const fields = [['n', 100], ['aliases', 100], ['mn', 90], ['tg', 40], ['eq', 40], ['sm', 30], ['muscleGroups', 30], ['primaries', 30], ['secondaries', 30], ['desc', 10], ['cues', 10]]
   // Token-level matching: every query word must match somewhere (any order), so
   // "press bench" finds "Bench Press". The score sums each token's best hit.
   const tokens = needle.split(/[^a-z0-9]+/).filter(Boolean)
@@ -229,7 +239,8 @@ export const isDistanceEx = idOrEx => !!(typeof idOrEx === 'string' ? EXIDX[idOr
 // "single-arm", "unilateral". Stretches and rollers are mobility, not sets, and a single-leg
 // push-up or plank is a two-arm exercise with a leg lifted. Like `isBodyweightEq`, this only seeds
 // a fresh config (`side: true`); the flag lives on the config, so either way can be switched.
-const ONE_LIMB = /\b(single|one)[\s-]+(arm|leg|hand)\b|\bunilateral\b/i
+// "bulgarian" and "ipsilateral": this fork's names drop "single leg" from those (always one leg).
+const ONE_LIMB = /\b(single|one)[\s-]+(arm|leg|hand)\b|\bunilateral\b|\bbulgarian\b|\bipsilateral\b/i
 const NOT_ONE_LIMB = /stretch|\broll(er|ball)?\b|two to one|single leg (push|plank)|leg push up/i
 export const isOneLimb = idOrEx => {
   const ex = typeof idOrEx === 'string' ? EXIDX[idOrEx] : idOrEx
@@ -357,6 +368,8 @@ function corpusOf(e) {
   const name = normalizeStr(exerciseNameSearchText(e))
   const s = normalizeStr([
     name, ...exerciseAliases(e),
+    // the old names of catalogue exercises merged into this one (scripts/catalogue/build.mjs)
+    ...(Array.isArray(e?.mn) ? e.mn : []),
     e?.tg || '', t(e?.tg || ''),
     e?.eq || '', t(e?.eq || ''),
     e?.bp || '', t(e?.bp || ''),

@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A kick where you turn your back to the target and thrust the heel straight back, building rotation and balance.",
   "instructions": [
     "Stand in a fighting stance with your hands up.",

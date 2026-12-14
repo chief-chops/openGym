@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A plank with a leg lift into a mountain climber. It trains the core and raises the heart rate.",
   "instructions": [
     "Start in a high plank with hands under your shoulders.",
@@ -19,5 +20,23 @@
     "Return and switch legs.",
     "Keep your hips level and your core tight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -18,5 +18,14 @@
     "Rotate back slowly to the start.",
     "Finish your reps, then switch arms. Keep your elbow still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

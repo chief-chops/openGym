@@ -1,6 +1,6 @@
 {
   "id": "9398",
-  "name": "lever standing pec fly",
+  "name": "machine standing pec fly",
   "bodyPart": "chest",
   "equipment": "leverage machine",
   "machineKind": "pec-deck",
@@ -20,5 +20,17 @@
     "Return slowly until you feel a stretch.",
     "Keep your chest tall and your back still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

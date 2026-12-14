@@ -1,6 +1,6 @@
 {
   "id": "1452",
-  "name": "lever seated crunch",
+  "name": "machine seated crunch",
   "bodyPart": "waist",
   "equipment": "leverage machine",
   "machineKind": "ab-machine",
@@ -18,6 +18,18 @@
     "Pause for a moment at the top, then slowly release and return to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "femaleVariant": "2445",
   "textSource": "exercisedb"
 }

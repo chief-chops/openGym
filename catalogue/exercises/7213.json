@@ -9,6 +9,7 @@
     "chest"
   ],
   "category": "rehab",
+  "hidden": true,
   "description": "A light rotation exercise lying on your side that turns the arm inward. It strengthens the rotator cuff gently.",
   "instructions": [
     "Lie on your side with your elbow bent to 90 degrees and tucked to your ribs.",
@@ -17,5 +18,17 @@
     "Lower it slowly back to the floor.",
     "Finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "chest"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "chest": 0.4
+    }
+  },
   "textSource": "opengym"
 }

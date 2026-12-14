@@ -1,6 +1,6 @@
 {
   "id": "7155",
-  "name": "cable seated reverse shrug",
+  "name": "cable scapular pulldown",
   "bodyPart": "back",
   "equipment": "cable",
   "target": "traps",
@@ -18,5 +18,25 @@
     "Hold for a second.",
     "Lower slowly to the start."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

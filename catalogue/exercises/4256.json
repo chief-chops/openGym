@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A single-leg squat that lowers you off a step. It builds quad strength and knee control.",
   "instructions": [
     "Stand on a step with one foot hanging off the edge.",
@@ -19,5 +20,31 @@
     "Press back up to the start.",
     "Finish your reps and switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

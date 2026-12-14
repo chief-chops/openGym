@@ -1,6 +1,6 @@
 {
   "id": "3988",
-  "name": "barbell incline reverse grip spider curl with chest support",
+  "name": "barbell incline pronated grip spider biceps curl",
   "bodyPart": "lower arms",
   "equipment": "barbell",
   "target": "forearms",
@@ -18,5 +18,19 @@
     "Squeeze at the top.",
     "Lower fully with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

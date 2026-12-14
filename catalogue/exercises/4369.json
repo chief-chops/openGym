@@ -9,6 +9,7 @@
     "brachialis"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A light, no-equipment biceps curl using self-resistance, useful for warming up.",
   "instructions": [
     "Stand tall with arms at your sides.",
@@ -17,5 +18,19 @@
     "Lower slowly.",
     "Keep your elbows pinned."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

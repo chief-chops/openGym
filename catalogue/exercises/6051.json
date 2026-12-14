@@ -11,6 +11,7 @@
     "lower back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A squat from a kneeling position holding a bottle. It trains the glutes and hips without loading your feet.",
   "instructions": [
     "Kneel on a mat with hips over knees, holding a bottle at your chest.",
@@ -19,5 +20,31 @@
     "Drive your hips forward to return to upright.",
     "Squeeze your glutes at the top."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

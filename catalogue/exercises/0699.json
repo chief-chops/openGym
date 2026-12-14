@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "From a high plank, you tap one shoulder with the opposite hand. Works the shoulders and core stability.",
   "instructions": [
     "Start in a high plank position with your hands slightly wider than shoulder-width apart and your body in a straight line from head to heels.",
@@ -19,5 +20,23 @@
     "Maintain a stable core and avoid excessive hip rotation throughout the exercise.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A running-style crunch where opposite elbow and knee drive together to work the abs and obliques.",
   "instructions": [
     "Lie on your back with your hands lightly behind your head.",
@@ -19,5 +20,17 @@
     "Keep your lower back pressed down.",
     "Continue for the set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

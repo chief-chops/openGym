@@ -11,6 +11,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "mergedInto": "2662",
   "description": "A plate-loaded high row machine that pulls from above to train the lats and upper back.",
   "instructions": [
     "Adjust the seat and chest pad so you can grip the handles with arms extended.",
@@ -19,5 +20,27 @@
     "Squeeze the shoulder blades together.",
     "Return slowly and keep your shoulders down."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

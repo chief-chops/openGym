@@ -11,6 +11,7 @@
     "calves"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "A walk on a treadmill with an incline, which makes the glutes and calves work harder. A steady, low impact cardio option.",
   "instructions": [
     "Adjust the incline level on the treadmill to your desired intensity.",

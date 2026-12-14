@@ -1,6 +1,6 @@
 {
   "id": "1182",
-  "name": "push up (on knees)",
+  "name": "push-up kneeling",
   "bodyPart": "chest",
   "equipment": "body weight",
   "target": "pectorals",
@@ -18,5 +18,23 @@
     "Press back up until your arms are straight.",
     "Keep your core tight and your hips from sagging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

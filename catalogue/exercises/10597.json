@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "5089",
   "description": "A cable drill with the upper arm at shoulder height and elbow bent to 90 degrees. It trains the rotator cuff to catch and control a quick rotation.",
   "instructions": [
     "Set the cable at shoulder height and stand sideways to it.",
@@ -19,5 +20,17 @@
     "Keep your upper arm still and level.",
     "Complete the reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "chest"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "chest": 0.4
+    }
+  },
   "textSource": "opengym"
 }

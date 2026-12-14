@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "1060",
   "description": "A barbell glute bridge with your upper back on a bench and a bar across the hips. It builds the glutes and hamstrings.",
   "instructions": [
     "Start by sitting on the edge of a bench with your upper back resting against it and your feet flat on the ground, hip-width apart.",
@@ -18,5 +19,21 @@
     "Slowly lower your hips back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "exercisedb"
 }

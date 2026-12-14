@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "strength",
+  "mergedInto": "0687",
   "description": "A seated rotation holding a bottle. It works the obliques and deep core.",
   "instructions": [
     "Sit on the floor, knees bent, and lean back a little with a straight spine.",
@@ -18,5 +19,19 @@
     "Rotate to the other side.",
     "Keep your feet down or lifted for more challenge."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

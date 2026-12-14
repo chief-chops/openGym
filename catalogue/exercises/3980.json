@@ -1,6 +1,6 @@
 {
   "id": "3980",
-  "name": "dumbbell incline front raise with chest support",
+  "name": "dumbbell incline front raise chest supported",
   "bodyPart": "shoulders",
   "equipment": "dumbbell",
   "target": "front delts",
@@ -17,5 +17,25 @@
     "Lower slowly.",
     "Keep your chest against the pad."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "side-delts",
+      "chest",
+      "trapezius",
+      "biceps",
+      "rear-delts"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "side-delts": 0.4,
+      "chest": 0.3,
+      "trapezius": 0.3,
+      "biceps": 0.2,
+      "rear-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

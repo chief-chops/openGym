@@ -47,7 +47,8 @@ const outputs = [];
       if (JSON.parse(readFileSync(join(catDir, f), 'utf8')).textSource === 'exercisedb') classic.add(f.slice(0, -5));
     }
   } catch { /* no catalogue checked out: keep EXDB's order */ }
-  const rank = e => (LATE.has(e.cat) ? 2 : classic.size && !classic.has(e.id) ? 1 : 0);
+  // An exercise the catalogue no longer offers (hidden, or merged into another) goes last of all.
+  const rank = e => (e.hx || e.mi ? 3 : LATE.has(e.cat) ? 2 : classic.size && !classic.has(e.id) ? 1 : 0);
   const ranked = EXDB.map((e, i) => [rank(e), i, e]).sort((a, b) => a[0] - b[0] || a[1] - b[1]);
   const index = ranked.map(([, , e]) => ({ id: e.id, n: e.n, bp: e.bp, tg: e.tg, eq: e.eq, ...(e.mk && e.mk !== 'none' ? { mk: e.mk } : {}) }));
   // Where the newer lifts and the late group start, so the slice can spread its picks over each

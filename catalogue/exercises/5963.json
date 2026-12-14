@@ -9,6 +9,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A sit-up performed with the legs raised vertically, which keeps the focus on the abs by taking the hip flexors out of the pull.",
   "instructions": [
     "Lie on your back with your legs raised straight toward the ceiling.",
@@ -17,5 +18,16 @@
     "Pause at the top.",
     "Lower your upper body slowly to the floor."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

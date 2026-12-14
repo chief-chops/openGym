@@ -1,6 +1,6 @@
 {
   "id": "5458",
-  "name": "dumbbell standing single arm cross raise",
+  "name": "dumbbell single arm cross raise",
   "bodyPart": "chest",
   "equipment": "dumbbell",
   "target": "pectorals",
@@ -19,5 +19,25 @@
     "Lower slowly.",
     "Finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "side-delts",
+      "chest",
+      "trapezius",
+      "biceps",
+      "rear-delts"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "side-delts": 0.4,
+      "chest": 0.3,
+      "trapezius": 0.3,
+      "biceps": 0.2,
+      "rear-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "rear delts"
   ],
   "category": "calisthenics",
+  "mergedInto": "3454",
   "description": "A floor extension that lifts arms and legs to strengthen the lower back.",
   "instructions": [
     "Lie face down with arms extended in front.",
@@ -19,6 +20,20 @@
     "Lower slowly.",
     "Keep your neck neutral."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lower-back"
+    ],
+    "secondaries": [
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lower-back": 1,
+      "gluteal": 0.6,
+      "hamstring": 0.6
+    }
+  },
   "femaleVariant": "0804",
   "textSource": "opengym"
 }

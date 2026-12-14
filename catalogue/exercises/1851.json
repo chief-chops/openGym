@@ -11,6 +11,7 @@
     "side delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "An incline press with a small leg drive that lets you move heavier loads and trains the upper chest and shoulders.",
   "instructions": [
     "Set an incline bench and hold the bar at your upper chest.",
@@ -19,5 +20,21 @@
     "Lock out above your chest, then lower under control.",
     "Keep your core braced and your lower back from arching."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts",
+      "triceps"
+    ],
+    "secondaries": [
+      "side-delts",
+      "abs"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 1,
+      "side-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

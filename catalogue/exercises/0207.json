@@ -1,6 +1,6 @@
 {
   "id": "0207",
-  "name": "cable reverse-grip pushdown",
+  "name": "cable supinated grip triceps pushdown",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "triceps",
@@ -18,6 +18,15 @@
     "Pause for a moment, then slowly return the bar to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "2520",
   "textSource": "exercisedb"
 }

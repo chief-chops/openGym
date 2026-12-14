@@ -9,6 +9,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "mergedInto": "0305",
   "description": "A shrug performed lying face down on a bench. Pulling the shoulders up trains the traps without the lower back.",
   "instructions": [
     "Set up a decline bench at a 45-degree angle.",
@@ -18,5 +19,21 @@
     "Hold the contraction for a brief pause, then lower the dumbbells back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "trapezius"
+    ],
+    "secondaries": [
+      "forearm",
+      "upper-back",
+      "lower-back"
+    ],
+    "weights": {
+      "trapezius": 1,
+      "forearm": 0.4,
+      "upper-back": 0.4,
+      "lower-back": 0.3
+    }
+  },
   "textSource": "exercisedb"
 }

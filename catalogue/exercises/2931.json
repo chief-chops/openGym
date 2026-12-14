@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Raising your arms overhead while your back stays against a wall. It improves shoulder mobility and posture.",
   "instructions": [
     "Stand with your back, head and hips against a wall.",

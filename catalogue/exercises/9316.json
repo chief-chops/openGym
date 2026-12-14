@@ -1,6 +1,6 @@
 {
   "id": "9316",
-  "name": "ring elevated pike push up from deficit",
+  "name": "ring elevated pike push-up deficit",
   "bodyPart": "shoulders",
   "equipment": "suspension trainer",
   "target": "front delts",
@@ -20,5 +20,23 @@
     "Press back up to straight arms.",
     "Keep your core tight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

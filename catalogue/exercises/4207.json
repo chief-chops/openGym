@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A chin-up variation where you pull your body around the bar rather than straight over it. It challenges lats, biceps and grip.",
   "instructions": [
     "Grab the bar with an underhand grip and hang with straight arms.",
@@ -19,5 +20,27 @@
     "Lower with control back to a full hang.",
     "Alternate the side you pass on each rep."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.6,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

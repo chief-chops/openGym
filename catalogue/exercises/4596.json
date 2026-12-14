@@ -11,6 +11,7 @@
     "calves"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A quick snapping front kick into a partner's pad that trains speed and leg control.",
   "instructions": [
     "Face your partner, who holds a pad at body height.",

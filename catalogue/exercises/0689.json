@@ -8,6 +8,7 @@
     "hip flexors"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Seated on a bench, you lift your legs and lower them again. Works the lower abs and hip flexors.",
   "instructions": [
     "Sit on a flat bench with your back straight and your feet flat on the ground.",
@@ -16,6 +17,17 @@
     "Pause for a moment at the top, then slowly lower your legs back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "femaleVariant": "2539",
   "textSource": "exercisedb"
 }

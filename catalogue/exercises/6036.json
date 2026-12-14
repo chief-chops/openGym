@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0238",
   "description": "A straight-arm pulldown variation that isolates the lats by keeping the elbows nearly straight.",
   "instructions": [
     "Stand facing a high cable and grab the bar with straight arms.",
@@ -17,5 +18,21 @@
     "Squeeze your lats.",
     "Return slowly to the start."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats"
+    ],
+    "secondaries": [
+      "rear-delts",
+      "triceps",
+      "upper-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "rear-delts": 0.4,
+      "triceps": 0.3,
+      "upper-back": 0.3
+    }
+  },
   "textSource": "opengym"
 }

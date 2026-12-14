@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A curved rear-hand punch thrown to a partner's pad, using torso rotation for power.",
   "instructions": [
     "Face your partner, who holds a pad out to the side.",

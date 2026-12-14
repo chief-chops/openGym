@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Carrying a heavy load up a flight of stairs, building leg power and grip.",
   "instructions": [
     "Pick up the load and hold it against your chest.",

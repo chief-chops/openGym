@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "4540",
   "description": "A kettlebell squat-to-press combo done with one arm that works the legs, shoulders and core in one flow.",
   "instructions": [
     "Hold a kettlebell in the rack position at one shoulder, feet shoulder-width apart.",
@@ -20,5 +21,41 @@
     "Lower it back to the rack and go into the next squat.",
     "Switch arms after your set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts",
+      "gluteal",
+      "hamstring",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "trapezius",
+      "triceps",
+      "lower-back",
+      "abs",
+      "adductors",
+      "side-delts",
+      "upper-back",
+      "calves",
+      "forearm",
+      "obliques"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "gluteal": 1,
+      "hamstring": 1,
+      "quadriceps": 1,
+      "trapezius": 0.7,
+      "triceps": 0.7,
+      "lower-back": 0.6,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "side-delts": 0.4,
+      "upper-back": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "feet"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "One-legged calf raise from a stair step for a deep stretch. It builds calf strength and ankle stability.",
   "instructions": [
     "Stand on the edge of a stair on one foot, holding the rail for balance.",
@@ -18,5 +19,14 @@
     "Pause at the top.",
     "Lower slowly, then switch legs after your set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

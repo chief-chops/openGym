@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0294",
   "description": "Curling one dumbbell at a time while standing. A classic way to build the biceps with a steady rhythm.",
   "instructions": [
     "Stand tall with a dumbbell in each hand, palms facing forward.",
@@ -17,5 +18,19 @@
     "Repeat with the other arm and keep alternating.",
     "Avoid swinging your torso to lift the weight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

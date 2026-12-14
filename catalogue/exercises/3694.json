@@ -10,6 +10,7 @@
     "trapezius"
   ],
   "category": "strength",
+  "mergedInto": "0326",
   "description": "A chest-supported reverse fly done one arm at a time, aimed at the rear delts and upper back.",
   "instructions": [
     "Lie chest down on an incline bench with a dumbbell in each hand, arms hanging.",
@@ -18,5 +19,19 @@
     "Repeat with the other arm.",
     "Keep your neck relaxed and avoid swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

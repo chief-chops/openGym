@@ -10,6 +10,7 @@
     "hamstrings"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A vertical jump from one leg to build explosive power and balance. Each side gets its own work.",
   "instructions": [
     "Stand on one leg with a slight knee bend.",
@@ -19,5 +20,21 @@
     "Reset your balance.",
     "Finish your reps and switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

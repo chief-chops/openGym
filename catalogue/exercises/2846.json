@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "The classic Pilates warm-up where you pump your arms while holding your legs up, building abdominal endurance.",
   "instructions": [
     "Lie on your back and lift your head and shoulders.",

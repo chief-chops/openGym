@@ -11,6 +11,7 @@
     "grip muscles"
   ],
   "category": "calisthenics",
+  "mergedInto": "0652",
   "description": "Slow lowering phase of a pull-up that builds strength for full pull-ups.",
   "instructions": [
     "Jump or step up so your chin is above the bar.",
@@ -19,6 +20,28 @@
     "Stop at a full hang with straight arms.",
     "Step back up and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "femaleVariant": "4774",
   "textSource": "opengym"
 }

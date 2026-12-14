@@ -1,6 +1,6 @@
 {
   "id": "10367",
-  "name": "kettlebell sitting tibialis press",
+  "name": "kettlebell seated tibialis raise",
   "bodyPart": "lower legs",
   "equipment": "kettlebell",
   "target": "shins",
@@ -18,5 +18,14 @@
     "Pause, then lower slowly.",
     "Use a light weight. Finish the reps, then switch feet."
   ],
+  "muscleMap": {
+    "primaries": [
+      "tibialis"
+    ],
+    "secondaries": [],
+    "weights": {
+      "tibialis": 1
+    }
+  },
   "textSource": "opengym"
 }

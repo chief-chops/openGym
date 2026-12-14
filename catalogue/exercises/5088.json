@@ -1,6 +1,6 @@
 {
   "id": "5088",
-  "name": "cable shoulder internal rotation",
+  "name": "cable internal shoulder rotation",
   "bodyPart": "shoulders",
   "equipment": "cable",
   "target": "front delts",
@@ -17,5 +17,17 @@
     "Return slowly, keeping your elbow pinned.",
     "Complete your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "chest"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "chest": 0.4
+    }
+  },
   "textSource": "opengym"
 }

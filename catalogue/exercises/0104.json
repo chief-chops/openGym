@@ -1,6 +1,6 @@
 {
   "id": "0104",
-  "name": "barbell standing back wrist curl",
+  "name": "barbell back wrist curl",
   "bodyPart": "lower arms",
   "equipment": "barbell",
   "target": "forearms",
@@ -17,6 +17,15 @@
     "Hold the contracted position for a brief pause, then inhale and slowly lower the barbell back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "femaleVariant": "2481",
   "textSource": "exercisedb"
 }

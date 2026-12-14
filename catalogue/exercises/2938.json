@@ -11,6 +11,7 @@
     "hip flexors"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A dead bug with a band resisting your arms. It adds shoulder and trunk demand to a classic core drill.",
   "instructions": [
     "Lie on your back holding a band overhead and bring your knees up at 90 degrees.",
@@ -19,5 +20,23 @@
     "Return to the start and switch sides.",
     "Keep your ribs down and move slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

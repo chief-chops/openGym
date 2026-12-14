@@ -11,6 +11,7 @@
     "hip flexors"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A reverse lunge holding a kettlebell on the same side as the working leg, ending with a high knee. It trains balance and leg drive.",
   "instructions": [
     "Hold a kettlebell in one hand and stand tall.",
@@ -19,5 +20,31 @@
     "Drive up and lift that knee high as you stand.",
     "Finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

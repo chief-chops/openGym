@@ -9,6 +9,7 @@
     "lower back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A hip extension on a 45 degree bench with a band added for extra glute load. It builds the glutes and the back of the thighs.",
   "instructions": [
     "Set up on a 45 degree hip extension bench with the band anchored under your feet and held across your upper back.",
@@ -18,5 +19,19 @@
     "Stop when your body is in a straight line.",
     "Do not over-arch your lower back at the top."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.4,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

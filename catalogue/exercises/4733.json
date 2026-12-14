@@ -1,6 +1,6 @@
 {
   "id": "4733",
-  "name": "dumbbell decline lying leg curl",
+  "name": "dumbbell decline hamstring curl",
   "bodyPart": "upper legs",
   "equipment": "dumbbell",
   "target": "hamstrings",
@@ -17,5 +17,21 @@
     "Squeeze at the top without lifting your hips.",
     "Lower slowly to full extension."
   ],
+  "muscleMap": {
+    "primaries": [
+      "hamstring"
+    ],
+    "secondaries": [
+      "calves",
+      "gluteal",
+      "lower-back"
+    ],
+    "weights": {
+      "hamstring": 1,
+      "calves": 0.4,
+      "gluteal": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

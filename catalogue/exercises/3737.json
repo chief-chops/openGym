@@ -11,6 +11,7 @@
     "side delts"
   ],
   "category": "strength",
+  "mergedInto": "1231",
   "description": "A seated overhead press with one kettlebell, which removes leg drive and keeps the work on the shoulder.",
   "instructions": [
     "Sit on a bench with a kettlebell held at your shoulder.",
@@ -19,5 +20,23 @@
     "Lower it slowly to your shoulder.",
     "Finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "opengym"
 }

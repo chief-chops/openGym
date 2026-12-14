@@ -10,6 +10,7 @@
     "hamstrings"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "An explosive jump that starts from a seated position on a box or chair, building power in the legs.",
   "instructions": [
     "Sit on a sturdy box or bench with feet flat.",
@@ -19,5 +20,21 @@
     "Sit back down and reset.",
     "Repeat with a short pause each time."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

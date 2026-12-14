@@ -8,6 +8,7 @@
     "hip flexors"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A seated rotation turning the thigh outward. It improves hip mobility and activates the deep rotators.",
   "instructions": [
     "Sit tall on a bench or chair with feet flat.",
@@ -17,5 +18,14 @@
     "Return slowly.",
     "Finish the reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [],
+    "weights": {
+      "gluteal": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0607",
   "description": "A seated machine extension that isolates the triceps through a stable path.",
   "instructions": [
     "Sit and adjust the seat so your upper arms rest on the pad.",
@@ -17,5 +18,14 @@
     "Squeeze the triceps for a second.",
     "Return slowly without lifting your shoulders."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

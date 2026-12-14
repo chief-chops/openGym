@@ -1,6 +1,6 @@
 {
   "id": "10048",
-  "name": "cable step up",
+  "name": "cable step-up",
   "bodyPart": "upper legs",
   "equipment": "cable",
   "target": "glutes",
@@ -20,5 +20,21 @@
     "Step back down with control.",
     "Finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

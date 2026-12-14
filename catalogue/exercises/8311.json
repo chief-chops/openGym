@@ -9,6 +9,7 @@
     "lower back"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A gentle seated side bend that works the obliques and loosens the sides of the trunk.",
   "instructions": [
     "Sit tall near the front of a sturdy chair with your feet flat on the floor.",
@@ -17,5 +18,19 @@
     "Pause briefly, then return to upright.",
     "Repeat on the other side and keep alternating."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "rear delts"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A shrug done with your arms overhead. It wakes up the upper traps and builds shoulder awareness.",
   "instructions": [
     "Stand tall and raise your arms straight overhead.",
@@ -17,5 +18,21 @@
     "Pause briefly.",
     "Lower slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "trapezius"
+    ],
+    "secondaries": [
+      "forearm",
+      "upper-back",
+      "lower-back"
+    ],
+    "weights": {
+      "trapezius": 1,
+      "forearm": 0.4,
+      "upper-back": 0.4,
+      "lower-back": 0.3
+    }
+  },
   "textSource": "opengym"
 }

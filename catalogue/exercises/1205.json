@@ -1,6 +1,6 @@
 {
   "id": "1205",
-  "name": "cable one arm twisting seated row",
+  "name": "cable single arm twist seated row",
   "bodyPart": "back",
   "equipment": "cable",
   "target": "upper back",
@@ -19,6 +19,28 @@
     "Squeeze your shoulder blade back, then return slowly.",
     "Do all reps, then change arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "rear-delts",
+      "biceps",
+      "trapezius",
+      "forearm",
+      "lower-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "rear-delts": 0.5,
+      "biceps": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "femaleVariant": "3597",
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "glutes"
   ],
   "category": "stretching",
+  "hidden": true,
   "description": "Rock back and forth on your spine with legs in a butterfly position. It massages the back and loosens the hips.",
   "instructions": [
     "Sit with the soles of your feet together and knees open.",
@@ -18,5 +19,17 @@
     "Roll forward to sit up again.",
     "Repeat smoothly for 8 to 10 reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

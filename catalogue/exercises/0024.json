@@ -18,6 +18,32 @@
     "Pause for a moment at the bottom of the squat, then push through your heels to return to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "abs",
+      "hamstring",
+      "lower-back",
+      "obliques",
+      "upper-back",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "abs": 0.3,
+      "hamstring": 0.3,
+      "lower-back": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.3,
+      "calves": 0.2
+    }
+  },
   "femaleVariant": "3025",
   "textSource": "exercisedb"
 }

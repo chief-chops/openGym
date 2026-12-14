@@ -112,7 +112,7 @@ describe('the import summary with routines', () => {
     expect(useUI.getState().toastMsg).toBe('1 workout imported · 2 routines imported')
     const S = useStore.getState().S
     expect(S.routines.map(r => r.name)).toEqual(['Basic · A', 'Basic · B'])
-    expect(S.routines[0].ex[0]).toMatchObject({ id: '0043', sets: 3, reps: 5, weight: 100, note: 'progress: lp(2.5kg)' })
+    expect(S.routines[0].ex[0]).toMatchObject({ id: '3593', sets: 3, reps: 5, weight: 100, note: 'progress: lp(2.5kg)' })
   })
 
   it('says so when a file looks like an app’s export and does not read as one', async () => {

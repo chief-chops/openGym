@@ -8,6 +8,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0315",
   "description": "An incline dumbbell curl on a bench. Your arms hang behind the body to stretch the biceps.",
   "instructions": [
     "Sit on an incline bench with a dumbbell in each hand, palms facing forward and arms fully extended.",
@@ -17,5 +18,19 @@
     "Inhale and slowly begin to lower the dumbbells back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

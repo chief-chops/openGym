@@ -1,6 +1,6 @@
 {
   "id": "2288",
-  "name": "lever gripper hands",
+  "name": "machine gripper hands",
   "bodyPart": "lower arms",
   "equipment": "leverage machine",
   "machineKind": "other",
@@ -18,5 +18,14 @@
     "Hold the contraction for a second, then slowly release and return to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "exercisedb"
 }

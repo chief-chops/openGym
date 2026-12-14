@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Seated knee abduction with the feet lifted. It trains the outer hips and core.",
   "instructions": [
     "Sit tall and lift your feet off the floor.",
@@ -18,5 +19,14 @@
     "Close slowly.",
     "Keep your back straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [],
+    "weights": {
+      "gluteal": 1
+    }
+  },
   "textSource": "opengym"
 }

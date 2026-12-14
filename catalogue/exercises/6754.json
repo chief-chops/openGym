@@ -8,6 +8,7 @@
     "rotator cuff"
   ],
   "category": "rehab",
+  "mergedInto": "0863",
   "description": "A side-lying rotation that turns the forearm upward. It strengthens the rotator cuff without weights.",
   "instructions": [
     "Lie on your side with your elbow bent 90 degrees and tucked at your waist.",
@@ -17,5 +18,17 @@
     "Lower slowly.",
     "Finish the reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

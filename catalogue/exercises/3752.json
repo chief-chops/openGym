@@ -10,6 +10,7 @@
     "hamstrings"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A lying curl where you pull a towel wrapped around your feet with your hands, so your legs provide resistance.",
   "instructions": [
     "Lie on your back and wrap a towel around both feet, holding the ends.",
@@ -18,5 +19,19 @@
     "Lower slowly.",
     "Keep your elbows at your sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

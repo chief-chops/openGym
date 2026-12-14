@@ -11,6 +11,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "mergedInto": "0251",
   "description": "Holding the top of a dip on parallel bars. It builds the triceps and shoulder stability.",
   "instructions": [
     "Grip the parallel bars and press yourself up with straight arms.",
@@ -19,5 +20,23 @@
     "Keep your elbows near your sides.",
     "Hold for 15-30 seconds and step down."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "triceps"
+    ],
+    "secondaries": [
+      "front-delts",
+      "abs",
+      "upper-back"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 1,
+      "front-delts": 0.5,
+      "abs": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

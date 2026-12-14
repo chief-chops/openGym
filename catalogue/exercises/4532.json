@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "olympic",
+  "hidden": true,
   "description": "Swinging a kettlebell from between your legs to overhead in one motion. It builds power through the whole body.",
   "instructions": [
     "Stand over the kettlebell and hinge to grip it with one hand.",
@@ -19,5 +20,43 @@
     "Punch your hand through to catch it overhead with a straight arm.",
     "Lower it back under control and repeat, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts",
+      "gluteal",
+      "hamstring",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "trapezius",
+      "lower-back",
+      "abs",
+      "adductors",
+      "rear-delts",
+      "side-delts",
+      "triceps",
+      "upper-back",
+      "calves",
+      "forearm",
+      "obliques"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "gluteal": 1,
+      "hamstring": 1,
+      "quadriceps": 1,
+      "trapezius": 0.7,
+      "lower-back": 0.6,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "rear-delts": 0.4,
+      "side-delts": 0.4,
+      "triceps": 0.4,
+      "upper-back": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

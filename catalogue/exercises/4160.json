@@ -10,6 +10,7 @@
     "soleus"
   ],
   "category": "isometric",
+  "hidden": true,
   "description": "Hold a squat while lifting and lowering your heels. It combines quad endurance with calf work.",
   "instructions": [
     "Stand with feet shoulder width apart and lower into a half squat.",
@@ -19,5 +20,14 @@
     "Repeat while holding the squat position.",
     "Keep your knees tracking over your toes."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

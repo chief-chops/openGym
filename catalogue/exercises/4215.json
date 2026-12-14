@@ -1,6 +1,6 @@
 {
   "id": "4215",
-  "name": "lever one arm low row (plate loaded)",
+  "name": "plate loaded machine single arm low row",
   "bodyPart": "back",
   "equipment": "leverage machine",
   "machineKind": "seated-row",
@@ -21,5 +21,27 @@
     "Lower slowly until your arm is straight.",
     "Finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

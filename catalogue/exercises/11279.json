@@ -1,6 +1,6 @@
 {
   "id": "11279",
-  "name": "cable standing single arm overhead triceps extension v. 3",
+  "name": "cable single arm overhead triceps extension",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "triceps",
@@ -17,5 +17,14 @@
     "Squeeze your triceps at the top.",
     "Lower slowly, finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

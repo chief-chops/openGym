@@ -9,6 +9,7 @@
     "brachialis"
   ],
   "category": "strength",
+  "mergedInto": "0079",
   "description": "A wrist curl with an overhand grip, which trains the extensors on the top of the forearm.",
   "instructions": [
     "Sit on a bench with your feet flat on the ground and hold a barbell with an overhand grip, palms facing down.",
@@ -17,6 +18,15 @@
     "Pause for a moment at the top, then slowly lower the barbell back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "femaleVariant": "3029",
   "textSource": "exercisedb"
 }

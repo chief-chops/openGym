@@ -9,6 +9,7 @@
     "ankles"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated calf raise with weight resting on your thighs. The bent knee focuses the work on the soleus beneath the calf.",
   "instructions": [
     "Sit on a bench with feet flat and the weight resting on your thighs.",
@@ -18,5 +19,14 @@
     "Lower your heels slowly below the edge for a stretch.",
     "Hold the weight steady throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

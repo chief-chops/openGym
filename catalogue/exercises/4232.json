@@ -9,6 +9,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Wrist curls with palms down while seated, using a weight. They build the muscles on top of the forearm.",
   "instructions": [
     "Sit with your forearms on your thighs, palms facing down.",
@@ -18,5 +19,14 @@
     "Lower slowly.",
     "Keep your forearms still on your thighs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

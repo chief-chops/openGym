@@ -9,6 +9,7 @@
     "chest"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A harder bench dip with your feet on a second bench. It places greater load on the triceps.",
   "instructions": [
     "Place your hands on one bench behind you and your heels on another in front.",
@@ -17,5 +18,23 @@
     "Press back up.",
     "Keep your back close to the bench."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "triceps"
+    ],
+    "secondaries": [
+      "front-delts",
+      "abs",
+      "upper-back"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 1,
+      "front-delts": 0.5,
+      "abs": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

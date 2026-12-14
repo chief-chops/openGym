@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A crunch on a stability ball with the legs in a frog position to hit the lower abs.",
   "instructions": [
     "Lie back on a stability ball with your lower back supported.",
@@ -19,5 +20,17 @@
     "Squeeze your abs.",
     "Lower slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

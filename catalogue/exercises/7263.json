@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "Seated punching move that fires the abs and shoulders with quick uppercut punches.",
   "instructions": [
     "Sit tall on the edge of a chair with your fists up by your chin.",

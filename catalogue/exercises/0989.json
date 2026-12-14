@@ -9,6 +9,7 @@
     "triceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A one-arm chest press with a band that adds a twist. It trains the chest and core.",
   "instructions": [
     "Attach the band to a sturdy anchor point at chest height.",
@@ -20,5 +21,21 @@
     "Slowly return to the starting position and repeat for the desired number of repetitions.",
     "Switch sides and repeat the exercise with the other hand."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

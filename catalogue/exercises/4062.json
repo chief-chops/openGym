@@ -1,6 +1,6 @@
 {
   "id": "4062",
-  "name": "lever lying banded t bar row",
+  "name": "machine prone banded t-bar row",
   "bodyPart": "back",
   "equipment": "leverage machine",
   "machineKind": "t-bar-row",
@@ -20,5 +20,27 @@
     "Pause at the top.",
     "Lower slowly against the band tension."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

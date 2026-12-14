@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Standing leg swings across the body to work the inner thigh. A simple move for the adductors.",
   "instructions": [
     "Stand tall next to a wall or chair and hold on for balance.",
@@ -18,5 +19,23 @@
     "Return slowly to the start without leaning.",
     "Finish your reps, then turn around and switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "adductors"
+    ],
+    "secondaries": [
+      "quadriceps",
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "adductors": 1,
+      "quadriceps": 0.3,
+      "gluteal": 0.2,
+      "hamstring": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

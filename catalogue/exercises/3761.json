@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0294",
   "description": "Seated curls, alternating arms, to build the biceps.",
   "instructions": [
     "Sit upright holding a dumbbell in each hand with arms hanging.",
@@ -17,5 +18,19 @@
     "Lower slowly.",
     "Alternate arms and avoid swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

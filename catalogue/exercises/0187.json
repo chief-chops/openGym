@@ -12,6 +12,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "0186",
   "description": "A lying triceps extension using a cable, which keeps constant tension on the back of the arms. Good for building triceps size and strength.",
   "instructions": [
     "Set a low pulley with a bar or rope and lie on a bench with your head near the stack.",
@@ -21,5 +22,14 @@
     "Press back up by straightening your arms.",
     "Keep your elbows pointing at the ceiling and don't flare them."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

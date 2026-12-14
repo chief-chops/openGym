@@ -11,6 +11,7 @@
     "grip muscles"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Hanging inverted, you move your shoulder blades to lift the body slightly. It builds the traps and scapular control.",
   "instructions": [
     "Set up under a bar or rings and hang with straight arms.",
@@ -19,5 +20,21 @@
     "Hold briefly, then lower to a full hang.",
     "Repeat for controlled reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "trapezius"
+    ],
+    "secondaries": [
+      "forearm",
+      "upper-back",
+      "lower-back"
+    ],
+    "weights": {
+      "trapezius": 1,
+      "forearm": 0.4,
+      "upper-back": 0.4,
+      "lower-back": 0.3
+    }
+  },
   "textSource": "opengym"
 }

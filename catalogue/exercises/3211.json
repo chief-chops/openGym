@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "calisthenics",
+  "mergedInto": "1182",
   "description": "A beginner-friendly push-up with the knees on the floor. It builds chest, shoulder and triceps strength with less load than a standard push-up.",
   "instructions": [
     "Start by kneeling on the ground with your hands shoulder-width apart, fingers pointing forward.",
@@ -17,5 +18,23 @@
     "Continue lowering until your chest is just above the ground, then push back up to the starting position by straightening your arms.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "exercisedb"
 }

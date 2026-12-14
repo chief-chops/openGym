@@ -1,6 +1,6 @@
 {
   "id": "4370",
-  "name": "smith seated calf raise",
+  "name": "smith machine seated calf raise",
   "bodyPart": "lower legs",
   "equipment": "smith machine",
   "machineKind": "smith",
@@ -18,5 +18,14 @@
     "Pause at the top.",
     "Lower slowly for a full stretch."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -11,6 +11,7 @@
     "upper chest"
   ],
   "category": "strength",
+  "mergedInto": "0576",
   "description": "A seated machine press with a weight stack. It is a stable way to build the chest and triceps.",
   "instructions": [
     "Set the seat so the handles are level with your mid chest.",
@@ -20,5 +21,21 @@
     "Return slowly to a gentle chest stretch.",
     "Keep your feet flat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

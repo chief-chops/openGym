@@ -9,6 +9,7 @@
     "lower back"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A lying check comparing the length of both legs. It is done gently and with a relaxed body.",
   "instructions": [
     "Lie flat on your back with legs straight and feet together.",

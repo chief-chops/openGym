@@ -8,6 +8,7 @@
     "trapezius"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A shrug performed supported on parallel bars. It lifts and lowers the shoulders to train the traps.",
   "instructions": [
     "Support yourself on parallel bars with straight arms.",
@@ -17,5 +18,21 @@
     "Lower with control.",
     "Keep your elbows locked."
   ],
+  "muscleMap": {
+    "primaries": [
+      "trapezius"
+    ],
+    "secondaries": [
+      "forearm",
+      "upper-back",
+      "lower-back"
+    ],
+    "weights": {
+      "trapezius": 1,
+      "forearm": 0.4,
+      "upper-back": 0.4,
+      "lower-back": 0.3
+    }
+  },
   "textSource": "opengym"
 }

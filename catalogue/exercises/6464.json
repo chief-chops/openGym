@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "mergedInto": "6160",
   "description": "A glute bridge with the soles of your feet together and knees open, which shifts the focus onto your glutes.",
   "instructions": [
     "Lie on your back with the soles of your feet together and knees falling out.",
@@ -18,5 +19,21 @@
     "Squeeze your glutes at the top.",
     "Lower slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

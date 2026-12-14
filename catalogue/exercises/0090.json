@@ -1,6 +1,6 @@
 {
   "id": "0090",
-  "name": "barbell seated good morning",
+  "name": "barbell seated goodmorning",
   "bodyPart": "upper legs",
   "equipment": "barbell",
   "target": "hamstrings",
@@ -17,6 +17,24 @@
     "Pause for a moment at the bottom, then push through your heels to return to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "adductors",
+      "abs"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "adductors": 0.4,
+      "abs": 0.3
+    }
+  },
   "femaleVariant": "2602",
   "textSource": "exercisedb"
 }

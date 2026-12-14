@@ -1,6 +1,6 @@
 {
   "id": "0118",
-  "name": "barbell reverse grip bent over row",
+  "name": "barbell bent over supinated grip row",
   "bodyPart": "back",
   "equipment": "barbell",
   "target": "upper back",
@@ -24,9 +24,24 @@
     ],
     "secondaries": [
       "biceps",
+      "trapezius",
+      "lower-back",
       "rear-delts",
-      "forearm"
-    ]
+      "forearm",
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.6,
+      "trapezius": 0.4,
+      "lower-back": 0.3,
+      "rear-delts": 0.3,
+      "forearm": 0.2,
+      "gluteal": 0.2,
+      "hamstring": 0.2
+    }
   },
   "femaleVariant": "2467",
   "textSource": "exercisedb"

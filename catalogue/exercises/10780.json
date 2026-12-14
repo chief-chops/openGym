@@ -8,6 +8,7 @@
     "sternocleidomastoid"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Gentle chin tuck while lying on your back. It strengthens the front neck muscles.",
   "instructions": [
     "Lie on your back with your knees bent.",
@@ -17,5 +18,14 @@
     "Lower slowly.",
     "Keep the motion small and smooth."
   ],
+  "muscleMap": {
+    "primaries": [
+      "trapezius"
+    ],
+    "secondaries": [],
+    "weights": {
+      "trapezius": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "hidden": true,
   "description": "Holding a stick overhead or in front while you brace your midsection. Builds trunk stability and teaches you to keep the ribs down.",
   "instructions": [
     "Stand tall with your feet hip-width apart and hold a stick in both hands.",

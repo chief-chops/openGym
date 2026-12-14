@@ -13,6 +13,7 @@
     "side delts"
   ],
   "category": "olympic",
+  "hidden": true,
   "description": "A one arm dumbbell clean followed by a jerk overhead. Trains explosive power from the legs through the shoulder.",
   "instructions": [
     "Stand over a dumbbell with feet shoulder width apart and grab it with one hand.",
@@ -20,5 +21,41 @@
     "Dip your knees, then drive up and press the dumbbell overhead to a locked arm.",
     "Lower it back to the shoulder and then the floor with control, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts",
+      "gluteal",
+      "hamstring",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "trapezius",
+      "triceps",
+      "lower-back",
+      "abs",
+      "adductors",
+      "side-delts",
+      "upper-back",
+      "calves",
+      "forearm",
+      "obliques"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "gluteal": 1,
+      "hamstring": 1,
+      "quadriceps": 1,
+      "trapezius": 0.7,
+      "triceps": 0.7,
+      "lower-back": 0.6,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "side-delts": 0.4,
+      "upper-back": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

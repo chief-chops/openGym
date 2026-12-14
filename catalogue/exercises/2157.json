@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A side lying leg raise against a band that works the outer hip and glutes.",
   "instructions": [
     "Place a band around your thighs or ankles and lie on your side with your legs straight.",
@@ -18,5 +19,16 @@
     "Pause at the top.",
     "Lower slowly, finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

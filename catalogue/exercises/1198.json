@@ -10,6 +10,7 @@
     "quadriceps"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A pull-up that uses a small jump to help you up, then a slow lowering phase. Good for building pulling strength.",
   "instructions": [
     "Stand under a pull-up bar and grip it slightly wider than your shoulders.",
@@ -18,5 +19,27 @@
     "Lower yourself slowly until your arms are straight.",
     "Reset on the floor and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

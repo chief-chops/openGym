@@ -10,6 +10,7 @@
     "rotator cuff"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Lying on your back, raise a light stick from your hips to overhead. It helps shoulder mobility.",
   "instructions": [
     "Lie on your back holding a stick with an overhand grip.",
@@ -18,5 +19,25 @@
     "Return to your thighs slowly.",
     "Keep your ribs down throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "side-delts",
+      "chest",
+      "trapezius",
+      "biceps",
+      "rear-delts"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "side-delts": 0.4,
+      "chest": 0.3,
+      "trapezius": 0.3,
+      "biceps": 0.2,
+      "rear-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

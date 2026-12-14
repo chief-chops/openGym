@@ -8,6 +8,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A dumbbell triceps extension done on an exercise ball, lowering the weight behind your head. Targets the triceps and challenges your balance.",
   "instructions": [
     "Sit on a stability ball with a dumbbell in each hand, then walk forward until your upper back rests on the ball.",
@@ -16,5 +17,14 @@
     "Straighten your arms to press them back up.",
     "Keep your hips up for the whole set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "exercisedb"
 }

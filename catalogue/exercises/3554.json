@@ -10,6 +10,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "mergedInto": "0313",
   "description": "A hammer curl with water bottles as light weights. It trains the biceps and forearms.",
   "instructions": [
     "Hold a filled bottle in each hand with palms facing each other.",
@@ -19,5 +20,19 @@
     "Lower with control.",
     "Avoid swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

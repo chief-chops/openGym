@@ -10,6 +10,7 @@
     "hamstrings"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A side-on jump onto a bench that builds explosive leg power.",
   "instructions": [
     "Stand beside a sturdy bench.",
@@ -19,5 +20,21 @@
     "Step down carefully.",
     "Repeat, alternating sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

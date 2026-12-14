@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A bench dip with extra weight added for more resistance. Builds triceps and front shoulder strength once bodyweight gets easy.",
   "instructions": [
     "Sit on the edge of a bench with your hands gripping the edge, fingers pointing forward.",
@@ -17,5 +18,23 @@
     "Pause for a moment at the bottom, then push yourself back up to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "triceps"
+    ],
+    "secondaries": [
+      "front-delts",
+      "abs",
+      "upper-back"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 1,
+      "front-delts": 0.5,
+      "abs": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

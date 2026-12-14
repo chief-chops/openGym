@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lying on your back, you raise a straight leg toward the ceiling. It trains the hip muscles and leg control.",
   "instructions": [
     "Lie on your back with both legs straight.",
@@ -19,5 +20,16 @@
     "Keep the other leg flat.",
     "Finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -11,6 +11,7 @@
     "hamstrings"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A wall-supported raise of the opposite arm and leg. It trains balance and lower back stability.",
   "instructions": [
     "Stand facing a wall in a bent over position with your hands on it.",
@@ -19,5 +20,16 @@
     "Hold for a second without twisting.",
     "Lower and repeat on the other side."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

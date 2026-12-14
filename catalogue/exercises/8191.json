@@ -1,6 +1,6 @@
 {
   "id": "8191",
-  "name": "cable standing hip flexion",
+  "name": "cable hip flexion",
   "bodyPart": "upper legs",
   "equipment": "cable",
   "target": "hip flexors",
@@ -17,5 +17,19 @@
     "Pause at the top.",
     "Lower slowly. Switch legs after your set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [
+      "quadriceps"
+    ],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

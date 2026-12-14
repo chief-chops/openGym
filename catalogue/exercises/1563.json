@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A standing leg swing forward and backward, loosening the hips. A nice warm-up for the hips and hamstrings.",
   "instructions": [
     "Stand tall next to a wall or support and hold on with one hand.",
@@ -18,5 +19,16 @@
     "Keep your torso upright and avoid arching your lower back.",
     "Do all reps on one side, then turn around and switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "chest"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "An EZ-bar press with a gravity-fighting path that works the shoulders and triceps. Keep the movement smooth and controlled.",
   "instructions": [
     "Start by standing with your feet shoulder-width apart and holding the ez barbell with an overhand grip.",
@@ -16,6 +17,26 @@
     "Press the barbell overhead, extending your arms fully.",
     "Lower the barbell back to shoulder height and repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "femaleVariant": "3603",
   "textSource": "exercisedb"
 }

@@ -10,6 +10,7 @@
     "upper chest"
   ],
   "category": "strength",
+  "mergedInto": "0289",
   "description": "A dumbbell bench press where your grip rotates during the press. It adds a smooth, shoulder-friendly path for the chest.",
   "instructions": [
     "Lie on a bench holding dumbbells at chest level with palms facing each other.",
@@ -18,5 +19,21 @@
     "Lower the weights while rotating back to a neutral grip.",
     "Keep your feet planted and shoulder blades tight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

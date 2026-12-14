@@ -17,5 +17,21 @@
     "Lock out your elbows.",
     "Lower back to the pins."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [
+      "chest",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "triceps": 1,
+      "chest": 0.8,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

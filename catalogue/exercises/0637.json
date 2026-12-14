@@ -1,6 +1,6 @@
 {
   "id": "0637",
-  "name": "olympic barbell triceps extension",
+  "name": "barbell seated behind the neck triceps extension",
   "bodyPart": "upper arms",
   "equipment": "olympic barbell",
   "target": "triceps",
@@ -16,5 +16,14 @@
     "Pause for a moment, then extend your arms back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "exercisedb"
 }

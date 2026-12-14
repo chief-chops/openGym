@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "strength",
+  "mergedInto": "1873",
   "description": "One leg at a time on a plate-loaded extension machine, evening out strength between the legs.",
   "instructions": [
     "Sit with your back against the pad and your shins behind the rollers.",
@@ -17,5 +18,14 @@
     "Lower it slowly.",
     "Repeat with the other leg and keep alternating."
   ],
+  "muscleMap": {
+    "primaries": [
+      "quadriceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "quadriceps": 1
+    }
+  },
   "textSource": "opengym"
 }

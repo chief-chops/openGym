@@ -1,6 +1,6 @@
 {
   "id": "2282",
-  "name": "lever neck extension (plate loaded)",
+  "name": "plate loaded machine neck extension",
   "bodyPart": "neck",
   "equipment": "leverage machine",
   "machineKind": "other",
@@ -19,5 +19,14 @@
     "Return slowly to the start.",
     "Repeat for the planned reps with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "trapezius"
+    ],
+    "secondaries": [],
+    "weights": {
+      "trapezius": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -8,6 +8,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A crunch that curls your upper body up with your knees bent. Works the abs.",
   "instructions": [
     "Lie flat on your back with your knees bent and feet flat on the ground.",
@@ -16,6 +17,18 @@
     "Pause for a moment at the top, then slowly lower your upper body back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "femaleVariant": "2522",
   "textSource": "exercisedb"
 }

@@ -10,6 +10,7 @@
     "feet"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A calf raise using a band for resistance. It builds calf strength and ankle control.",
   "instructions": [
     "Secure the band under your feet or around your shoulders as set up.",
@@ -18,5 +19,14 @@
     "Pause and squeeze your calves.",
     "Lower slowly until your heels are back on the floor."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

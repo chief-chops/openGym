@@ -1,6 +1,6 @@
 {
   "id": "1596",
-  "name": "smith squat to bench",
+  "name": "smith machine box squat",
   "bodyPart": "upper legs",
   "equipment": "smith machine",
   "machineKind": "smith",
@@ -19,5 +19,31 @@
     "Keep your chest up and your knees tracking your toes.",
     "Drive through your heels to stand and rerack when finished."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

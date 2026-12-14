@@ -10,6 +10,7 @@
     "upper back"
   ],
   "category": "strength",
+  "mergedInto": "0294",
   "description": "A biceps curl performed while hinged forward at the hips. The position removes swing and keeps tension on the biceps.",
   "instructions": [
     "Hold a dumbbell in each hand and hinge forward with a flat back.",
@@ -18,5 +19,19 @@
     "Squeeze at the top.",
     "Lower slowly until your arms are straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -1,6 +1,6 @@
 {
   "id": "0044",
-  "name": "barbell good morning",
+  "name": "barbell goodmorning",
   "bodyPart": "upper legs",
   "equipment": "barbell",
   "target": "hamstrings",
@@ -16,6 +16,24 @@
     "Pause for a moment, then return to the starting position by squeezing your glutes and pushing your hips forward.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "adductors",
+      "abs"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "adductors": 0.4,
+      "abs": 0.3
+    }
+  },
   "femaleVariant": "2215",
   "textSource": "exercisedb"
 }

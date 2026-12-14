@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "7547",
   "description": "A wide stance squat holding a kettlebell between your legs, working your glutes, inner thighs and quads.",
   "instructions": [
     "Stand with your feet wider than shoulders and toes turned out, holding a kettlebell with both hands in front of you.",
@@ -19,5 +20,31 @@
     "Lower until your thighs are about parallel.",
     "Drive through your heels to stand and squeeze your glutes."
   ],
+  "muscleMap": {
+    "primaries": [
+      "adductors",
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back",
+      "abs",
+      "upper-back",
+      "calves",
+      "obliques"
+    ],
+    "weights": {
+      "adductors": 1,
+      "gluteal": 1,
+      "quadriceps": 1,
+      "hamstring": 0.5,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "upper-back": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

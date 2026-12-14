@@ -11,6 +11,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push-up with the knees bent and turned to one side, adding a gentle twist to the trunk. It trains the chest and the obliques.",
   "instructions": [
     "Start in a push-up position with your knees bent and both hands under your shoulders.",
@@ -20,5 +21,23 @@
     "Keep your core tight and your hips from sagging.",
     "Switch the side of your knees between sets."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "side delts"
   ],
   "category": "strength",
+  "mergedInto": "0405",
   "description": "A seated overhead press without equipment that trains the shoulders and triceps.",
   "instructions": [
     "Sit tall near the front of a sturdy chair with your feet flat on the floor.",
@@ -18,5 +19,23 @@
     "Press them overhead until your arms are straight.",
     "Lower back to your shoulders under control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "opengym"
 }

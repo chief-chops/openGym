@@ -1,6 +1,6 @@
 {
   "id": "0404",
-  "name": "dumbbell seated shoulder press (parallel grip)",
+  "name": "dumbbell seated neutral grip shoulder press",
   "bodyPart": "shoulders",
   "equipment": "dumbbell",
   "target": "front delts",
@@ -23,12 +23,18 @@
       "front-delts"
     ],
     "secondaries": [
-      "chest",
       "triceps",
+      "side-delts",
       "trapezius",
-      "serratus",
-      "side-delts"
-    ]
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
   },
   "femaleVariant": "2593",
   "textSource": "exercisedb"

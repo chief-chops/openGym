@@ -127,13 +127,13 @@ describe('the exercise dataset', () => {
     const { EXDB } = await import('./exercises-data.js')
     const garbled = EXDB.filter(e => /в°|Ã|Â|â€/.test(e.n)).map(e => e.id + ' ' + e.n)
     expect(garbled).toEqual([])
-    expect(EXDB.find(e => e.id === '0739').n).toBe('sled 45° leg press')
+    expect(EXDB.find(e => e.id === '0739').n).toBe('sled 45 degree leg press')
   })
 
   it('finds the sled presses by their angle', async () => {
     const { EXDB } = await import('./exercises-data.js')
-    const found = EXDB.filter(e => matchExercise(e, '45° leg press')).map(e => e.id)
-    expect(found).toEqual(expect.arrayContaining(['0739', '1464', '0740']))
+    const found = EXDB.filter(e => matchExercise(e, '45 degree leg press')).map(e => e.id)
+    expect(found).toEqual(expect.arrayContaining(['0739', '0740']))
   })
 })
 

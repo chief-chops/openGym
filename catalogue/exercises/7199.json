@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A lying hip abduction with bent knees that targets the outer hip and glutes.",
   "instructions": [
     "Lie on your side with the band above your knees and your knees bent.",
@@ -18,5 +19,14 @@
     "Keep your feet together like a clamshell.",
     "Finish all reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [],
+    "weights": {
+      "gluteal": 1
+    }
+  },
   "textSource": "opengym"
 }

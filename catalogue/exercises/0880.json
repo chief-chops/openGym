@@ -9,6 +9,7 @@
     "lower back"
   ],
   "category": "strength",
+  "mergedInto": "0228",
   "description": "A cable kickback for the glutes with an ankle strap. This is a second version of the move.",
   "instructions": [
     "Attach an ankle strap to a low cable and stand facing the stack.",
@@ -17,5 +18,19 @@
     "Squeeze your glute at the top.",
     "Return slowly, then switch legs after your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.4,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

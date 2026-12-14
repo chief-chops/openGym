@@ -9,6 +9,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A side bridge with a top leg lift. Works the outer hips and glutes plus the core.",
   "instructions": [
     "Lie on your side with your legs extended and stacked on top of each other.",
@@ -18,6 +19,15 @@
     "Pause for a moment at the top, then lower your leg back down.",
     "Repeat for the desired number of repetitions, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [],
+    "weights": {
+      "gluteal": 1
+    }
+  },
   "femaleVariant": "0704",
   "textSource": "exercisedb"
 }

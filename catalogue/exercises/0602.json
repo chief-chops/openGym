@@ -1,6 +1,6 @@
 {
   "id": "0602",
-  "name": "lever seated reverse fly",
+  "name": "machine seated rear delt fly",
   "bodyPart": "shoulders",
   "equipment": "leverage machine",
   "machineKind": "pec-deck",
@@ -25,7 +25,12 @@
     "secondaries": [
       "trapezius",
       "upper-back"
-    ]
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
   },
   "femaleVariant": "2822",
   "textSource": "exercisedb"

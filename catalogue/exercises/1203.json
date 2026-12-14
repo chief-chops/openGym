@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0190",
   "description": "A single-arm cable curl with the elbow pointing slightly out to emphasise the inner biceps.",
   "instructions": [
     "Attach a handle to a low cable and stand facing the stack.",
@@ -17,5 +18,19 @@
     "Squeeze at the top, then lower under control.",
     "Finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

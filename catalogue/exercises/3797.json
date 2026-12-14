@@ -11,6 +11,7 @@
     "obliques"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A split squat done while holding the band out in front of you. It builds single-leg strength and core stability.",
   "instructions": [
     "Anchor the band at chest height and stand side-on to it.",
@@ -19,5 +20,31 @@
     "Push through your front foot to rise.",
     "Finish your reps, then switch legs and anchor side."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

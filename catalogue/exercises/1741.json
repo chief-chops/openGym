@@ -9,6 +9,7 @@
     "back"
   ],
   "category": "strength",
+  "mergedInto": "0430",
   "description": "Both arms extend dumbbells backward at once from a hinged position. A simple way to load the triceps from the back of the arm.",
   "instructions": [
     "Stand with your feet shoulder-width apart and hold a dumbbell in each hand.",
@@ -17,5 +18,14 @@
     "Slowly lower the dumbbells back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "exercisedb"
 }

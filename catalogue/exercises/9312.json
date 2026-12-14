@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "With your hands on a high bar, you do an easier incline push up. A great stepping stone toward floor push ups.",
   "instructions": [
     "Set a bar at about waist or chest height.",
@@ -19,5 +20,23 @@
     "Press back up to straight arms.",
     "Keep your core and glutes tight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

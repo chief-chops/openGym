@@ -9,6 +9,7 @@
     "upper back"
   ],
   "category": "rehab",
+  "hidden": true,
   "description": "A band drill that strengthens the small rotator cuff muscles on the back of the shoulder.",
   "instructions": [
     "Anchor the band at elbow height and stand sideways to it.",
@@ -17,5 +18,17 @@
     "Pause, then return slowly.",
     "Complete the reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

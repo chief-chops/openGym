@@ -12,6 +12,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A one arm clean with a body twist followed by a press overhead. Builds power and coordination from hips to shoulder.",
   "instructions": [
     "Stand with feet shoulder width apart, holding a weight in one hand low in front of you.",
@@ -20,5 +21,41 @@
     "Press the weight overhead until your arm locks.",
     "Lower with control and repeat, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts",
+      "gluteal",
+      "hamstring",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "trapezius",
+      "triceps",
+      "lower-back",
+      "abs",
+      "adductors",
+      "side-delts",
+      "upper-back",
+      "calves",
+      "forearm",
+      "obliques"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "gluteal": 1,
+      "hamstring": 1,
+      "quadriceps": 1,
+      "trapezius": 0.7,
+      "triceps": 0.7,
+      "lower-back": 0.6,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "side-delts": 0.4,
+      "upper-back": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

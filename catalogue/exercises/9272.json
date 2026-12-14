@@ -9,6 +9,7 @@
     "ankles"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Sitting on the floor, you pull your toes toward your shins to work the muscles at the front of the lower leg.",
   "instructions": [
     "Sit on the floor with your legs straight and your hands behind you.",
@@ -18,5 +19,14 @@
     "Lower the toes slowly.",
     "Repeat for the set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "tibialis"
+    ],
+    "secondaries": [],
+    "weights": {
+      "tibialis": 1
+    }
+  },
   "textSource": "opengym"
 }

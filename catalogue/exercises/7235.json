@@ -10,6 +10,7 @@
     "trapezius"
   ],
   "category": "strength",
+  "mergedInto": "3684",
   "description": "A light dumbbell rotation that trains the rear shoulder and rotator cuff.",
   "instructions": [
     "Stand tall holding a light dumbbell with your elbow tucked and bent to 90 degrees.",
@@ -19,5 +20,17 @@
     "Return slowly.",
     "Finish all reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

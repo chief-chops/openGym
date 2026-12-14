@@ -1,6 +1,6 @@
 {
   "id": "0351",
-  "name": "dumbbell lying triceps extension",
+  "name": "dumbbell skullcrusher",
   "bodyPart": "upper arms",
   "equipment": "dumbbell",
   "target": "triceps",
@@ -19,6 +19,15 @@
     "Pause for a moment, then extend your arms back up to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "2251",
   "textSource": "exercisedb"
 }

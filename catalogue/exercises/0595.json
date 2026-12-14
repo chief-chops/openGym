@@ -9,6 +9,7 @@
     "obliques"
   ],
   "category": "strength",
+  "mergedInto": "1452",
   "description": "Seated on a machine with a chest pad, you curl your torso forward against resistance. Works the abs.",
   "instructions": [
     "Adjust the seat height and chest pad position according to your comfort.",
@@ -19,6 +20,18 @@
     "Slowly return to the starting position by contracting your abs and pulling yourself back up.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "femaleVariant": "3753",
   "textSource": "exercisedb"
 }

@@ -8,6 +8,7 @@
     "abdominals"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "On an incline, you sit up and twist toward each side. It works the abs and obliques.",
   "instructions": [
     "Set up an incline bench at a 45-degree angle.",
@@ -19,5 +20,16 @@
     "Repeat the movement, this time twisting your torso to the other side.",
     "Continue alternating sides for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A jumping jack where your arms and legs cross over each other at the center. It raises your heart rate and warms up the whole body.",
   "instructions": [
     "Stand with your feet together and arms by your sides.",
@@ -18,5 +19,21 @@
     "Land softly on the balls of your feet.",
     "Keep a steady rhythm and continue for 30-60 seconds."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

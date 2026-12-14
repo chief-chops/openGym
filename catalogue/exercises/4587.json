@@ -11,6 +11,7 @@
     "calves"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A quick snapping front kick at a bag that trains speed and control in the thigh and hip.",
   "instructions": [
     "Stand in a fighting stance facing the bag.",

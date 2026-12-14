@@ -10,6 +10,7 @@
     "rear delts"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "A Pilates back extension on your belly that lifts the chest and strengthens the spine.",
   "instructions": [
     "Lie face down with hands beside your chest and legs together.",
@@ -18,5 +19,23 @@
     "Keep your neck long and shoulders away from your ears.",
     "Lower slowly with control and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

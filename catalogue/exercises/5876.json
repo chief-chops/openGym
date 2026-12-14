@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lean into suspension straps and straighten your arms from a bent position. It trains the triceps using your body weight.",
   "instructions": [
     "Hold the handles and lean forward with a straight body.",
@@ -17,5 +18,14 @@
     "Pause when your arms are straight.",
     "Lower back slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

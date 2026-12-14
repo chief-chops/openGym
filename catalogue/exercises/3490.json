@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A kneeling push-up with the hands on a box, so the body slopes downward. It's an easier push-up that still stresses the chest and shoulders.",
   "instructions": [
     "Place a sturdy box in front of you and kneel on the floor.",
@@ -20,5 +21,23 @@
     "Press back up until your arms are straight.",
     "Keep your hips from sagging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

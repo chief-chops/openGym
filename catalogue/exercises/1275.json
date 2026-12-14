@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A push-up that drops to the knees and presses back up. It trains the chest and triceps.",
   "instructions": [
     "Start in a high plank position with your hands slightly wider than shoulder-width apart.",
@@ -17,5 +18,23 @@
     "Push yourself back up to the starting position by extending your arms.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "exercisedb"
 }

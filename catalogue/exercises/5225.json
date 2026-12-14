@@ -1,6 +1,6 @@
 {
   "id": "5225",
-  "name": "smith back wide shrug",
+  "name": "smith machine back wide grip shrug",
   "bodyPart": "back",
   "equipment": "smith machine",
   "machineKind": "smith",
@@ -19,5 +19,21 @@
     "Pause at the top.",
     "Lower slowly and keep your arms straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "trapezius"
+    ],
+    "secondaries": [
+      "forearm",
+      "upper-back",
+      "lower-back"
+    ],
+    "weights": {
+      "trapezius": 1,
+      "forearm": 0.4,
+      "upper-back": 0.4,
+      "lower-back": 0.3
+    }
+  },
   "textSource": "opengym"
 }

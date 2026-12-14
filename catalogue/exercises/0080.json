@@ -1,6 +1,6 @@
 {
   "id": "0080",
-  "name": "barbell reverse curl",
+  "name": "barbell pronated grip biceps curl",
   "bodyPart": "upper arms",
   "equipment": "barbell",
   "target": "biceps",
@@ -17,6 +17,20 @@
     "Inhale as you slowly lower the barbell back to the starting position, keeping your upper arms stationary.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "femaleVariant": "2479",
   "textSource": "exercisedb"
 }

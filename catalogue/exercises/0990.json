@@ -9,6 +9,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated one-arm row with a band and a torso twist. It trains the back and obliques.",
   "instructions": [
     "Sit on a bench or chair with your feet flat on the ground and your back straight.",
@@ -24,10 +25,21 @@
       "upper-back"
     ],
     "secondaries": [
-      "biceps",
       "rear-delts",
-      "forearm"
-    ]
+      "biceps",
+      "trapezius",
+      "forearm",
+      "lower-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "rear-delts": 0.5,
+      "biceps": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lower-back": 0.2
+    }
   },
   "femaleVariant": "3843",
   "textSource": "exercisedb"

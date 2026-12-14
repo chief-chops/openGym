@@ -1,6 +1,6 @@
 {
   "id": "0573",
-  "name": "lever back extension",
+  "name": "machine back extension",
   "bodyPart": "back",
   "equipment": "leverage machine",
   "machineKind": "back-extension",
@@ -27,7 +27,12 @@
     "secondaries": [
       "gluteal",
       "hamstring"
-    ]
+    ],
+    "weights": {
+      "lower-back": 1,
+      "gluteal": 0.6,
+      "hamstring": 0.6
+    }
   },
   "femaleVariant": "3607",
   "textSource": "exercisedb"

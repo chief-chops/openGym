@@ -1,6 +1,6 @@
 {
   "id": "5697",
-  "name": "dumbbell lying row on rack",
+  "name": "dumbbell seal row",
   "bodyPart": "back",
   "equipment": "dumbbell",
   "target": "upper back",
@@ -19,5 +19,27 @@
     "Squeeze your shoulder blades together at the top.",
     "Lower slowly to full arm extension."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

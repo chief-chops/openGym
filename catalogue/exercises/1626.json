@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A reverse grip, close grip decline bench press in the smith machine. It works the chest and triceps.",
   "instructions": [
     "Adjust the smith machine to a decline position.",
@@ -19,5 +20,21 @@
     "Pause for a moment at the bottom, then push the barbell back up to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [
+      "chest",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "triceps": 1,
+      "chest": 0.8,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

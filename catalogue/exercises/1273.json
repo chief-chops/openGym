@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "An explosive push-up with a clap in mid-air. It builds power in the chest, shoulders and triceps.",
   "instructions": [
     "Start in a high plank position with your hands slightly wider than shoulder-width apart.",
@@ -17,5 +18,23 @@
     "While in mid-air, clap your hands together before landing back in the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -1,6 +1,6 @@
 {
   "id": "1034",
-  "name": "lever side hip abduction",
+  "name": "machine side hip abduction",
   "bodyPart": "upper legs",
   "equipment": "leverage machine",
   "machineKind": "hip-abduction",
@@ -18,6 +18,15 @@
     "Pause briefly, then return slowly.",
     "Keep your torso upright. Finish the reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [],
+    "weights": {
+      "gluteal": 1
+    }
+  },
   "femaleVariant": "2759",
   "textSource": "opengym"
 }

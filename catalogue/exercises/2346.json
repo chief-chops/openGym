@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A side-by-side form check for back and arm position in bench dips, showing the common mistake next to the correct technique so you can spot it in your own sets.",
   "instructions": [
     "Sit on the edge of a bench, grip it beside your hips and slide your butt off.",
@@ -17,5 +18,23 @@
     "Use a mirror or film a set from the side to check your own position.",
     "Fix the cue before adding weight, and rest between sets so form stays clean."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "triceps"
+    ],
+    "secondaries": [
+      "front-delts",
+      "abs",
+      "upper-back"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 1,
+      "front-delts": 0.5,
+      "abs": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

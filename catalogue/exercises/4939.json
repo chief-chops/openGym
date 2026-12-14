@@ -10,6 +10,7 @@
     "rhomboids"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A prone superman with a rowing motion of the arms. It targets the upper back and the muscles along the spine.",
   "instructions": [
     "Lie face down with arms extended in front.",
@@ -19,5 +20,19 @@
     "Extend your arms forward again.",
     "Keep your neck neutral."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lower-back"
+    ],
+    "secondaries": [
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lower-back": 1,
+      "gluteal": 0.6,
+      "hamstring": 0.6
+    }
+  },
   "textSource": "opengym"
 }

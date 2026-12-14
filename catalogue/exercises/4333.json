@@ -10,6 +10,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A bench reverse crunch where your knees trace a circle. It works the lower abs and obliques.",
   "instructions": [
     "Lie on a bench and grip behind your head for support.",
@@ -18,5 +19,17 @@
     "Reverse the circle on the next rep.",
     "Lower your hips slowly each time."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

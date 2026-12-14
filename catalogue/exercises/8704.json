@@ -12,6 +12,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A burpee that finishes with a jump onto a box, great for full-body conditioning.",
   "instructions": [
     "Stand facing a box.",
@@ -20,5 +21,31 @@
     "Explode up and jump onto the box.",
     "Step down carefully and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

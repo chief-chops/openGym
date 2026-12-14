@@ -1,6 +1,6 @@
 {
   "id": "6554",
-  "name": "glute ham sit up",
+  "name": "glute ham sit-up",
   "bodyPart": "waist",
   "equipment": "leverage machine",
   "machineKind": "back-extension",
@@ -20,5 +20,16 @@
     "Lower slowly under control.",
     "Keep your lower back from over-arching at the bottom."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

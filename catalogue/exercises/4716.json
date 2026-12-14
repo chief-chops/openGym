@@ -11,6 +11,7 @@
     "forearms"
   ],
   "category": "calisthenics",
+  "mergedInto": "0572",
   "description": "A chin-up from a low bar with your feet helping, a stepping stone toward full chin-ups.",
   "instructions": [
     "Set a bar at about chest height and sit or lie beneath it.",
@@ -19,5 +20,27 @@
     "Use your legs only as much as needed.",
     "Lower with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.6,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

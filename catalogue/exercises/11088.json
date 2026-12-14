@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A reverse lunge with an overhead reach and a twist. It warms up the legs, hips and spine together.",
   "instructions": [
     "Stand tall with your arms by your sides.",
@@ -19,5 +20,31 @@
     "Untwist, then push through your front foot to stand.",
     "Alternate legs for the set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

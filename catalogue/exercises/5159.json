@@ -11,6 +11,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "hidden": true,
   "description": "A straight-arm plank held on the hands. It builds trunk stiffness and shoulder stability.",
   "instructions": [
     "Place your hands under your shoulders and extend your legs behind you.",
@@ -19,5 +20,23 @@
     "Keep your neck neutral and look at the floor.",
     "Hold for 20-40 seconds, then lower your knees."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

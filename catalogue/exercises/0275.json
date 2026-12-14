@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A classic floor crunch. It strengthens the abs with a short, controlled curl.",
   "instructions": [
     "Lie on your back with your knees bent and your feet flat.",
@@ -18,5 +19,17 @@
     "Lower with control.",
     "Keep your chin off your chest and your lower back on the floor."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

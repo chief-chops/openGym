@@ -1,6 +1,6 @@
 {
   "id": "3923",
-  "name": "landmine floor one arm chest fly",
+  "name": "landmine floor single arm fly",
   "bodyPart": "chest",
   "equipment": "landmine",
   "target": "pectorals",
@@ -19,5 +19,17 @@
     "Squeeze your chest to bring the bar back up.",
     "Switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

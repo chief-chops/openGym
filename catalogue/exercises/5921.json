@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0370",
   "description": "A preacher curl with a neutral hammer grip that targets the brachialis and forearms along with the biceps.",
   "instructions": [
     "Sit at a preacher bench with your upper arms resting on the pad.",
@@ -17,6 +18,20 @@
     "Squeeze at the top, then lower slowly until your arm is nearly straight.",
     "Complete your reps, then switch arms or alternate."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "femaleVariant": "4337",
   "textSource": "opengym"
 }

@@ -11,6 +11,7 @@
     "hamstrings"
   ],
   "category": "strength",
+  "mergedInto": "4848",
   "description": "A front squat started from a rack or blocks height, so you begin the rep with the bar already set. It builds quad and trunk strength.",
   "instructions": [
     "Set the bar on the blocks or rack at front shoulder height.",
@@ -19,5 +20,31 @@
     "Squat down with a tall chest until your thighs pass parallel.",
     "Stand back up by driving through your feet, then re-rack the bar."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "abs",
+      "hamstring",
+      "lower-back",
+      "obliques",
+      "upper-back",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "abs": 0.3,
+      "hamstring": 0.3,
+      "lower-back": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.3,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

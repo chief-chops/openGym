@@ -17,5 +17,14 @@
     "Follow with your left foot, stepping to the side to return to the starting position.",
     "Repeat for the desired number of repetitions, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [],
+    "weights": {
+      "gluteal": 1
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0297",
   "description": "A seated one-arm curl with the elbow braced on your thigh. It isolates the biceps with a strict path.",
   "instructions": [
     "Sit with your legs apart and a kettlebell in one hand.",
@@ -17,5 +18,19 @@
     "Squeeze at the top.",
     "Lower slowly and switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

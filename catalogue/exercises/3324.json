@@ -12,6 +12,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "An alternating band press angled upward, with a torso twist added to bring in your core. It works the upper chest and trunk together.",
   "instructions": [
     "Anchor a band low behind you and hold the handles at chest height.",
@@ -20,5 +21,21 @@
     "Return under control and press with the other arm.",
     "Keep your hips steady and alternate sides for the full set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.5,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

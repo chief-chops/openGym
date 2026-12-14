@@ -1,6 +1,6 @@
 {
   "id": "8222",
-  "name": "dumbbell underhand renegade row",
+  "name": "dumbbell pronated grip renegade row",
   "bodyPart": "waist",
   "equipment": "dumbbell",
   "target": "abs",
@@ -19,5 +19,27 @@
     "Keep your hips level.",
     "Lower and alternate arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

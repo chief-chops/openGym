@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "mergedInto": "1060",
   "description": "A bodyweight glute bridge with the shoulders on a bench and both feet on the floor. It trains the glutes and hamstrings.",
   "instructions": [
     "Sit on the edge of a bench with your back against it and your feet flat on the ground.",
@@ -17,6 +18,22 @@
     "Pause for a moment at the top, then slowly lower your hips back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "femaleVariant": "2472",
   "textSource": "exercisedb"
 }

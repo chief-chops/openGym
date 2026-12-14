@@ -22,7 +22,10 @@
     "primaries": [
       "calves"
     ],
-    "secondaries": []
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
   },
   "textSource": "exercisedb"
 }

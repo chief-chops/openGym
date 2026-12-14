@@ -1,6 +1,6 @@
 {
   "id": "11053",
-  "name": "smith staggered stance hip thrust",
+  "name": "smith machine b-stance hip thrust",
   "bodyPart": "upper legs",
   "equipment": "smith machine",
   "machineKind": "smith",
@@ -19,5 +19,21 @@
     "Squeeze your glutes.",
     "Lower slowly and switch the stance."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

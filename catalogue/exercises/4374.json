@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "0179",
   "description": "A standing cable fly from a low pulley, sweeping the arms up and across one at a time. It trains the upper chest.",
   "instructions": [
     "Stand between two low pulleys holding the handles.",
@@ -17,5 +18,17 @@
     "Return slowly.",
     "Alternate sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

@@ -4,7 +4,7 @@
 import React, { act } from 'react'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { createRoot } from 'react-dom/client'
-import { EXDB } from './lib/exercises.js'
+import { SHOWN_CATALOGUE } from './lib/exercises.js'
 import { DEF, useStore } from './store/useStore.js'
 import { useUI } from './store/useUI.js'
 import { exConfigSheet, exerciseDetailSheet, exercisePicker } from './sheets.jsx'
@@ -39,7 +39,7 @@ afterEach(() => {
 
 describe('exercise detail star', () => {
   it('adds and removes the exercise from favourites with a toast', () => {
-    const ex = EXDB[0]
+    const ex = SHOWN_CATALOGUE[0]
     exerciseDetailSheet(ex)
     const host = renderTop()
     expect(starOf(host).getAttribute('aria-label')).toBe('Add to favourites')
@@ -55,10 +55,10 @@ describe('exercise detail star', () => {
 
   it('tolerates a profile written before the field existed', () => {
     useStore.setState(s => { const next = { ...s.S }; delete next.favEx; return { S: next } })
-    exerciseDetailSheet(EXDB[0])
+    exerciseDetailSheet(SHOWN_CATALOGUE[0])
     const host = renderTop()
     act(() => starOf(host).click())
-    expect(S().favEx).toEqual([EXDB[0].id])
+    expect(S().favEx).toEqual([SHOWN_CATALOGUE[0].id])
   })
 })
 
@@ -66,7 +66,7 @@ describe('exercise detail star', () => {
 // star was nowhere to be found there.
 describe('config sheet star', () => {
   it('favourites the exercise you are about to add, and the picker then marks it', () => {
-    const ex = EXDB[2]
+    const ex = SHOWN_CATALOGUE[2]
     exConfigSheet(ex, null, vi.fn())
     const host = renderTop()
     expect(starOf(host).getAttribute('aria-label')).toBe('Add to favourites')
@@ -85,7 +85,7 @@ describe('exercise picker', () => {
     const plain = names((exercisePicker(vi.fn()), renderTop())).slice(1)   // drop "Create your own"
     useUI.setState({ sheets: [] })
     const fav = [plain[7], plain[3]]
-    const favIds = fav.map(n => EXDB.find(e => e.n === n).id)
+    const favIds = fav.map(n => SHOWN_CATALOGUE.find(e => e.n === n).id)
     useStore.setState(s => ({ S: { ...s.S, favEx: favIds } }))
     exercisePicker(vi.fn())
     const host = renderTop()
@@ -104,11 +104,11 @@ describe('exercise picker', () => {
     const chip = h => [...h.querySelectorAll('.chips .chip')].find(b => b.textContent.startsWith('Favourites'))
     expect(chip(host)).toBeUndefined()
     useUI.setState({ sheets: [] })
-    useStore.setState(s => ({ S: { ...s.S, favEx: [EXDB[5].id, EXDB[9].id] } }))
+    useStore.setState(s => ({ S: { ...s.S, favEx: [SHOWN_CATALOGUE[5].id, SHOWN_CATALOGUE[9].id] } }))
     exercisePicker(vi.fn())
     host = renderTop()
     expect(chip(host).textContent).toBe('Favourites (2)')
     act(() => chip(host).click())
-    expect(names(host)).toEqual([EXDB[5].n, EXDB[9].n])
+    expect(names(host)).toEqual([SHOWN_CATALOGUE[5].n, SHOWN_CATALOGUE[9].n])
   })
 })

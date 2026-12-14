@@ -1,6 +1,6 @@
 {
   "id": "9803",
-  "name": "standing tibialis raise wall supported",
+  "name": "tibialis raise wall supported",
   "bodyPart": "lower legs",
   "equipment": "body weight",
   "target": "shins",
@@ -18,5 +18,14 @@
     "Pause at the top.",
     "Lower slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "tibialis"
+    ],
+    "secondaries": [],
+    "weights": {
+      "tibialis": 1
+    }
+  },
   "textSource": "opengym"
 }

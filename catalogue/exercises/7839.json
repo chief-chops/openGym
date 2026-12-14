@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A back-lying core drill that moves opposite arms and legs while keeping the lower back flat.",
   "instructions": [
     "Lie on your back with arms straight above you and knees bent at 90 degrees.",
@@ -19,5 +20,23 @@
     "Alternate sides with a slow tempo.",
     "Keep your ribs down."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

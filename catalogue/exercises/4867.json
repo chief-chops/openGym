@@ -10,6 +10,7 @@
     "hip flexors"
   ],
   "category": "yoga",
+  "hidden": true,
   "description": "Seated butterfly pose with gentle knee flapping. It loosens the inner thighs and hips.",
   "instructions": [
     "Sit with the soles of your feet together.",
@@ -18,5 +19,17 @@
     "Keep your spine tall.",
     "Continue for 30 seconds."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

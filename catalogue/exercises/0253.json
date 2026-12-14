@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A chin-up on a bar with a narrow parallel grip and the palms facing in. It works the lats, upper back and biceps.",
   "instructions": [
     "Hang from a pull-up bar with a narrow parallel grip, palms facing towards you.",
@@ -20,13 +21,25 @@
   ],
   "muscleMap": {
     "primaries": [
-      "lats"
+      "lats",
+      "upper-back"
     ],
     "secondaries": [
       "biceps",
+      "abs",
       "rear-delts",
+      "trapezius",
       "forearm"
-    ]
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
   },
   "femaleVariant": "3600",
   "textSource": "exercisedb"

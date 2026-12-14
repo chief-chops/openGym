@@ -10,6 +10,7 @@
     "hip flexors"
   ],
   "category": "strength",
+  "mergedInto": "0175",
   "description": "A kneeling cable crunch that curls the spine toward the hips. It loads the abs against steady resistance.",
   "instructions": [
     "Kneel below a high cable with the rope held beside your head.",
@@ -18,5 +19,17 @@
     "Squeeze your abs at the bottom.",
     "Return slowly to the start without sitting back on your heels."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

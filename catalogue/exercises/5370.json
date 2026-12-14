@@ -1,6 +1,6 @@
 {
   "id": "5370",
-  "name": "cable standing one arm hammer curl (with rope)",
+  "name": "cable single arm hammer curl rope attachment",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "biceps",
@@ -19,5 +19,19 @@
     "Lower slowly.",
     "Finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -1,6 +1,6 @@
 {
   "id": "2334",
-  "name": "sled lying calf press",
+  "name": "sled lying calf raise",
   "bodyPart": "lower legs",
   "equipment": "sled machine",
   "machineKind": "calf-raise",
@@ -19,10 +19,12 @@
     "Lower slowly for a full calf stretch."
   ],
   "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
     "weights": {
-      "calves": 1,
-      "gluteal": 0.4,
-      "hamstring": 0
+      "calves": 1
     }
   },
   "textSource": "exercisedb"

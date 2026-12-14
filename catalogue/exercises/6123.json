@@ -1,6 +1,6 @@
 {
   "id": "6123",
-  "name": "dumbbell unilateral scapula raise",
+  "name": "dumbbell single arm scapula raise",
   "bodyPart": "back",
   "equipment": "dumbbell",
   "target": "upper back",
@@ -19,5 +19,19 @@
     "Lower with control.",
     "Finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "upper-back"
+    ],
+    "secondaries": [
+      "forearm",
+      "trapezius"
+    ],
+    "weights": {
+      "upper-back": 1,
+      "forearm": 0.4,
+      "trapezius": 0.4
+    }
+  },
   "textSource": "opengym"
 }

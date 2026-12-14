@@ -107,7 +107,7 @@ describe('StructuralBalance view', () => {
       expect(name.classList.contains('capitalize'), row.dataset.roleId).toBe(true)
       expect(name.textContent.length).toBeGreaterThan(0)
     }
-    expect(host.querySelector('[data-role-id="narrowBench"] [data-exercise-name]').textContent).toBe('barbell close-grip bench press')
+    expect(host.querySelector('[data-role-id="narrowBench"] [data-exercise-name]').textContent).toBe('barbell close grip bench press')
   })
 
   it('every lift\'s Change exercise says which lift it is for (P4)', () => {

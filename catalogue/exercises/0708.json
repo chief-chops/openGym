@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A crunch focusing on the sides of the waist. It strengthens the obliques.",
   "instructions": [
     "Lie on your back with knees bent and tilted to one side.",
@@ -18,5 +19,17 @@
     "Lower with control.",
     "Finish reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

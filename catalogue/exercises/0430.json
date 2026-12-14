@@ -1,6 +1,6 @@
 {
   "id": "0430",
-  "name": "dumbbell standing triceps extension",
+  "name": "dumbbell triceps extension",
   "bodyPart": "upper arms",
   "equipment": "dumbbell",
   "target": "triceps",
@@ -16,6 +16,15 @@
     "Straighten your arms to lift it back up.",
     "Keep your core tight and avoid arching your back."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "2390",
   "textSource": "exercisedb"
 }

@@ -10,6 +10,7 @@
     "quadriceps"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Opens the front of the hips from a kneeling position by pushing the pelvis forward, which also wakes up the glutes.",
   "instructions": [
     "Kneel on a soft surface with knees hip-width apart and thighs upright.",
@@ -19,5 +20,19 @@
     "Hold for a moment, then return to the start.",
     "Repeat for 8-12 reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.4,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

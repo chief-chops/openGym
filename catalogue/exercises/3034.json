@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "From all fours, you drive one bent knee up toward the ceiling. It targets the glutes without any equipment.",
   "instructions": [
     "Start on hands and knees with your hands under your shoulders.",
@@ -19,6 +20,24 @@
     "Lower slowly without arching your back.",
     "Complete your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "obliques": 0.4
+    }
+  },
   "femaleVariant": "1474",
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "glutes"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A single-leg calf raise with a band, rising onto the ball of the foot. It trains the calves.",
   "instructions": [
     "Stand with your feet hip-width apart and place the band around the ball of your foot.",
@@ -17,5 +18,14 @@
     "Pause for a moment at the top, then slowly lower your heel back down to the starting position.",
     "Repeat for the desired number of repetitions, then switch to the other leg."
   ],
+  "muscleMap": {
+    "primaries": [
+      "tibialis"
+    ],
+    "secondaries": [],
+    "weights": {
+      "tibialis": 1
+    }
+  },
   "textSource": "exercisedb"
 }

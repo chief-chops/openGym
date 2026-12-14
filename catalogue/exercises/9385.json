@@ -1,6 +1,6 @@
 {
   "id": "9385",
-  "name": "smith jm bench press",
+  "name": "smith machine jm press",
   "bodyPart": "upper arms",
   "equipment": "smith machine",
   "machineKind": "smith",
@@ -20,5 +20,14 @@
     "Press the bar back up.",
     "Use a light weight and control the path."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

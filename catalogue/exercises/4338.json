@@ -1,6 +1,6 @@
 {
   "id": "4338",
-  "name": "barbell spider curl",
+  "name": "barbell spider biceps curl",
   "bodyPart": "upper arms",
   "equipment": "barbell",
   "target": "biceps",
@@ -17,5 +17,19 @@
     "Squeeze at the top.",
     "Lower slowly to full extension."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

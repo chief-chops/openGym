@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "4734",
   "description": "A decline sit-up holding one dumbbell overhead. The load adds resistance for the abs.",
   "instructions": [
     "Lie on a decline bench with your feet secured.",
@@ -18,5 +19,16 @@
     "Pause at the top.",
     "Lower slowly to the start."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

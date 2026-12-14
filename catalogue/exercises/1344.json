@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0118",
   "description": "A bent over row with an ez barbell and an underhand grip. It targets the upper back and lats with extra work for the biceps.",
   "instructions": [
     "Stand with your feet shoulder-width apart and knees slightly bent.",
@@ -18,5 +19,31 @@
     "Pause for a moment at the top, then slowly lower the ez barbell back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "trapezius",
+      "lower-back",
+      "rear-delts",
+      "forearm",
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.6,
+      "trapezius": 0.4,
+      "lower-back": 0.3,
+      "rear-delts": 0.3,
+      "forearm": 0.2,
+      "gluteal": 0.2,
+      "hamstring": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

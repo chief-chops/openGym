@@ -1,6 +1,6 @@
 {
   "id": "8879",
-  "name": "cable half kneeling external rotation press",
+  "name": "cable kneeling external shoulder rotation press",
   "bodyPart": "shoulders",
   "equipment": "cable",
   "target": "rear delts",
@@ -19,5 +19,17 @@
     "Return along the same path with control.",
     "Finish your reps and switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

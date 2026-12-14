@@ -10,6 +10,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "hidden": true,
   "description": "Press the back of your hand into a towel on a wall while standing. It trains the rotator cuff without moving the joint.",
   "instructions": [
     "Stand next to a wall with a towel between the back of your hand and the wall.",
@@ -18,5 +19,17 @@
     "Hold the effort for 10 to 20 seconds.",
     "Relax, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

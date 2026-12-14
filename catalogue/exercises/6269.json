@@ -1,6 +1,6 @@
 {
   "id": "6269",
-  "name": "cable standing wrist roll",
+  "name": "cable wrist roll",
   "bodyPart": "lower arms",
   "equipment": "cable",
   "target": "forearms",
@@ -19,5 +19,14 @@
     "Repeat smoothly.",
     "Keep your arms still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

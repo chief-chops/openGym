@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "mergedInto": "0493",
   "description": "Push-up with hands elevated on a bench, an easier version of the push-up.",
   "instructions": [
     "Place hands on a bench slightly wider than shoulders.",
@@ -18,5 +19,23 @@
     "Press back up.",
     "Keep your core tight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

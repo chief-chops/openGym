@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Swing your arms quickly while standing to warm up the shoulders and raise your heart rate.",
   "instructions": [
     "Stand with feet hip width apart and knees soft.",

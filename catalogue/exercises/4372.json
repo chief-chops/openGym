@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "yoga",
+  "hidden": true,
   "description": "A low plank-like yoga pose held just above the floor. It strengthens the core and arms.",
   "instructions": [
     "Lie face down with palms under your shoulders.",

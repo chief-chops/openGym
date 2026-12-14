@@ -9,6 +9,7 @@
     "ankles"
   ],
   "category": "strength",
+  "mergedInto": "0409",
   "description": "A one-leg calf raise holding a dumbbell for a challenging calf workout.",
   "instructions": [
     "Hold a dumbbell in one hand and stand on one foot on a step.",
@@ -17,5 +18,14 @@
     "Press up onto your toes as high as possible.",
     "Complete your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

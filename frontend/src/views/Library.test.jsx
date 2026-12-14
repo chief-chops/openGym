@@ -7,7 +7,7 @@ import { resolve } from 'node:path'
 import { createRoot } from 'react-dom/client'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import Library from './Library.jsx'
-import { EXDB } from '../lib/exercises.js'
+import { SHOWN_CATALOGUE } from '../lib/exercises.js'
 import { CASED_NAME_LANGS, EXERCISE_NAME_LANGS, _setLangState } from '../lib/i18n-core.js'
 
 globalThis.IS_REACT_ACT_ENVIRONMENT = true
@@ -48,7 +48,7 @@ describe('Library favourites', () => {
     const plain = names(render())
     act(() => { mounted.splice(0).forEach(root => root.unmount()) })
     const fav = [plain[6], plain[2]]
-    mocks.S.favEx = fav.map(n => EXDB.find(e => e.n === n).id)
+    mocks.S.favEx = fav.map(n => SHOWN_CATALOGUE.find(e => e.n === n).id)
     const host = render()
     const shown = names(host)
     expect(shown.slice(0, 2)).toEqual(plain.filter(n => fav.includes(n)))
@@ -76,8 +76,8 @@ describe('Library favourites', () => {
   })
 
   it('keeps a favourite on top inside a body-part filter, but never pulls one in from elsewhere', () => {
-    const chest = EXDB.filter(e => e.bp === 'chest')
-    const legs = EXDB.find(e => e.bp !== 'chest')
+    const chest = SHOWN_CATALOGUE.filter(e => e.bp === 'chest')
+    const legs = SHOWN_CATALOGUE.find(e => e.bp !== 'chest')
     mocks.S.favEx = [chest[4].id, legs.id]
     const host = render()
     const chip = [...host.querySelectorAll('.chips .chip')].find(b => b.textContent === 'chest')
@@ -118,17 +118,17 @@ describe('Library header count', () => {
   afterEach(() => _setLangState('en', {}, null, null))
 
   it('shows only the catalogue while you have no exercises of your own', () => {
-    expect(sub(render())).toBe(`${EXDB.length} exercises with animations`)
+    expect(sub(render())).toBe(`${SHOWN_CATALOGUE.length} exercises with animations`)
   })
 
   it('adds "+ 1 of your own" for a single custom exercise', () => {
     mocks.S.customEx = own(1)
-    expect(sub(render())).toBe(`${EXDB.length} animated exercises + 1 of your own`)
+    expect(sub(render())).toBe(`${SHOWN_CATALOGUE.length} animated exercises + 1 of your own`)
   })
 
   it('adds the count for several custom exercises', () => {
     mocks.S.customEx = own(5)
-    expect(sub(render())).toBe(`${EXDB.length} animated exercises + 5 of your own`)
+    expect(sub(render())).toBe(`${SHOWN_CATALOGUE.length} animated exercises + 5 of your own`)
   })
 
   it('uses the language\'s own plural forms (Russian: 1 своё, 2 своих, 5 своих)', async () => {
@@ -141,8 +141,8 @@ describe('Library header count', () => {
     act(() => { mounted.splice(0).forEach(root => root.unmount()) })
     mocks.S.customEx = own(5)
     const five = sub(render())
-    expect(one).toContain(String(EXDB.length))
-    expect(five).toBe(forms.many.replace('{0}', '5').replace('{1}', String(EXDB.length)))
+    expect(one).toContain(String(SHOWN_CATALOGUE.length))
+    expect(five).toBe(forms.many.replace('{0}', '5').replace('{1}', String(SHOWN_CATALOGUE.length)))
     expect(one).not.toBe(five.replace('5', '1'))
   })
 
@@ -216,7 +216,7 @@ describe('Library gym filter while searching', () => {
     homeOnlyDumbbells()
     const host = render()
     expect(line(host)).toBeUndefined()
-    search(host, 'dumbbell curl')
+    search(host, 'dumbbell goblet squat')
     expect(names(host).length).toBeGreaterThan(0)
     expect(line(host)).toBeUndefined()
   })

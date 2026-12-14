@@ -11,6 +11,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A heavy walk in a circle holding a load, building grip, back and leg strength.",
   "instructions": [
     "Pick up the load and hold it against your body.",

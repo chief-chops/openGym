@@ -1,6 +1,6 @@
 {
   "id": "1330",
-  "name": "dumbbell reverse grip incline bench one arm row",
+  "name": "dumbbell incline supinated grip bench single arm row",
   "bodyPart": "back",
   "equipment": "dumbbell",
   "target": "upper back",
@@ -17,6 +17,26 @@
     "Squeeze your back at the top.",
     "Lower slowly, finish the reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.6,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "femaleVariant": "2623",
   "textSource": "exercisedb"
 }

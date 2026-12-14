@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A curl performed kneeling with your upper arms braced on a bench or pad, so the biceps do the work without momentum.",
   "instructions": [
     "Anchor the band low and kneel facing it with your upper arms resting on a bench or pad.",
@@ -17,5 +18,19 @@
     "Squeeze at the top, then lower slowly until your arms are nearly straight.",
     "Keep your upper arms pressed down on the pad."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

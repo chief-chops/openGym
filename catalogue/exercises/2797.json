@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A barbell squat, a small jump and a step back into a rear lunge. A demanding combo for leg strength and power.",
   "instructions": [
     "Rest the barbell across your upper back and stand with feet shoulder width apart.",
@@ -19,6 +20,32 @@
     "Push through the front foot to return to standing.",
     "Alternate legs on each rep, keeping your chest tall."
   ],
-  "textSource": "opengym",
-  "femaleVariant": "2798"
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
+  "femaleVariant": "2798",
+  "textSource": "opengym"
 }

@@ -8,6 +8,7 @@
     "lower back"
   ],
   "category": "strength",
+  "mergedInto": "0857",
   "description": "An ab wheel rollout with a band to help bring you back. It trains the abs with a lighter load.",
   "instructions": [
     "Kneel on the floor and hold the handles of the band with both hands, palms facing down.",
@@ -16,6 +17,26 @@
     "Pause for a moment at the furthest point, then slowly roll the wheel back towards your knees to return to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "lats",
+      "obliques",
+      "triceps",
+      "gluteal",
+      "hip-flexors"
+    ],
+    "weights": {
+      "abs": 1,
+      "lats": 0.4,
+      "obliques": 0.4,
+      "triceps": 0.4,
+      "gluteal": 0.2,
+      "hip-flexors": 0.2
+    }
+  },
   "femaleVariant": "2649",
   "textSource": "exercisedb"
 }

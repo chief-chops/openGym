@@ -1,6 +1,6 @@
 {
   "id": "0328",
-  "name": "dumbbell incline shoulder raise",
+  "name": "dumbbell incline chest shrug",
   "bodyPart": "chest",
   "equipment": "dumbbell",
   "target": "serratus anterior",
@@ -18,5 +18,19 @@
     "Pause for a moment at the top, then inhale and slowly lower the dumbbells back to shoulder height.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "serratus"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "serratus": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "exercisedb"
 }

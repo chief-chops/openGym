@@ -1,6 +1,6 @@
 {
   "id": "5579",
-  "name": "ez bar seated wrist curl",
+  "name": "ez-barbell seated wrist curl",
   "bodyPart": "lower arms",
   "equipment": "ez barbell",
   "target": "forearms",
@@ -17,5 +17,14 @@
     "Curl your wrists up as high as you can.",
     "Keep your forearms still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

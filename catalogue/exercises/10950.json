@@ -12,6 +12,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "hidden": true,
   "description": "A push-up hold on rings with arms fully extended. It demands shoulder stability and core tension.",
   "instructions": [
     "Set the rings low and take a plank with your hands on them.",
@@ -20,5 +21,23 @@
     "Hold for 15-30 seconds.",
     "Lower to the floor to rest."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "triceps"
   ],
   "category": "strength",
+  "mergedInto": "0308",
   "description": "A dumbbell fly done lying back on a stability ball. The unstable surface makes your core work while the chest does the opening and closing.",
   "instructions": [
     "Sit on an exercise ball and hold a dumbbell in each hand.",
@@ -18,6 +19,18 @@
     "Pause for a moment, then reverse the movement and squeeze your chest muscles as you bring the dumbbells back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "femaleVariant": "2620",
   "textSource": "exercisedb"
 }

@@ -11,6 +11,7 @@
     "quadriceps"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "Conditioning combo of two plank jacks followed by four mountain climbers.",
   "instructions": [
     "Start in a high plank.",
@@ -19,5 +20,23 @@
     "Keep your hips level.",
     "Flow through the sequence at a steady pace."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

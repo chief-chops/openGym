@@ -9,6 +9,7 @@
     "rotator cuff"
   ],
   "category": "strength",
+  "mergedInto": "0355",
   "description": "A lateral raise done while leaning away from a support for a greater range on the side delt.",
   "instructions": [
     "Hold a support with one hand and lean your body away.",
@@ -18,5 +19,23 @@
     "Lower slowly to the start.",
     "Finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -11,6 +11,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "mergedInto": "0382",
   "description": "A curl with an overhand grip holding bottles. It trains the forearms and brachialis.",
   "instructions": [
     "Stand tall holding a bottle in each hand with palms facing down.",
@@ -19,5 +20,19 @@
     "Pause at the top.",
     "Lower slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

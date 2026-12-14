@@ -1,6 +1,6 @@
 {
   "id": "0359",
-  "name": "dumbbell one arm reverse fly (with support)",
+  "name": "dumbbell single arm rear delt fly supported",
   "bodyPart": "shoulders",
   "equipment": "dumbbell",
   "target": "rear delts",
@@ -18,6 +18,20 @@
     "Pause for a moment at the top, then slowly lower your arm back down to the starting position.",
     "Repeat for the desired number of repetitions, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "femaleVariant": "2691",
   "textSource": "exercisedb"
 }

@@ -11,6 +11,7 @@
     "rear delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Slide your hands along the floor on a towel, from overhead down toward your sides. It teaches a pulldown pattern for the lats.",
   "instructions": [
     "Kneel or lie face down with your hands on towels on a smooth floor.",
@@ -20,5 +21,25 @@
     "Slide the hands back overhead with control.",
     "Keep your core braced."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

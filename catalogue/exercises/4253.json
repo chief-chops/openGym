@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "0832",
   "description": "A crunch holding a medicine ball for extra resistance. It targets the abs with a simple, adjustable load.",
   "instructions": [
     "Lie on your back with knees bent and feet flat.",
@@ -19,5 +20,17 @@
     "Lower slowly.",
     "Keep your lower back on the floor."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

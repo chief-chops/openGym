@@ -11,6 +11,7 @@
     "adductors"
   ],
   "category": "strength",
+  "mergedInto": "0054",
   "description": "Lunge forward step by step with a barbell on your back. It builds the legs and glutes and challenges balance.",
   "instructions": [
     "Place a barbell on your upper back and stand tall.",
@@ -19,5 +20,31 @@
     "Push through your front foot and bring the back leg forward into the next step.",
     "Continue alternating legs for the set distance."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

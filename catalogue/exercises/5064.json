@@ -10,6 +10,7 @@
     "hamstrings"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Hold dumbbells at your shoulders from a half-kneeling position and rise to standing. It builds single-leg strength, hip drive and balance.",
   "instructions": [
     "Kneel on one knee with the other foot flat in front and hold dumbbells at your shoulders.",
@@ -18,5 +19,37 @@
     "Lower back down under control to half kneeling.",
     "Finish all reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "trapezius",
+      "lower-back",
+      "abs",
+      "adductors",
+      "front-delts",
+      "upper-back",
+      "calves",
+      "forearm",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "quadriceps": 1,
+      "trapezius": 0.7,
+      "lower-back": 0.6,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "front-delts": 0.4,
+      "upper-back": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

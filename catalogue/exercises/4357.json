@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A simple biceps curl with a band underfoot. It trains the front of the arms with elastic resistance.",
   "instructions": [
     "Stand on the band with feet shoulder-width apart and hold the ends, palms up.",
@@ -17,5 +18,19 @@
     "Squeeze at the top.",
     "Lower slowly against the band."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

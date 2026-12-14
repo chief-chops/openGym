@@ -11,6 +11,7 @@
     "calves"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push-up where you kick one leg out to the side at the top. Adds core and hip work to the chest and arm effort.",
   "instructions": [
     "Start in a push-up position with your hands slightly wider than shoulder-width apart and your feet together.",
@@ -19,5 +20,23 @@
     "Return your leg to the starting position and repeat the push-up, alternating legs with each repetition.",
     "Continue alternating leg kicks and push-ups for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "exercisedb"
 }

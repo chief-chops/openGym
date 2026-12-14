@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "0436",
   "description": "A seated triceps move where the dumbbells go from the chest outward in front and back. It hits the triceps from a unique angle.",
   "instructions": [
     "Sit upright holding dumbbells above your chest, palms facing your feet.",
@@ -18,5 +19,14 @@
     "Return to the start in a controlled path.",
     "Keep your back straight and avoid arching."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

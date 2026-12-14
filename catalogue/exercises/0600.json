@@ -1,6 +1,6 @@
 {
   "id": "0600",
-  "name": "lever seated leg raise crunch",
+  "name": "machine seated leg raise crunch",
   "bodyPart": "waist",
   "equipment": "leverage machine",
   "machineKind": "ab-machine",
@@ -17,6 +17,18 @@
     "Pause for a moment at the top, then slowly lower your legs and torso back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "femaleVariant": "3647",
   "textSource": "exercisedb"
 }

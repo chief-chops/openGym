@@ -8,6 +8,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated biceps curl using a resistance band. Builds the biceps.",
   "instructions": [
     "Sit on a chair or bench with your back straight and feet flat on the ground.",
@@ -17,6 +18,20 @@
     "Inhale and slowly lower the resistance band back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "femaleVariant": "3134",
   "textSource": "exercisedb"
 }

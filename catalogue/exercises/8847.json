@@ -10,6 +10,7 @@
     "rotator cuff"
   ],
   "category": "strength",
+  "mergedInto": "0584",
   "description": "A standing machine lateral raise that isolates the side shoulders.",
   "instructions": [
     "Stand in the machine with pads against your arms.",
@@ -18,5 +19,23 @@
     "Pause at the top.",
     "Lower slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

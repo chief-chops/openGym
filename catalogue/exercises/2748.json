@@ -1,6 +1,6 @@
 {
   "id": "2748",
-  "name": "lever kneeling reverse hyperextension",
+  "name": "machine kneeling reverse hyperextension",
   "bodyPart": "upper legs",
   "equipment": "leverage machine",
   "machineKind": "glute-machine",
@@ -18,5 +18,19 @@
     "Squeeze your glute at the top.",
     "Lower slowly and switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "lower-back",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "lower-back": 0.8,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

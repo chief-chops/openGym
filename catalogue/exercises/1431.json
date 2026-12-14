@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0572",
   "description": "A chin-up done on an assisted machine that takes part of your body weight. It builds the lats and biceps while you work up to full chin-ups.",
   "instructions": [
     "Set the assistance and stand on the platform.",
@@ -20,13 +21,25 @@
   ],
   "muscleMap": {
     "primaries": [
-      "lats"
+      "lats",
+      "upper-back"
     ],
     "secondaries": [
       "biceps",
+      "abs",
       "rear-delts",
+      "trapezius",
       "forearm"
-    ]
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.6,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
   },
   "textSource": "exercisedb"
 }

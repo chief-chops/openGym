@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "A reformer squat variation that builds the legs. It focuses on controlled bending and straightening.",
   "instructions": [
     "Set your feet on the carriage and platform.",
@@ -20,5 +21,31 @@
     "Press back up to standing.",
     "Move with the carriage smoothly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

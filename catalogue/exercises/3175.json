@@ -14,6 +14,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "0308",
   "description": "A dumbbell fly with your feet lifted and knees at 90 degrees. It stretches the chest and keeps your back flat.",
   "instructions": [
     "Lie on a bench holding dumbbells above your chest.",
@@ -23,5 +24,17 @@
     "Bring the dumbbells back together over your chest.",
     "Move slowly and keep your back flat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

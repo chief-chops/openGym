@@ -9,6 +9,7 @@
     "back"
   ],
   "category": "strength",
+  "mergedInto": "0423",
   "description": "A single-arm triceps extension performed bent over with the upper arm pinned to your side. Builds triceps strength and control.",
   "instructions": [
     "Stand with your feet shoulder-width apart and hold a dumbbell in one hand.",
@@ -17,5 +18,14 @@
     "Slowly lower the dumbbell back to the starting position.",
     "Repeat for the desired number of repetitions, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "exercisedb"
 }

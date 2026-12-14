@@ -1,6 +1,6 @@
 {
   "id": "1253",
-  "name": "lever donkey calf raise",
+  "name": "machine donkey calf raise",
   "bodyPart": "lower legs",
   "equipment": "leverage machine",
   "machineKind": "calf-raise",
@@ -23,7 +23,10 @@
     "primaries": [
       "calves"
     ],
-    "secondaries": []
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
   },
   "textSource": "exercisedb"
 }

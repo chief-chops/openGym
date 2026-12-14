@@ -1,6 +1,6 @@
 {
   "id": "0521",
-  "name": "kettlebell alternating renegade row",
+  "name": "kettlebell alternate renegade row",
   "bodyPart": "back",
   "equipment": "kettlebell",
   "target": "upper back",
@@ -17,6 +17,28 @@
     "Lower the kettlebell back down to the starting position and repeat with the other arm.",
     "Continue alternating arms for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "femaleVariant": "2533",
   "textSource": "exercisedb"
 }

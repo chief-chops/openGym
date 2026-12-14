@@ -19,6 +19,18 @@
     "Switch sides in a pedalling motion.",
     "Keep your lower back pressed down."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "femaleVariant": "6212",
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "1206",
   "description": "A cable hinge with straight legs that trains the glutes and hamstrings.",
   "instructions": [
     "Attach a rope to a low pulley and stand facing away from the stack.",
@@ -19,5 +20,21 @@
     "Squeeze your glutes at the top.",
     "Hinge back with control and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back",
+      "forearm"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.8,
+      "lower-back": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

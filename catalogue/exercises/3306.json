@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A strongman grip challenge based on the legend of Fingal's fingers. It tests hand and forearm strength.",
   "instructions": [
     "Set up the implement in front of you.",

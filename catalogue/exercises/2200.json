@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A hip thrust done by rolling a ball under your body, which trains the glutes and challenges your balance.",
   "instructions": [
     "Lie on your back with your heels on a stability ball and your arms by your sides.",
@@ -19,5 +20,21 @@
     "Lower your hips slowly without letting the ball drift away.",
     "Repeat for the planned reps, keeping the ball steady."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

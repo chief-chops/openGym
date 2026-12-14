@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "yoga",
+  "hidden": true,
   "description": "A downward dog with alternating hand-to-toe taps. It stretches the hamstrings and calves.",
   "instructions": [
     "Start in a downward facing dog, hips high.",

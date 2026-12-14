@@ -10,6 +10,7 @@
     "rotator cuff"
   ],
   "category": "strength",
+  "mergedInto": "4013",
   "description": "A lying lateral raise where each hand grips the opposite cable handle and the arms sweep up and across. It hits the side delts with constant tension.",
   "instructions": [
     "Lie on a flat bench between two low cable pulleys and grab each handle with the opposite hand.",
@@ -19,5 +20,23 @@
     "Lower slowly back to the crossed position.",
     "Keep your back flat on the bench and avoid swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A reverse crunch that lifts the hips while the legs rise over the torso. It targets the lower abs.",
   "instructions": [
     "Lie on your back with your legs lifted and knees bent.",
@@ -19,5 +20,17 @@
     "Lower with control.",
     "Avoid using momentum."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

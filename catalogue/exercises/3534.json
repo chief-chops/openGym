@@ -10,6 +10,7 @@
     "feet"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A standing calf raise with small pulses at the top. It builds calf endurance.",
   "instructions": [
     "Stand with feet hip-width apart, holding a support for balance.",
@@ -19,5 +20,14 @@
     "Lower fully when you finish.",
     "Keep the movement controlled."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

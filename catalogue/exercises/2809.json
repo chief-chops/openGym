@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0099",
   "description": "A split squat with a barbell on your back, a second variation. Builds single leg strength and balance.",
   "instructions": [
     "Rest the barbell across your upper back and step into a split stance.",
@@ -19,6 +20,32 @@
     "Press through your front foot to rise.",
     "Finish all reps, then switch legs."
   ],
-  "textSource": "opengym",
-  "femaleVariant": "2810"
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
+  "femaleVariant": "2810",
+  "textSource": "opengym"
 }

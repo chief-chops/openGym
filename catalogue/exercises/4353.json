@@ -1,6 +1,6 @@
 {
   "id": "4353",
-  "name": "cable lying triceps extension (with rope)",
+  "name": "cable skullcrusher rope attachment",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "triceps",
@@ -20,5 +20,14 @@
     "Extend your arms to return.",
     "Spread the rope slightly at the end."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

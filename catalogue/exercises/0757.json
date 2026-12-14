@@ -1,6 +1,6 @@
 {
   "id": "0757",
-  "name": "smith incline bench press",
+  "name": "smith machine incline bench press",
   "bodyPart": "chest",
   "equipment": "smith machine",
   "machineKind": "smith",
@@ -19,6 +19,22 @@
     "Pause for a moment at the bottom, then push the barbell back up to the starting position, fully extending your arms.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.5,
+      "abs": 0.2
+    }
+  },
   "femaleVariant": "7003",
   "textSource": "exercisedb"
 }

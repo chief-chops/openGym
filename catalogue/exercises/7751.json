@@ -12,6 +12,7 @@
     "lower back"
   ],
   "category": "strength",
+  "mergedInto": "7563",
   "description": "A combo that swings the kettlebell into a clean grip and finishes with a front squat for legs and hips.",
   "instructions": [
     "Stand with feet shoulder-width apart and the kettlebell on the floor in front of you.",
@@ -21,5 +22,31 @@
     "Stand back up and lower the bell to swing again.",
     "Keep your back flat throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "abs",
+      "hamstring",
+      "lower-back",
+      "obliques",
+      "upper-back",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "abs": 0.3,
+      "hamstring": 0.3,
+      "lower-back": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.3,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

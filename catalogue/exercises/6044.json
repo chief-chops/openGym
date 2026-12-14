@@ -11,6 +11,7 @@
     "upper back"
   ],
   "category": "strength",
+  "mergedInto": "2966",
   "description": "A squat holding weighted bottles at shoulder height. It works the quads and glutes and keeps your torso upright.",
   "instructions": [
     "Hold a bottle in each hand at your shoulders, elbows pointing forward.",
@@ -19,5 +20,31 @@
     "Keep your chest up and knees tracking over your toes.",
     "Press through your heels to stand."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "abs",
+      "hamstring",
+      "lower-back",
+      "obliques",
+      "upper-back",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "abs": 0.3,
+      "hamstring": 0.3,
+      "lower-back": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.3,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

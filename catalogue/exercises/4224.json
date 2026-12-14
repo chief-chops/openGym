@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A Pallof press done lying on your back that resists rotation. It strengthens the deep core and obliques.",
   "instructions": [
     "Lie on your back beside a low cable pulley with a handle in both hands.",
@@ -19,5 +20,21 @@
     "Hold a second, then bring the handle back to your chest.",
     "Finish your reps and switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "front-delts",
+      "rear-delts"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "front-delts": 0.4,
+      "rear-delts": 0.4
+    }
+  },
   "textSource": "opengym"
 }

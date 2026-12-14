@@ -10,6 +10,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "mergedInto": "4755",
   "description": "A glute bridge held with the left leg extended straight. Builds one-sided glute strength and pelvic control.",
   "instructions": [
     "Lie on your back with both knees bent.",
@@ -18,5 +19,21 @@
     "Hold for 20-30 seconds with your hips level.",
     "Lower slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

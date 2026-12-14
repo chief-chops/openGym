@@ -1,6 +1,6 @@
 {
   "id": "1495",
-  "name": "oblique crunch v. 2",
+  "name": "oblique crunch",
   "bodyPart": "waist",
   "equipment": "body weight",
   "target": "obliques",
@@ -17,6 +17,18 @@
     "Repeat on the other side.",
     "Continue alternating sides for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "femaleVariant": "2443",
   "textSource": "exercisedb"
 }

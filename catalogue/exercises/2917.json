@@ -20,5 +20,23 @@
     "Walk with quick, controlled steps without swinging the weights.",
     "Cover the set distance, then lower the dumbbells safely."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm",
+      "trapezius"
+    ],
+    "secondaries": [
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "forearm": 1,
+      "trapezius": 1,
+      "abs": 0.4,
+      "obliques": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -18,5 +18,21 @@
     "Pause at the bottom, then roll up slowly.",
     "Keep the weight light and the movement smooth."
   ],
+  "muscleMap": {
+    "primaries": [
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "gluteal",
+      "upper-back"
+    ],
+    "weights": {
+      "hamstring": 1,
+      "lower-back": 1,
+      "gluteal": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "feet"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Balance on one leg and rock between heel and toes. It warms up the calf and ankle.",
   "instructions": [
     "Stand on one leg next to a wall for balance.",
@@ -18,5 +19,14 @@
     "Keep the movement smooth and controlled.",
     "Finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

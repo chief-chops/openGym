@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0588",
   "description": "Seated on a machine, you pull the handles one arm at a time toward your torso with a narrow grip. Targets the lats and mid back.",
   "instructions": [
     "Adjust the seat height and footplate position to ensure proper alignment.",
@@ -23,26 +24,24 @@
   ],
   "muscleMap": {
     "primaries": [
+      "lats",
       "upper-back"
     ],
     "secondaries": [
       "biceps",
       "rear-delts",
-      "forearm",
       "trapezius",
-      "chest",
-      "triceps",
-      "lats"
+      "forearm",
+      "lower-back"
     ],
     "weights": {
-      "lats": 0.4,
+      "lats": 1,
       "upper-back": 1,
-      "biceps": 0.4,
+      "biceps": 0.5,
       "rear-delts": 0.4,
-      "forearm": 0.4,
       "trapezius": 0.4,
-      "chest": 0,
-      "triceps": 0
+      "forearm": 0.2,
+      "lower-back": 0.2
     }
   },
   "textSource": "exercisedb"

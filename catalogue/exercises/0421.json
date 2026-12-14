@@ -8,6 +8,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0297",
   "description": "Standing and leaning forward, you curl one dumbbell with your elbow braced on your thigh. It isolates the biceps one side at a time.",
   "instructions": [
     "Stand with your feet wide and a dumbbell in one hand.",
@@ -16,5 +17,19 @@
     "Keep your upper arm still and curl the dumbbell toward your face.",
     "Lower slowly, finish the reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

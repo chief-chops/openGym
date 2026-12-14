@@ -11,6 +11,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "mergedInto": "1237",
   "description": "A plate-loaded seated row machine with a chest pad that builds the mid back and lats.",
   "instructions": [
     "Adjust the seat so the handles line up with your mid chest.",
@@ -19,5 +20,27 @@
     "Pause briefly, then return slowly.",
     "Keep your torso tight against the pad."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "rear-delts",
+      "biceps",
+      "trapezius",
+      "forearm",
+      "lower-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "rear-delts": 0.5,
+      "biceps": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

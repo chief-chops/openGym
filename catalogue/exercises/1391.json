@@ -1,6 +1,6 @@
 {
   "id": "1391",
-  "name": "sled calf press on leg press",
+  "name": "sled calf raise on leg press",
   "bodyPart": "lower legs",
   "equipment": "sled machine",
   "machineKind": "leg-press",
@@ -19,10 +19,12 @@
     "Repeat for the desired number of repetitions."
   ],
   "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
     "weights": {
-      "calves": 1,
-      "quadriceps": 0.4,
-      "hamstring": 0
+      "calves": 1
     }
   },
   "femaleVariant": "2212",

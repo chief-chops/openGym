@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "strength",
+  "mergedInto": "4755",
   "description": "A single-leg glute bridge with a band added, making your glutes and hamstrings work harder on each side.",
   "instructions": [
     "Lie on your back with a loop band above your knees and knees bent.",
@@ -19,6 +20,22 @@
     "Lower with control.",
     "Finish the reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "femaleVariant": "2556",
   "textSource": "opengym"
 }

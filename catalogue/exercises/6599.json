@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A low bear crawl with your hips kept down, which challenges your shoulders, legs and core.",
   "instructions": [
     "Start on hands and feet with your knees slightly off the floor.",
@@ -18,5 +19,23 @@
     "Stay controlled and quiet.",
     "Crawl for 20-30 seconds."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

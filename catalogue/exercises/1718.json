@@ -1,6 +1,6 @@
 {
   "id": "1718",
-  "name": "barbell seated close grip behind neck triceps extension",
+  "name": "barbell seated close grip behind the neck triceps extension",
   "bodyPart": "upper arms",
   "equipment": "barbell",
   "target": "triceps",
@@ -16,5 +16,14 @@
     "Pause for a moment, then extend your arms back up to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -1,6 +1,6 @@
 {
   "id": "1041",
-  "name": "lever lying chest press (plate loaded)",
+  "name": "plate loaded machine lying chest press",
   "bodyPart": "chest",
   "equipment": "leverage machine",
   "machineKind": "chest-press",
@@ -19,6 +19,22 @@
     "Lower slowly until you feel a stretch in the chest.",
     "Keep your back on the pad throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "femaleVariant": "3610",
   "textSource": "opengym"
 }

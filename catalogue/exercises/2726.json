@@ -12,6 +12,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "hidden": true,
   "description": "Holding two heavy weights, arms out, for time to build grip and shoulder endurance.",
   "instructions": [
     "Pick up the weights and stand tall.",

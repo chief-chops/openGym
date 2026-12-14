@@ -11,6 +11,7 @@
     "calves"
   ],
   "category": "strength",
+  "mergedInto": "0411",
   "description": "A single-leg squat with the other foot resting on a bench behind you, holding dumbbells. It hammers the quads and glutes and challenges balance.",
   "instructions": [
     "Hold a dumbbell in each hand and stand a step in front of a bench, facing away from it.",
@@ -19,5 +20,31 @@
     "Keep your front knee over your toes and your chest up.",
     "Push through your front heel to stand, then switch legs after your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

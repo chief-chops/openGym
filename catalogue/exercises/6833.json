@@ -9,6 +9,7 @@
     "rotator cuff"
   ],
   "category": "strength",
+  "mergedInto": "0334",
   "description": "A seated side raise using kettlebells. It isolates the side delts without leg drive.",
   "instructions": [
     "Sit upright on a bench holding a kettlebell in each hand at your sides.",
@@ -17,5 +18,23 @@
     "Pause at the top.",
     "Lower slowly without swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

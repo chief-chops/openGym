@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A martial arts kick with the back leg that swings in an arc to strike with the heel, training hip mobility and control.",
   "instructions": [
     "Stand in a fighting stance with your hands up.",

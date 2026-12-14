@@ -1,6 +1,6 @@
 {
   "id": "0399",
-  "name": "dumbbell seated one arm rotate",
+  "name": "dumbbell seated single arm rotation",
   "bodyPart": "lower arms",
   "equipment": "dumbbell",
   "target": "forearms",
@@ -17,5 +17,17 @@
     "Pause for a moment at the top, then slowly rotate your forearm back to the starting position.",
     "Repeat for the desired number of repetitions, then switch to the other arm."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A standing machine raise that lifts the leg forward to train the hip flexors and the front of the thigh.",
   "instructions": [
     "Stand facing the machine with your hands on the support.",
@@ -18,5 +19,16 @@
     "Lower slowly to the start.",
     "Keep your torso tall. Finish the reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

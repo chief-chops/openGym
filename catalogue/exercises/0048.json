@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "An incline press with a reverse grip, loading the upper chest and triceps.",
   "instructions": [
     "Set up an incline bench at a 45-degree angle.",
@@ -17,5 +18,21 @@
     "Pause for a moment at the bottom, then push the barbell back up to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.5,
+      "abs": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

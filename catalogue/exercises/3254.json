@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A standing side bend with both arms overhead for a longer reach through the trunk.",
   "instructions": [
     "Stand with feet shoulder-width apart.",
@@ -18,5 +19,19 @@
     "Return to the center.",
     "Bend to the other side and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

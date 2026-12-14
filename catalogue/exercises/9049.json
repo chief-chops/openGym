@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lying on an incline bench, you lift your hips off the pad by curling the pelvis. It targets the lower abs.",
   "instructions": [
     "Lie on an incline bench and hold the top edge behind your head.",
@@ -18,5 +19,17 @@
     "Lower slowly without swinging.",
     "Keep the movement small and controlled."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "hip-flexors"
+    ],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 0.4
+    }
+  },
   "textSource": "opengym"
 }

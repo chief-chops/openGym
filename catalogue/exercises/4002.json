@@ -9,6 +9,7 @@
     "lower abs"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A V up where you crunch your arms and legs together twice. It hits the whole abdominal wall.",
   "instructions": [
     "Lie flat with arms overhead.",
@@ -17,5 +18,16 @@
     "Lower with control.",
     "Keep your legs straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

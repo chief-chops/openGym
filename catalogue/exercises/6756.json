@@ -1,6 +1,6 @@
 {
   "id": "6756",
-  "name": "cable kneeling shoulder internal rotation",
+  "name": "cable kneeling internal shoulder rotation",
   "bodyPart": "shoulders",
   "equipment": "cable",
   "target": "front delts",
@@ -17,5 +17,17 @@
     "Pause briefly at the end.",
     "Return slowly and switch arms after your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "chest"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "chest": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -1,6 +1,6 @@
 {
   "id": "3342",
-  "name": "cable y raise",
+  "name": "cable y-raise",
   "bodyPart": "shoulders",
   "equipment": "cable",
   "target": "rear delts",
@@ -18,5 +18,21 @@
     "Keep your thumbs pointing up and shoulders down.",
     "Lower slowly to the start."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts",
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "side-delts": 1,
+      "trapezius": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

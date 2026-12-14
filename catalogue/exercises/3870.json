@@ -10,6 +10,7 @@
     "adductors"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A reverse hyperextension with the legs in a frog position, aimed at the glutes and lower back.",
   "instructions": [
     "Lie face down on a bench with your hips at the edge and hold the bench for support.",
@@ -19,6 +20,20 @@
     "Lower slowly and repeat.",
     "Avoid arching your lower back too far."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "lower-back",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "lower-back": 0.8,
+      "hamstring": 0.4
+    }
+  },
   "femaleVariant": "3179",
   "textSource": "opengym"
 }

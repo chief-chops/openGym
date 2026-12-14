@@ -11,6 +11,7 @@
     "hamstrings"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A fast move from a plank to a squat jump position, raising the heart rate and training the legs and core.",
   "instructions": [
     "Start in a high plank with hands under shoulders.",
@@ -19,5 +20,23 @@
     "Jump your feet back to the plank.",
     "Keep a tight core and land softly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "biceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A standing row with a band. It works the mid-back and lats.",
   "instructions": [
     "Anchor the band at chest height and hold the ends.",
@@ -18,5 +19,27 @@
     "Squeeze your shoulder blades.",
     "Return slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

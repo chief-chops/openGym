@@ -9,6 +9,7 @@
     "rear delts"
   ],
   "category": "rehab",
+  "hidden": true,
   "description": "A side-lying outward shoulder rotation with no weight. It trains rotator cuff control.",
   "instructions": [
     "Lie on your side with a small towel under the top elbow.",
@@ -17,5 +18,17 @@
     "Pause, then lower slowly.",
     "Finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

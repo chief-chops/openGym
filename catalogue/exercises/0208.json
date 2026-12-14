@@ -1,6 +1,6 @@
 {
   "id": "0208",
-  "name": "cable reverse-grip straight back seated high row",
+  "name": "cable supinated grip flat back seated high row",
   "bodyPart": "back",
   "equipment": "cable",
   "target": "lats",
@@ -21,26 +21,24 @@
   ],
   "muscleMap": {
     "primaries": [
+      "lats",
       "upper-back"
     ],
     "secondaries": [
-      "biceps",
       "rear-delts",
-      "forearm",
+      "biceps",
       "trapezius",
-      "chest",
-      "triceps",
-      "lats"
+      "forearm",
+      "lower-back"
     ],
     "weights": {
-      "lats": 0.4,
+      "lats": 1,
       "upper-back": 1,
+      "rear-delts": 0.5,
       "biceps": 0.4,
-      "rear-delts": 0.4,
-      "forearm": 0.4,
       "trapezius": 0.4,
-      "chest": 0,
-      "triceps": 0
+      "forearm": 0.2,
+      "lower-back": 0.2
     }
   },
   "textSource": "exercisedb"

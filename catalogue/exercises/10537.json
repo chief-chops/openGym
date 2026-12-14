@@ -8,6 +8,7 @@
     "hip flexors"
   ],
   "category": "rehab",
+  "hidden": true,
   "description": "Seated on a chair, you straighten one knee to lift your foot. A gentle move that wakes up the thigh.",
   "instructions": [
     "Sit tall on a chair with your feet flat.",
@@ -16,5 +17,14 @@
     "Lower the foot back to the floor with control.",
     "Finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "quadriceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "quadriceps": 1
+    }
+  },
   "textSource": "opengym"
 }

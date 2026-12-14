@@ -12,6 +12,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "0352",
   "description": "A bench press with dumbbells held in a neutral grip that is easier on the shoulders.",
   "instructions": [
     "Lie on a bench holding dumbbells with palms facing each other.",
@@ -20,5 +21,21 @@
     "Press back up until your arms are straight.",
     "Keep your feet planted and shoulder blades pinched."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

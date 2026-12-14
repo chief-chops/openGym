@@ -1,6 +1,6 @@
 {
   "id": "4948",
-  "name": "cable kneeling one arm lat pulldown",
+  "name": "cable kneeling single arm pulldown",
   "bodyPart": "back",
   "equipment": "cable",
   "target": "lats",
@@ -19,5 +19,25 @@
     "Let the arm rise back up slowly.",
     "Finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

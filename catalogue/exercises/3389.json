@@ -9,6 +9,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "mergedInto": "1758",
   "description": "A sit-up with your feet or legs supported on a chair to focus on the abs.",
   "instructions": [
     "Lie on your back and rest your lower legs on a chair seat, knees bent.",
@@ -18,5 +19,16 @@
     "Lower back down slowly.",
     "Do not pull on your neck."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

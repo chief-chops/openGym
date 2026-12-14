@@ -9,6 +9,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A wrist curl performed chest down on an incline bench. It isolates the forearm flexors.",
   "instructions": [
     "Lie chest down on an incline bench with the barbell in hands, palms up.",
@@ -17,5 +18,14 @@
     "Squeeze at the top.",
     "Lower slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

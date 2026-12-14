@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A side-lying V-up that targets the obliques.",
   "instructions": [
     "Lie on one side with legs together and an arm extended overhead.",
@@ -18,5 +19,16 @@
     "Keep your movement smooth.",
     "Do your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

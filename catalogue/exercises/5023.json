@@ -10,6 +10,7 @@
     "quadriceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Seated leg raise with added weight. It challenges the lower abs and hip flexors.",
   "instructions": [
     "Sit on the floor with your hands behind you and weight secured to your legs or between your feet.",
@@ -18,5 +19,16 @@
     "Lower them slowly without touching the floor.",
     "Keep your back from rounding too far."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -19,5 +19,25 @@
     "Pause for a moment at the top, then slowly lower the barbell back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back",
+      "biceps",
+      "trapezius",
+      "forearm",
+      "lats"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.6,
+      "biceps": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lats": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

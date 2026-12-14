@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "A reformer move pulling the straps behind you. It opens the chest and works the upper back.",
   "instructions": [
     "Kneel facing the straps with your torso upright.",

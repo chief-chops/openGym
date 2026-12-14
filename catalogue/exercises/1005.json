@@ -8,6 +8,7 @@
     "obliques"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A standing crunch with a band, curling the torso forward. It trains the abs.",
   "instructions": [
     "Attach the band to a sturdy anchor point at waist height.",
@@ -17,6 +18,18 @@
     "Pause for a moment at the top of the crunch, then slowly return to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "femaleVariant": "3839",
   "textSource": "exercisedb"
 }

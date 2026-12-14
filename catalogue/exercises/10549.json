@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "calisthenics",
+  "mergedInto": "4755",
   "description": "A single-leg glute bridge with your feet raised. It strongly works the glutes and hamstrings.",
   "instructions": [
     "Lie on your back with one foot raised on a bench or step.",
@@ -18,5 +19,21 @@
     "Squeeze your glute at the top without arching your back.",
     "Lower slowly, finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

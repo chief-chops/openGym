@@ -10,6 +10,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "mergedInto": "0313",
   "description": "Alternating curls with palms facing in. It works the biceps, brachialis and forearms.",
   "instructions": [
     "Stand tall with a bottle in each hand, palms facing your body.",
@@ -18,5 +19,19 @@
     "Curl the other arm.",
     "Keep your elbows pinned."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

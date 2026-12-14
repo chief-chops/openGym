@@ -1,6 +1,6 @@
 {
   "id": "0358",
-  "name": "dumbbell one arm reverse wrist curl",
+  "name": "dumbbell single arm wrist extension",
   "bodyPart": "lower arms",
   "equipment": "dumbbell",
   "target": "forearms",
@@ -17,6 +17,15 @@
     "Pause for a moment at the bottom, then slowly curl your wrist back up towards your body.",
     "Repeat for the desired number of repetitions, then switch to the other arm."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "femaleVariant": "2684",
   "textSource": "exercisedb"
 }

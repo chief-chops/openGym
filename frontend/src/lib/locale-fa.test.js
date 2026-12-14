@@ -16,6 +16,7 @@ import names from '../exercise-names/fa.js'
 import steps from '../instr/fa.js'
 import englishSteps from '../instr/en.js'
 import englishDescriptions from '../exercise-desc/en.js'
+import FORK_RENAMED from '../../../catalogue/fork-renames.json' with { type: 'json' }
 
 const idsWith = (rows, field) => Object.keys(rows).filter(id => rows[id][field]).sort()
 
@@ -140,7 +141,8 @@ describe('Persian exercise catalogue', () => {
       [/\bfly\b/, /فلای/], [/\bcrunch\b/, /کرانچ/],
     ]
     for (const ex of EXDB) {
-      if (!names[ex.id]) continue
+      // Titles this fork renamed or retired keep the translation written for the old English.
+      if (!names[ex.id] || FORK_RENAMED[ex.id] || ex.hx || ex.mi) continue
       for (const [source, translated] of qualifiers) {
         if (source.test(ex.n)) expect(names[ex.id], `${ex.id}: ${ex.n}`).toMatch(translated)
       }

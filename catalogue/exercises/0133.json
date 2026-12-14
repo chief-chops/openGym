@@ -11,6 +11,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "hidden": true,
   "description": "A side plank with the knees bent, a more approachable version of the full move. It strengthens the obliques and the side of the hip.",
   "instructions": [
     "Lie on your side with your knees bent and your elbow under your shoulder.",
@@ -20,5 +21,23 @@
     "Lower your hips with control.",
     "Repeat on the other side."
   ],
+  "muscleMap": {
+    "primaries": [
+      "obliques"
+    ],
+    "secondaries": [
+      "abs",
+      "gluteal",
+      "lower-back",
+      "front-delts"
+    ],
+    "weights": {
+      "obliques": 1,
+      "abs": 0.6,
+      "gluteal": 0.4,
+      "lower-back": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

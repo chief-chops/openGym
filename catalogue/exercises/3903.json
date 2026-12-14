@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A standing glute kickback with a band while leaning forward, isolating one hip at a time.",
   "instructions": [
     "Loop a resistance band around your ankle and anchor the other end low in front of you.",
@@ -19,6 +20,24 @@
     "Squeeze your glute at the top.",
     "Return slowly, then switch legs after your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "obliques": 0.4
+    }
+  },
   "femaleVariant": "2160",
   "textSource": "opengym"
 }

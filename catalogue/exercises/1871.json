@@ -1,6 +1,6 @@
 {
   "id": "1871",
-  "name": "lever triceps dip (plate loaded)",
+  "name": "plate loaded machine dip",
   "bodyPart": "upper arms",
   "equipment": "leverage machine",
   "machineKind": "triceps-machine",
@@ -18,5 +18,23 @@
     "Squeeze your triceps.",
     "Return slowly to the start."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "triceps"
+    ],
+    "secondaries": [
+      "front-delts",
+      "abs",
+      "upper-back"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 1,
+      "front-delts": 0.5,
+      "abs": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

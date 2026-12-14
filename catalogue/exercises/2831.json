@@ -12,6 +12,7 @@
     "side delts"
   ],
   "category": "calisthenics",
+  "mergedInto": "2921",
   "description": "A pike push up with your feet raised on a bench, shifting more load to the shoulders. A bodyweight alternative to the overhead press.",
   "instructions": [
     "Place your feet on a bench and your hands on the floor, hips raised in an inverted V.",
@@ -20,6 +21,24 @@
     "Press back up until your arms are straight.",
     "Keep your elbows at about 45 degrees to your body."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "femaleVariant": "2832",
   "textSource": "opengym"
 }

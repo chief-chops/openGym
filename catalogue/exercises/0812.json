@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A bench dip with the legs extended on the floor or a bench, lowering and pressing the body up. It trains the triceps.",
   "instructions": [
     "Sit on the edge of a bench with your hands gripping the edge, fingers pointing forward.",
@@ -17,6 +18,24 @@
     "Push through your palms to straighten your arms and return to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "triceps"
+    ],
+    "secondaries": [
+      "front-delts",
+      "abs",
+      "upper-back"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 1,
+      "front-delts": 0.5,
+      "abs": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "femaleVariant": "9736",
   "textSource": "exercisedb"
 }

@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A one-arm curl seated on an exercise ball with one leg raised. It trains the biceps and balance.",
   "instructions": [
     "Sit on an exercise ball with your feet flat on the ground and your back straight.",
@@ -20,5 +21,19 @@
     "Repeat for the desired number of repetitions.",
     "Switch arms and repeat the exercise."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -9,6 +9,7 @@
     "obliques"
   ],
   "category": "strength",
+  "mergedInto": "3048",
   "description": "A standing cable leg raise to the side. It strengthens the outer hip.",
   "instructions": [
     "Attach an ankle strap to a low pulley on the near side and hold something for balance.",
@@ -17,5 +18,14 @@
     "Pause at the top without leaning.",
     "Return slowly, finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [],
+    "weights": {
+      "gluteal": 1
+    }
+  },
   "textSource": "opengym"
 }

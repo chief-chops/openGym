@@ -11,6 +11,7 @@
     "glutes"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A side step paired with a rowing motion that works the rear shoulders and upper back while elevating your pulse.",
   "instructions": [
     "Stand in a slight squat with your arms out in front.",
@@ -19,6 +20,26 @@
     "Return your arms forward as you step back.",
     "Alternate sides at a steady pace."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back",
+      "biceps",
+      "trapezius",
+      "forearm",
+      "lats"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.6,
+      "biceps": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lats": 0.2
+    }
+  },
   "femaleVariant": "6012",
   "textSource": "opengym"
 }

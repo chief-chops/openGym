@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0868",
   "description": "A standing cable curl with a rope for constant tension on the biceps.",
   "instructions": [
     "Attach a rope to a low pulley and hold an end in each hand.",
@@ -17,5 +18,19 @@
     "Squeeze your biceps at the top.",
     "Lower under control without swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -11,6 +11,7 @@
     "calves"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "Lunges done at a brisk pace to lift your heart rate while working the legs.",
   "instructions": [
     "Stand tall with your hands on your hips or swinging with the movement.",
@@ -19,5 +20,31 @@
     "Switch legs and keep a quick rhythm.",
     "Keep your torso upright throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

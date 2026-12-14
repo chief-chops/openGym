@@ -11,6 +11,7 @@
     "inner thighs"
   ],
   "category": "calisthenics",
+  "mergedInto": "4562",
   "description": "A wide side-to-side squat where you sink onto one leg while the other stays straight. It builds leg strength and hip mobility.",
   "instructions": [
     "Stand with your feet much wider than shoulder width and toes slightly out.",
@@ -19,5 +20,31 @@
     "Push through the bent leg to slide back to the centre.",
     "Repeat on the other side and keep your chest tall."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

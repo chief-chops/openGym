@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Kneeling crunch against a band anchored overhead. It trains the abs with steady resistance.",
   "instructions": [
     "Anchor the band high and kneel facing it, holding the ends beside your head.",
@@ -17,6 +18,18 @@
     "Pause and squeeze your abs.",
     "Return slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "femaleVariant": "0904",
   "textSource": "opengym"
 }

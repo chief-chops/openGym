@@ -13,6 +13,7 @@
   ],
   "category": "strength",
   "track": "distance",
+  "mergedInto": "2913",
   "description": "Walking while holding a kettlebell locked out overhead. It builds shoulder stability, core control and grip.",
   "instructions": [
     "Clean and press a kettlebell overhead with one arm.",
@@ -22,5 +23,23 @@
     "Keep your wrist straight and avoid leaning.",
     "Lower the bell and repeat on the other arm."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm",
+      "trapezius"
+    ],
+    "secondaries": [
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "forearm": 1,
+      "trapezius": 1,
+      "abs": 0.4,
+      "obliques": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

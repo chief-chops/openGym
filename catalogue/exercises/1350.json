@@ -1,6 +1,6 @@
 {
   "id": "1350",
-  "name": "lever seated row",
+  "name": "machine seated row",
   "bodyPart": "back",
   "equipment": "leverage machine",
   "machineKind": "seated-row",
@@ -23,26 +23,24 @@
   ],
   "muscleMap": {
     "primaries": [
+      "lats",
       "upper-back"
     ],
     "secondaries": [
-      "biceps",
       "rear-delts",
-      "forearm",
+      "biceps",
       "trapezius",
-      "chest",
-      "triceps",
-      "lats"
+      "forearm",
+      "lower-back"
     ],
     "weights": {
-      "lats": 0.4,
+      "lats": 1,
       "upper-back": 1,
+      "rear-delts": 0.5,
       "biceps": 0.4,
-      "rear-delts": 0.4,
-      "forearm": 0.4,
       "trapezius": 0.4,
-      "chest": 0,
-      "triceps": 0
+      "forearm": 0.2,
+      "lower-back": 0.2
     }
   },
   "femaleVariant": "2246",

@@ -9,6 +9,7 @@
     "lats"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Using a stick, you guide one arm out and up to the side. It opens up shoulder range overhead.",
   "instructions": [
     "Hold a stick with both hands in front of you.",

@@ -1,6 +1,6 @@
 {
   "id": "6797",
-  "name": "barbell bench lateral step up",
+  "name": "barbell lateral step-up",
   "bodyPart": "upper legs",
   "equipment": "barbell",
   "target": "glutes",
@@ -19,5 +19,21 @@
     "Lower the other foot back down under control.",
     "Complete your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "textSource": "opengym"
 }

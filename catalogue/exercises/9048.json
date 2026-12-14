@@ -10,6 +10,7 @@
     "rear delts"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "A mountain climber variation where you bring each knee across toward the opposite elbow. It raises your heart rate and works the obliques.",
   "instructions": [
     "Start in a high plank with your hands under your shoulders.",
@@ -19,5 +20,23 @@
     "Keep your hips low and level.",
     "Keep up a steady pace for a set time."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "rotator cuff"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A face pull using a towel looped around a fixed anchor and an underhand grip. A simple way to train the rear delts without a cable.",
   "instructions": [
     "Loop a towel around a sturdy anchor and hold both ends, palms up.",
@@ -18,5 +19,25 @@
     "Squeeze your shoulder blades together.",
     "Lower yourself slowly. Walk your feet in to make it harder."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back",
+      "biceps",
+      "trapezius",
+      "forearm",
+      "lats"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.6,
+      "biceps": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lats": 0.2
+    }
+  },
   "textSource": "opengym"
 }

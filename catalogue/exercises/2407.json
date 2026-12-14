@@ -1,6 +1,6 @@
 {
   "id": "2407",
-  "name": "barbell biceps curl (with arm blaster)",
+  "name": "barbell biceps curl arm blaster",
   "bodyPart": "upper arms",
   "equipment": "barbell",
   "target": "biceps",
@@ -18,5 +18,19 @@
     "Inhale and slowly begin to lower the barbell back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

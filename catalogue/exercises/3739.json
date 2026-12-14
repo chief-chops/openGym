@@ -11,6 +11,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A bench press holding the kettlebell upside down, which forces tight control of the shoulder and wrist.",
   "instructions": [
     "Lie on a bench holding a kettlebell upside down above your chest.",
@@ -19,5 +20,21 @@
     "Press it back up while keeping it balanced.",
     "Use a light weight and switch arms after your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A standing movement where you arch and then round your back. It warms up your spine.",
   "instructions": [
     "Stand with your feet hip width apart and hands on your hips.",

@@ -11,6 +11,7 @@
     "front delts"
   ],
   "category": "yoga",
+  "hidden": true,
   "description": "A deep lunge with the back heel lifted and arms overhead. Strengthens the legs and stretches the hips.",
   "instructions": [
     "Step one foot back into a long lunge with your back heel lifted.",
@@ -19,5 +20,31 @@
     "Hold for 5 slow breaths.",
     "Step forward and switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

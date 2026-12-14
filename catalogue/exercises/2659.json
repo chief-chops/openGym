@@ -1,6 +1,6 @@
 {
   "id": "2659",
-  "name": "lever incline chest press (plate loaded)",
+  "name": "plate loaded machine incline chest press",
   "bodyPart": "chest",
   "equipment": "leverage machine",
   "machineKind": "chest-press",
@@ -19,5 +19,21 @@
     "Squeeze the chest, then return slowly.",
     "Keep your back against the pad and your shoulders down."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.5,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

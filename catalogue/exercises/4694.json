@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "An overhead triceps extension with a band. It isolates the back of the arms.",
   "instructions": [
     "Stand on the band and hold the ends behind your head with elbows bent.",
@@ -17,5 +18,14 @@
     "Squeeze your triceps at the top.",
     "Lower slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

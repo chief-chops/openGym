@@ -8,6 +8,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0023",
   "description": "A preacher curl performed while lying on the bench, isolating the biceps with no body swing.",
   "instructions": [
     "Lie face down on a flat bench with your shoulders at one end and your feet on the floor.",
@@ -16,5 +17,19 @@
     "Squeeze your biceps at the top.",
     "Lower the bar slowly until your arms are straight again."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

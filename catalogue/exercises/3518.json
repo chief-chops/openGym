@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated leg extension with a loop band around the ankle. It isolates the quadriceps.",
   "instructions": [
     "Sit on a chair with a band anchored behind and looped around one ankle.",
@@ -18,6 +19,15 @@
     "Lower with control.",
     "Complete your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "quadriceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "quadriceps": 1
+    }
+  },
   "femaleVariant": "3519",
   "textSource": "opengym"
 }

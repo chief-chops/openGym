@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A knee strike driven forward into a partner's pad, working the thighs, hips and core.",
   "instructions": [
     "Face your partner, who holds a pad at waist height.",

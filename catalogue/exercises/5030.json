@@ -11,6 +11,7 @@
     "calves"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A push up combined with a jumping jack leg motion. It raises your heart rate while training chest and shoulders.",
   "instructions": [
     "Start in a high plank with your feet together.",
@@ -19,5 +20,23 @@
     "Jump your feet back together.",
     "Keep your body straight and move rhythmically."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

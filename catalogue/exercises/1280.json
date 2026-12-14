@@ -8,6 +8,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "1279",
   "description": "One-arm incline fly with your back supported on a stability ball. The unstable base adds a core challenge to the upper chest stretch.",
   "instructions": [
     "Sit on an exercise ball with a dumbbell in one hand.",
@@ -18,5 +19,17 @@
     "Engage your chest muscles to bring the dumbbell back up to the starting position.",
     "Repeat for the desired number of repetitions, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "exercisedb"
 }

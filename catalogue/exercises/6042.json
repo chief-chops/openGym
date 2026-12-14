@@ -11,6 +11,7 @@
     "ankles"
   ],
   "category": "strength",
+  "mergedInto": "4971",
   "description": "A one-legged hip hinge holding weighted bottles. It works the hamstrings and glutes and challenges balance.",
   "instructions": [
     "Stand on one leg holding a bottle in each hand, with a slight bend in the knee.",
@@ -19,5 +20,37 @@
     "Squeeze your glute to return to standing.",
     "Finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring"
+    ],
+    "secondaries": [
+      "lower-back",
+      "trapezius",
+      "abs",
+      "adductors",
+      "calves",
+      "quadriceps",
+      "upper-back",
+      "forearm",
+      "lats",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 0.9,
+      "trapezius": 0.7,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "calves": 0.4,
+      "quadriceps": 0.4,
+      "upper-back": 0.4,
+      "forearm": 0.2,
+      "lats": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

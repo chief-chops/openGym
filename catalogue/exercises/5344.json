@@ -11,6 +11,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "mergedInto": "3622",
   "description": "Hold a V-shaped position with legs and torso lifted. Builds strong abs and balance.",
   "instructions": [
     "Sit on the floor with knees bent and lean back slightly.",
@@ -20,5 +21,16 @@
     "Keep your chest open and back from rounding.",
     "Lower with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

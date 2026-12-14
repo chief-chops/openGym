@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "A slow roll up from lying to sitting, training abdominal control and spine flexibility.",
   "instructions": [
     "Lie on your back with arms overhead.",

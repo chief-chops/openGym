@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A roundhouse-style hook kick delivered to a partner's pad, building hip rotation and power.",
   "instructions": [
     "Face your partner, who holds a kick pad to the side.",

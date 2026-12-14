@@ -25,7 +25,7 @@ import {
   rirWeightFor,
   strengthOf,
 } from './recovery.js'
-import { EXDB, registerCustom } from './exercises.js'
+import { EXDB, CATALOGUE, registerCustom } from './exercises.js'
 import { MUSCLES, exerciseMuscleSnapshot, musclesOf } from './muscles.js'
 import { fatigueStateOf } from './recovery-view.js'
 import { estimate1RM } from './onerm.js'
@@ -38,11 +38,11 @@ const NOW = Date.UTC(2026, 0, 1, 12)
 // Drawable only: a cardio drill's primary is the "cardiovascular system" pseudo-muscle, which
 // carries no fatigue, and since v1.4 such drills also sit outside the cardio body part.
 const drawable = ex => ex.bp !== 'cardio' && Object.keys(musclesOf(ex)).every(slug => MUSCLES.includes(slug))
-const SINGLE = EXDB.find(ex => {
+const SINGLE = CATALOGUE.find(ex => {
   const weights = musclesOf(ex)
   return drawable(ex) && Object.keys(weights).length === 1 && Object.values(weights)[0] === 1
 })
-const WEIGHTED = EXDB.find(ex => {
+const WEIGHTED = CATALOGUE.find(ex => {
   const weights = musclesOf(ex)
   return drawable(ex) && Object.values(weights).includes(0.4)
 })

@@ -1,6 +1,6 @@
 {
   "id": "5448",
-  "name": "lever pronated grip seated scapular retraction shrug (plate loaded)",
+  "name": "plate loaded machine pronated grip seated scapular retraction shrug",
   "bodyPart": "back",
   "equipment": "leverage machine",
   "machineKind": "seated-row",
@@ -20,5 +20,19 @@
     "Let your shoulder blades spread slowly.",
     "Avoid shrugging toward your ears."
   ],
+  "muscleMap": {
+    "primaries": [
+      "upper-back"
+    ],
+    "secondaries": [
+      "forearm",
+      "trapezius"
+    ],
+    "weights": {
+      "upper-back": 1,
+      "forearm": 0.4,
+      "trapezius": 0.4
+    }
+  },
   "textSource": "opengym"
 }

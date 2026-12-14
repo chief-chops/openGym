@@ -1,6 +1,6 @@
 {
   "id": "0575",
-  "name": "lever bicep curl",
+  "name": "machine biceps curl",
   "bodyPart": "upper arms",
   "equipment": "leverage machine",
   "machineKind": "biceps-curl",
@@ -23,8 +23,14 @@
       "biceps"
     ],
     "secondaries": [
-      "forearm"
-    ]
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
   },
   "femaleVariant": "3098",
   "textSource": "exercisedb"

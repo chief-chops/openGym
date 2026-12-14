@@ -1,6 +1,6 @@
 {
   "id": "1306",
-  "name": "plyo push up",
+  "name": "plyo push-up",
   "bodyPart": "chest",
   "equipment": "body weight",
   "target": "pectorals",
@@ -18,5 +18,23 @@
     "Land softly with your hands back in the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "exercisedb"
 }

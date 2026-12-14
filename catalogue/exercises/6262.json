@@ -9,6 +9,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "mergedInto": "0126",
   "description": "A standing wrist curl holding a barbell behind or in front of you. It builds the forearm flexors.",
   "instructions": [
     "Stand holding a barbell with an underhand grip.",
@@ -18,5 +19,14 @@
     "Lower slowly.",
     "Keep your arms still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

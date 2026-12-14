@@ -11,6 +11,7 @@
     "glutes"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "A plank with hands on a raised surface, jumping your feet in and out like a jumping jack. It builds core and gets the heart rate up.",
   "instructions": [
     "Place your hands on a bench in an incline plank.",
@@ -19,5 +20,23 @@
     "Jump them back together.",
     "Keep your hips level and the pace steady."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

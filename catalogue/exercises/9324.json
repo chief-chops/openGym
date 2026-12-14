@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Standing on one leg, you extend the straight leg behind you. It strengthens the glutes and trains balance.",
   "instructions": [
     "Stand tall holding a support if needed.",
@@ -19,5 +20,19 @@
     "Squeeze your glute at the top.",
     "Lower it slowly and switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.4,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -1,6 +1,6 @@
 {
   "id": "2296",
-  "name": "stability ball rollout",
+  "name": "exercise ball ab rollout",
   "bodyPart": "waist",
   "equipment": "stability ball",
   "target": "abs",
@@ -20,5 +20,25 @@
     "Pull the ball back by squeezing your abs.",
     "Repeat slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "lats",
+      "obliques",
+      "triceps",
+      "gluteal",
+      "hip-flexors"
+    ],
+    "weights": {
+      "abs": 1,
+      "lats": 0.4,
+      "obliques": 0.4,
+      "triceps": 0.4,
+      "gluteal": 0.2,
+      "hip-flexors": 0.2
+    }
+  },
   "textSource": "opengym"
 }

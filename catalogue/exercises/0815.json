@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "calisthenics",
+  "mergedInto": "0251",
   "description": "A triceps dip with the hands on a chair behind you and the body lowered toward the floor. It builds the triceps and shoulders.",
   "instructions": [
     "Sit on the edge of a chair or bench with your hands next to your hips, fingers pointing forward.",
@@ -18,5 +19,23 @@
     "Once you reach the bottom of the movement, press down into the chair to straighten your elbows, returning to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "triceps"
+    ],
+    "secondaries": [
+      "front-delts",
+      "abs",
+      "upper-back"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 1,
+      "front-delts": 0.5,
+      "abs": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

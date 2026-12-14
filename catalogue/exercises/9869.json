@@ -1,6 +1,6 @@
 {
   "id": "9869",
-  "name": "cable 45 degrees single arm reverse grip reverse fly",
+  "name": "cable 45 degree single arm supinated grip rear delt fly",
   "bodyPart": "shoulders",
   "equipment": "cable",
   "target": "rear delts",
@@ -17,5 +17,19 @@
     "Squeeze your shoulder blade.",
     "Return slowly and switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

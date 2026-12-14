@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A floor-to-stand drill moving from kneeling to half kneeling, alternating sides. It builds hip mobility and control.",
   "instructions": [
     "Kneel upright with both knees on the floor.",

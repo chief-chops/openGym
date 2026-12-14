@@ -9,6 +9,7 @@
     "lower back"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A hip extension on a 45 degree bench that emphasises the glutes. It strengthens the posterior chain.",
   "instructions": [
     "Set the pad at hip height and lock your heels in.",
@@ -18,5 +19,19 @@
     "Stop when your body is in a straight line.",
     "Lower slowly each rep."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.4,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A hanging leg raise performed on stall bars.",
   "instructions": [
     "Hang on a stall bar with arms straight.",
@@ -18,5 +19,16 @@
     "Lift as high as you can without swinging.",
     "Lower slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

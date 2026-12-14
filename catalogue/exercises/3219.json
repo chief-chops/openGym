@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A quick jumping drill where the legs cross in front of each other in the air. It raises your heart rate and builds light, springy legs.",
   "instructions": [
     "Stand with your feet shoulder-width apart.",
@@ -18,5 +19,21 @@
     "Continue alternating legs and jumping as quickly as possible.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "exercisedb"
 }

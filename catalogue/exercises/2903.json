@@ -12,6 +12,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "2830",
   "description": "A rear lunge using a power sled for resistance. Builds glute and thigh strength.",
   "instructions": [
     "Hold the sled handles and stand tall with feet together.",
@@ -20,5 +21,31 @@
     "Push through the front foot to return to standing.",
     "Alternate legs on each rep."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

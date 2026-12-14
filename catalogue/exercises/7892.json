@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0430",
   "description": "A seated overhead extension with a dumbbell that builds the triceps.",
   "instructions": [
     "Sit on a bench with back support, holding one dumbbell overhead with both hands.",
@@ -19,5 +20,14 @@
     "Keep your core tight.",
     "Repeat for the planned reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

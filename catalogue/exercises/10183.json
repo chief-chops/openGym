@@ -9,6 +9,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "mergedInto": "0310",
   "description": "A front raise combined with a torso twist, working the shoulders and the obliques together.",
   "instructions": [
     "Stand with feet shoulder width apart, holding a dumbbell in both hands at thigh level.",
@@ -17,5 +18,25 @@
     "Rotate back to the center and lower the dumbbell with control.",
     "Alternate sides each rep and keep the weight light."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "side-delts",
+      "chest",
+      "trapezius",
+      "biceps",
+      "rear-delts"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "side-delts": 0.4,
+      "chest": 0.3,
+      "trapezius": 0.3,
+      "biceps": 0.2,
+      "rear-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

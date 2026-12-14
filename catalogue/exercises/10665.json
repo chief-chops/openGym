@@ -12,6 +12,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "hidden": true,
   "description": "A planche hold with your elbows tucked into your waist. It is an early step toward a full planche.",
   "instructions": [
     "Place your hands on the floor and tuck your elbows into your waist.",

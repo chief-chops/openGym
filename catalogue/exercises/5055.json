@@ -18,5 +18,14 @@
     "Breathe steadily.",
     "Hold for 20-30 seconds."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

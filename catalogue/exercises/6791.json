@@ -9,6 +9,7 @@
     "upper back"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A simple check of how far your shoulder turns inward, handy for spotting tightness before you train.",
   "instructions": [
     "Stand tall with your feet hip-width apart.",
@@ -17,5 +18,17 @@
     "Note how high your thumb reaches, keeping your chest open.",
     "Lower the arm, then repeat with the other side to compare."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "chest"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "chest": 0.4
+    }
+  },
   "textSource": "opengym"
 }

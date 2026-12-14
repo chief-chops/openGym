@@ -12,6 +12,7 @@
     "trapezius"
   ],
   "category": "olympic",
+  "hidden": true,
   "description": "A hang power clean followed by an overhead jerk. It is a full-body power move for hips, legs and shoulders.",
   "instructions": [
     "Hold dumbbells hanging just above your knees with a flat back.",
@@ -20,5 +21,41 @@
     "Drive up and press the dumbbells overhead.",
     "Lower to your shoulders, then to the hang, and reset."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts",
+      "gluteal",
+      "hamstring",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "trapezius",
+      "triceps",
+      "lower-back",
+      "abs",
+      "adductors",
+      "side-delts",
+      "upper-back",
+      "calves",
+      "forearm",
+      "obliques"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "gluteal": 1,
+      "hamstring": 1,
+      "quadriceps": 1,
+      "trapezius": 0.7,
+      "triceps": 0.7,
+      "lower-back": 0.6,
+      "abs": 0.4,
+      "adductors": 0.4,
+      "side-delts": 0.4,
+      "upper-back": 0.3,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

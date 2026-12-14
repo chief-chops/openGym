@@ -10,6 +10,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A one-arm cable row with a rotating kayak-style pull. Trains the lats and upper back.",
   "instructions": [
     "Attach a cable handle to a low pulley and sit facing the machine with your feet flat on the floor.",
@@ -19,5 +20,27 @@
     "Squeeze your back muscles at the top of the movement, then slowly return to the starting position.",
     "Repeat for the desired number of repetitions, then switch sides and perform with your left arm."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

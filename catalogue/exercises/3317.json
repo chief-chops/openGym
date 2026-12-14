@@ -12,6 +12,7 @@
     "upper back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A strongman event where you lift one side of a heavy vehicle and flip it over. It takes full body strength and leg drive.",
   "instructions": [
     "Squat low at the edge of the vehicle with a flat back and hands underneath.",

@@ -9,6 +9,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lift one leg out to the side while standing. It works the outer hip and helps with balance.",
   "instructions": [
     "Stand tall, hands on your hips or on a support.",
@@ -16,5 +17,21 @@
     "Raise it as high as you can without leaning your torso.",
     "Lower with control and repeat, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "obliques"
+    ],
+    "secondaries": [
+      "gluteal",
+      "abs",
+      "hip-flexors"
+    ],
+    "weights": {
+      "obliques": 1,
+      "gluteal": 0.4,
+      "abs": 0.2,
+      "hip-flexors": 0.2
+    }
+  },
   "textSource": "opengym"
 }

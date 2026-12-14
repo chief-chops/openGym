@@ -1,6 +1,6 @@
 {
   "id": "1030",
-  "name": "lever pec deck fly",
+  "name": "machine fly",
   "bodyPart": "chest",
   "equipment": "leverage machine",
   "machineKind": "pec-deck",
@@ -19,6 +19,18 @@
     "Squeeze for a moment, then open slowly until you feel a chest stretch.",
     "Keep your shoulders down and back."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "femaleVariant": "2427",
   "textSource": "opengym"
 }

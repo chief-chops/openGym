@@ -1,6 +1,6 @@
 {
   "id": "0860",
-  "name": "cable kickback",
+  "name": "cable triceps kickback",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "triceps",
@@ -18,6 +18,15 @@
     "Pause for a moment, then slowly return to the starting position.",
     "Repeat for the desired number of repetitions, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "2640",
   "textSource": "exercisedb"
 }

@@ -11,6 +11,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "hidden": true,
   "description": "A plank on hands and toes with knees hovering just off the floor. It challenges the core and shoulders.",
   "instructions": [
     "Start on hands and knees with wrists under shoulders.",
@@ -20,5 +21,23 @@
     "Hold for 20-30 seconds.",
     "Lower your knees to rest."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

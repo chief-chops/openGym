@@ -9,6 +9,7 @@
     "lower abs"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Floor ab exercise where you lift bent knees toward your chest, working the lower abs with less lever length than straight legs.",
   "instructions": [
     "Lie on your back with hands under your hips or by your sides.",
@@ -17,5 +18,16 @@
     "Lower your legs slowly without letting your lower back arch.",
     "Repeat for the target reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

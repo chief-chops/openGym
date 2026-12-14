@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A triceps extension leaning on straps. It isolates the triceps.",
   "instructions": [
     "Hold the handles and lean forward.",
@@ -18,5 +19,14 @@
     "Return slowly.",
     "Keep your elbows still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

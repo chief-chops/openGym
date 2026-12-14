@@ -10,6 +10,7 @@
     "upper back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Pull a band apart with your arms angled upward at about 45 degrees. Strengthens the rear shoulders and upper back.",
   "instructions": [
     "Hold a resistance band in both hands in front of you.",
@@ -19,5 +20,19 @@
     "Return slowly to the start.",
     "Keep your ribs down and your shoulders away from your ears."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

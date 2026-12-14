@@ -10,6 +10,7 @@
     "rear delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lie face down and lift arms and legs with small pulses. It strengthens the lower back and glutes.",
   "instructions": [
     "Lie face down with arms extended in front.",
@@ -18,5 +19,19 @@
     "Keep your neck neutral.",
     "Lower and rest after your set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lower-back"
+    ],
+    "secondaries": [
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lower-back": 1,
+      "gluteal": 0.6,
+      "hamstring": 0.6
+    }
+  },
   "textSource": "opengym"
 }

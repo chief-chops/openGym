@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "1287",
   "description": "Press dumbbells on a decline bench one arm at a time. It hits the lower chest and keeps your core working to stay balanced.",
   "instructions": [
     "Lie on a decline bench holding a dumbbell in each hand over your chest.",
@@ -18,5 +19,21 @@
     "Repeat with the other arm.",
     "Keep your core tight and the bench-side arm steady."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.2,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

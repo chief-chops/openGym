@@ -1,6 +1,6 @@
 {
   "id": "0598",
-  "name": "lever seated hip adduction",
+  "name": "machine seated hip adduction",
   "bodyPart": "upper legs",
   "equipment": "leverage machine",
   "machineKind": "hip-abduction",
@@ -23,9 +23,18 @@
       "adductors"
     ],
     "secondaries": [
+      "quadriceps",
       "gluteal",
-      "hamstring"
-    ]
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "adductors": 1,
+      "quadriceps": 0.3,
+      "gluteal": 0.2,
+      "hamstring": 0.2,
+      "lower-back": 0.2
+    }
   },
   "femaleVariant": "3612",
   "textSource": "exercisedb"

@@ -11,6 +11,7 @@
     "rhomboids"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A floor pulldown where you slide your hands on a towel from overhead to your sides. It works the lats without any equipment.",
   "instructions": [
     "Kneel with your hands on a towel placed on a smooth floor, arms stretched forward.",
@@ -19,5 +20,25 @@
     "Squeeze your lats at the bottom.",
     "Slide back out slowly to the start."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

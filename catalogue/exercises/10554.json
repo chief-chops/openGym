@@ -10,6 +10,7 @@
     "obliques"
   ],
   "category": "isometric",
+  "hidden": true,
   "description": "From a plank, tap a ball with alternating hands. It challenges your core to stay stable.",
   "instructions": [
     "Start in a straight-arm plank with a ball in front of you.",
@@ -18,5 +19,23 @@
     "Return the hand and tap with the other.",
     "Keep your hips as still as possible."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "feet"
   ],
   "category": "calisthenics",
+  "mergedInto": "0417",
   "description": "Walk forward staying high on your toes with every step. It builds calf endurance and ankle control without any equipment.",
   "instructions": [
     "Stand tall with your feet hip-width apart.",
@@ -18,5 +19,14 @@
     "Keep alternating steps without dropping your heels.",
     "Lower your heels when you reach the end of the set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

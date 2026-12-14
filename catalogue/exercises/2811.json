@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A combined move where a leg rotation pairs with an overhead press with a barbell. Trains legs, trunk and shoulders together.",
   "instructions": [
     "Hold a barbell at your shoulders with feet shoulder width apart.",
@@ -19,5 +20,19 @@
     "Lower the bar to your shoulders.",
     "Alternate sides on each rep."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

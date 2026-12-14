@@ -1,6 +1,6 @@
 {
   "id": "5660",
-  "name": "barbell pin chest press",
+  "name": "barbell pin bench press",
   "bodyPart": "chest",
   "equipment": "barbell",
   "target": "pectorals",
@@ -18,5 +18,21 @@
     "Lower to the pins and pause.",
     "Repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

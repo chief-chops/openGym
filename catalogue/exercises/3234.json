@@ -11,6 +11,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "0308",
   "description": "A flat-bench dumbbell fly done with a wide arc and a stretch across the chest. It isolates the pecs.",
   "instructions": [
     "Lie flat on a bench with a dumbbell in each hand, palms facing each other.",
@@ -19,6 +20,18 @@
     "Pause for a moment, then reverse the movement and bring the dumbbells back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "femaleVariant": "3424",
   "textSource": "exercisedb"
 }

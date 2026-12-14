@@ -22,6 +22,17 @@
     "Stop just above the bench with your core tight.",
     "Bend your knees to return to the start, then repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "femaleVariant": "5264",
   "textSource": "opengym"
 }

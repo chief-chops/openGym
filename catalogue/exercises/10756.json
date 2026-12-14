@@ -10,6 +10,7 @@
     "feet"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "Small forward hops driven by the calves. They build ankle stiffness and reactive power.",
   "instructions": [
     "Stand tall with feet together and knees slightly soft.",
@@ -19,5 +20,21 @@
     "Hop back or turn around and repeat.",
     "Stay light and quick through the whole set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -1,6 +1,6 @@
 {
   "id": "5476",
-  "name": "barbell staggered stance hip thrust",
+  "name": "barbell b-stance hip thrust",
   "bodyPart": "upper legs",
   "equipment": "barbell",
   "target": "glutes",
@@ -18,5 +18,21 @@
     "Squeeze your glutes at the top, keeping your chin tucked.",
     "Lower under control, and swap the foot position on the next set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "opengym"
 }

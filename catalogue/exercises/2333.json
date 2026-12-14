@@ -9,6 +9,7 @@
     "back"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A hanging straight-leg raise. Strengthens the abs and hip flexors and challenges your grip.",
   "instructions": [
     "Hang from a pull-up bar with your arms fully extended and your legs straight down.",
@@ -16,5 +17,16 @@
     "Hold for a moment at the top, then slowly lower your legs back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "exercisedb"
 }

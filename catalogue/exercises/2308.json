@@ -10,6 +10,7 @@
     "hip flexors"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A kick that swings in an arc to hit with the shin or instep, powered by a hip turn.",
   "instructions": [
     "Stand in a fighting stance with your hands up.",

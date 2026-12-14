@@ -12,6 +12,7 @@
   "needs": [
     "bench"
   ],
+  "hidden": true,
   "description": "Lying face down with a harness on your head, you lift against added weight to strengthen the muscles at the back of the neck.",
   "instructions": [
     "Lie face down on a bench with your head past the edge and the weighted harness fitted.",
@@ -20,5 +21,14 @@
     "Pause, then lower back under control.",
     "Use a light weight and smooth reps, never jerking the neck."
   ],
+  "muscleMap": {
+    "primaries": [
+      "trapezius"
+    ],
+    "secondaries": [],
+    "weights": {
+      "trapezius": 1
+    }
+  },
   "textSource": "opengym"
 }

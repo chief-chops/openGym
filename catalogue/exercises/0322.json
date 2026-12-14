@@ -8,6 +8,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0315",
   "description": "An incline curl that emphasises the inner biceps. The dumbbells curl up from a deep stretch behind the body.",
   "instructions": [
     "Sit on an incline bench with a dumbbell in each hand, palms facing each other.",
@@ -18,6 +19,20 @@
     "Inhale and slowly begin to lower the dumbbells back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "femaleVariant": "2521",
   "textSource": "exercisedb"
 }

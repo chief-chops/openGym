@@ -1,6 +1,6 @@
 {
   "id": "3882",
-  "name": "lever seated left side crunch",
+  "name": "machine seated side crunch",
   "bodyPart": "waist",
   "equipment": "leverage machine",
   "machineKind": "ab-machine",
@@ -19,5 +19,17 @@
     "Return slowly to the start.",
     "Avoid using momentum."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A one-arm wrist curl, palm up, seated with a weight. It builds the forearm flexors and grip.",
   "instructions": [
     "Sit and rest one forearm on your thigh, palm up.",
@@ -18,5 +19,14 @@
     "Lower slowly.",
     "Finish your reps and switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

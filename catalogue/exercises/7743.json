@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "5609",
   "description": "A face pull from a half-kneeling stance. The stable position keeps the focus on your rear delts and upper back.",
   "instructions": [
     "Set a rope at head height and half kneel facing the stack.",
@@ -18,5 +19,25 @@
     "Squeeze your shoulder blades together.",
     "Return slowly. Switch the leading knee after your set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back",
+      "biceps",
+      "trapezius",
+      "forearm",
+      "lats"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.6,
+      "biceps": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lats": 0.2
+    }
+  },
   "textSource": "opengym"
 }

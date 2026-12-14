@@ -1,6 +1,6 @@
 {
   "id": "0498",
-  "name": "inverted row with straps",
+  "name": "inverted row straps",
   "bodyPart": "back",
   "equipment": "body weight",
   "target": "upper back",
@@ -19,6 +19,28 @@
     "Pause for a moment at the top, then slowly lower yourself back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "femaleVariant": "3897",
   "textSource": "exercisedb"
 }

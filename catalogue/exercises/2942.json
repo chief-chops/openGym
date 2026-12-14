@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A kettlebell press at an angle between a front and a side raise path. It suits natural shoulder movement and builds pressing strength.",
   "instructions": [
     "Hold a kettlebell at your shoulder and stand tall.",
@@ -18,5 +19,25 @@
     "Lock out your arm without leaning back.",
     "Lower under control, finish the reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "opengym"
 }

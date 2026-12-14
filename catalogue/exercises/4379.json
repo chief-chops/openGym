@@ -12,6 +12,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A bodyweight row with a band added for extra load. It builds the upper back and biceps while your core keeps the body straight.",
   "instructions": [
     "Anchor the band to a sturdy bar or rack and hold it while lying under the anchor point.",
@@ -20,5 +21,27 @@
     "Pause briefly at the top.",
     "Lower yourself under control until your arms are straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

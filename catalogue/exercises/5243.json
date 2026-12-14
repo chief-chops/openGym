@@ -1,6 +1,6 @@
 {
   "id": "5243",
-  "name": "cable lying triceps extension (low)",
+  "name": "cable lying low triceps extension",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "triceps",
@@ -20,6 +20,15 @@
     "Bend your elbows to lower the handle toward your forehead.",
     "Extend your arms back up."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "femaleVariant": "5262",
   "textSource": "opengym"
 }

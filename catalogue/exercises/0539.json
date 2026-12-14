@@ -10,6 +10,7 @@
     "side delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A standing one arm kettlebell press where the path drifts out to the side. Works the shoulder and upper back while your core resists leaning.",
   "instructions": [
     "Stand with your feet shoulder-width apart, holding a kettlebell in one hand at shoulder height.",
@@ -18,5 +19,25 @@
     "Pause for a moment at the top, then slowly lower the kettlebell back to the starting position.",
     "Repeat for the desired number of repetitions, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

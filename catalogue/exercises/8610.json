@@ -11,6 +11,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "hidden": true,
   "description": "A plank variation held with a modified base that challenges core stability.",
   "instructions": [
     "Set up in a plank on your forearms with elbows under shoulders.",
@@ -19,5 +20,23 @@
     "Breathe steadily and hold for 20-40 seconds.",
     "Lower down to rest."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

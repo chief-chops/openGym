@@ -1,6 +1,6 @@
 {
   "id": "4367",
-  "name": "cable bent over reverse grip row",
+  "name": "cable bent over supinated grip row",
   "bodyPart": "back",
   "equipment": "cable",
   "target": "upper back",
@@ -19,5 +19,31 @@
     "Squeeze your shoulder blades together.",
     "Lower slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "trapezius",
+      "lower-back",
+      "rear-delts",
+      "forearm",
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.6,
+      "trapezius": 0.4,
+      "lower-back": 0.3,
+      "rear-delts": 0.3,
+      "forearm": 0.2,
+      "gluteal": 0.2,
+      "hamstring": 0.2
+    }
+  },
   "textSource": "opengym"
 }

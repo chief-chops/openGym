@@ -1,6 +1,6 @@
 {
   "id": "5821",
-  "name": "cable kneeling shoulder 90 degrees external rotation press",
+  "name": "cable kneeling 90 degree external shoulder rotation press",
   "bodyPart": "shoulders",
   "equipment": "cable",
   "target": "rear delts",
@@ -18,5 +18,17 @@
     "Press the handle overhead.",
     "Reverse the movement slowly and switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

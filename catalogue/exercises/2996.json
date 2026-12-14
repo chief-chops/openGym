@@ -12,6 +12,7 @@
     "side delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A one-arm overhead press against a band. It trains the shoulders and makes your core resist twisting.",
   "instructions": [
     "Stand on the band with your feet hip width apart and hold the other end at shoulder height.",
@@ -21,6 +22,26 @@
     "Complete your reps without leaning sideways.",
     "Switch arms and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "femaleVariant": "2995",
   "textSource": "opengym"
 }

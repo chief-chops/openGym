@@ -1,6 +1,6 @@
 {
   "id": "5665",
-  "name": "dumbbell bent over face pull",
+  "name": "dumbbell bent over face-pull",
   "bodyPart": "shoulders",
   "equipment": "dumbbell",
   "target": "rear delts",
@@ -18,5 +18,25 @@
     "Squeeze your shoulder blades together at the top.",
     "Lower with control and repeat without swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back",
+      "biceps",
+      "trapezius",
+      "forearm",
+      "lats"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.6,
+      "biceps": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lats": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -1,6 +1,6 @@
 {
   "id": "7995",
-  "name": "dumbbell bent over y raise",
+  "name": "dumbbell bent over y-raise",
   "bodyPart": "shoulders",
   "equipment": "dumbbell",
   "target": "rear delts",
@@ -18,5 +18,21 @@
     "Lower the weights slowly under control.",
     "Keep your neck long and avoid swinging your torso."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts",
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "side-delts": 1,
+      "trapezius": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

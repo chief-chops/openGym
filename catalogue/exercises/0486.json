@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "calisthenics",
+  "mergedInto": "1060",
   "description": "A hip bridge that lifts the hips off the floor from a lying position. It builds the glutes and hamstrings.",
   "instructions": [
     "Lie on your back with your knees bent and your feet flat.",
@@ -19,5 +20,17 @@
     "Lower slowly.",
     "Keep your ribs down and your neck relaxed."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "hip-flexors"
+    ],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 0.4
+    }
+  },
   "textSource": "opengym"
 }

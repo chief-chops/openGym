@@ -12,6 +12,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A combo move where you lift into a superman on the floor, then press into a push-up.",
   "instructions": [
     "Lie face down with arms extended in front.",
@@ -21,5 +22,19 @@
     "Lower your chest back to the floor.",
     "Repeat, keeping your body straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lower-back"
+    ],
+    "secondaries": [
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lower-back": 1,
+      "gluteal": 0.6,
+      "hamstring": 0.6
+    }
+  },
   "textSource": "opengym"
 }

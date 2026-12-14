@@ -10,6 +10,7 @@
     "lower abs"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A raise from an L-sit position. It builds strong abs and hip flexors.",
   "instructions": [
     "Sit on the floor with your hands on parallettes or flat beside you.",
@@ -18,5 +19,16 @@
     "Raise your legs higher and lower them back to the L position.",
     "Keep your arms straight and shoulders down."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

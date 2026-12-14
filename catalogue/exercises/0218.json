@@ -1,6 +1,6 @@
 {
   "id": "0218",
-  "name": "cable seated wide-grip row",
+  "name": "cable seated wide grip row",
   "bodyPart": "back",
   "equipment": "cable",
   "target": "upper back",
@@ -21,14 +21,25 @@
   ],
   "muscleMap": {
     "primaries": [
-      "lats",
       "upper-back"
     ],
     "secondaries": [
-      "biceps",
+      "lats",
       "rear-delts",
-      "forearm"
-    ]
+      "trapezius",
+      "biceps",
+      "forearm",
+      "lower-back"
+    ],
+    "weights": {
+      "upper-back": 1,
+      "lats": 0.8,
+      "rear-delts": 0.5,
+      "trapezius": 0.4,
+      "biceps": 0.3,
+      "forearm": 0.2,
+      "lower-back": 0.2
+    }
   },
   "femaleVariant": "3598",
   "textSource": "exercisedb"

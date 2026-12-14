@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "0238",
   "description": "A straight-arm pushdown from a high pulley, moving the bar from overhead to the thighs. It isolates the lats without bending the elbows.",
   "instructions": [
     "Attach a straight bar to a high pulley cable machine.",
@@ -18,5 +19,21 @@
     "Pause for a moment at the bottom, then slowly return the bar to the starting position while inhaling.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats"
+    ],
+    "secondaries": [
+      "rear-delts",
+      "triceps",
+      "upper-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "rear-delts": 0.4,
+      "triceps": 0.3,
+      "upper-back": 0.3
+    }
+  },
   "textSource": "exercisedb"
 }

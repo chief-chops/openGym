@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "isometric",
+  "hidden": true,
   "description": "A side plank with the top leg lifted, a second variation. It adds hip work to the oblique hold.",
   "instructions": [
     "Set up in a side plank on your forearm with your body in a line.",
@@ -19,5 +20,23 @@
     "Lower down gently.",
     "Repeat on the other side."
   ],
+  "muscleMap": {
+    "primaries": [
+      "obliques"
+    ],
+    "secondaries": [
+      "abs",
+      "gluteal",
+      "lower-back",
+      "front-delts"
+    ],
+    "weights": {
+      "obliques": 1,
+      "abs": 0.6,
+      "gluteal": 0.4,
+      "lower-back": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

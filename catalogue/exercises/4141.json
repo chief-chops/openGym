@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A second version of the one arm overhead band extension.",
   "instructions": [
     "Anchor or stand on the band and hold it overhead in one hand.",
@@ -17,5 +18,14 @@
     "Keep your core tight.",
     "Switch arms after your set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

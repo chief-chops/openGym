@@ -11,6 +11,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "hidden": true,
   "description": "A side plank with the top leg resting on a bench. It hits the obliques and builds side-body stability.",
   "instructions": [
     "Lie on your side with your top leg resting on a bench.",
@@ -20,5 +21,23 @@
     "Hold for 20-30 seconds.",
     "Lower and repeat on the other side."
   ],
+  "muscleMap": {
+    "primaries": [
+      "obliques"
+    ],
+    "secondaries": [
+      "abs",
+      "gluteal",
+      "lower-back",
+      "front-delts"
+    ],
+    "weights": {
+      "obliques": 1,
+      "abs": 0.6,
+      "gluteal": 0.4,
+      "lower-back": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

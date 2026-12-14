@@ -9,6 +9,7 @@
     "upper back"
   ],
   "category": "mobility",
+  "mergedInto": "3684",
   "description": "A standing drill that rotates the arms outward while drawing the shoulder blades back. It wakes up the rotator cuff and upper back.",
   "instructions": [
     "Stand tall with your elbows bent at your sides.",
@@ -18,5 +19,17 @@
     "Return slowly to the start.",
     "Keep your ribs down and your shoulders away from your ears."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

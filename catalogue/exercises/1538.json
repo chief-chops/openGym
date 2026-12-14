@@ -21,5 +21,41 @@
     "Split your feet front and back and catch with locked arms.",
     "Bring your feet back together and lower the bar with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts",
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "hamstring",
+      "side-delts",
+      "trapezius",
+      "upper-back",
+      "adductors",
+      "calves",
+      "forearm",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "gluteal": 1,
+      "quadriceps": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "upper-back": 0.3,
+      "adductors": 0.2,
+      "calves": 0.2,
+      "forearm": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

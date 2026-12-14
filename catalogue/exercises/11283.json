@@ -11,6 +11,7 @@
     "glutes"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A jump where you tuck the knees and cross the feet in the air, great for conditioning and leg power.",
   "instructions": [
     "Stand tall with feet shoulder width apart.",
@@ -20,5 +21,21 @@
     "Uncross on the next jump, alternating the crossing foot.",
     "Keep a steady quick rhythm."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

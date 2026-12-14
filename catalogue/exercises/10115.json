@@ -1,6 +1,6 @@
 {
   "id": "10115",
-  "name": "barbell decline close grip press",
+  "name": "barbell decline close grip bench press",
   "bodyPart": "chest",
   "equipment": "barbell",
   "target": "triceps",
@@ -17,5 +17,21 @@
     "Press the bar back up until your arms are straight.",
     "Keep your wrists stacked over your elbows and use a spotter."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [
+      "chest",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "triceps": 1,
+      "chest": 0.8,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

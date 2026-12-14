@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated pressing motion done with bodyweight tension to work the chest and triceps.",
   "instructions": [
     "Sit tall near the front of a sturdy chair with your feet flat on the floor.",
@@ -17,5 +18,21 @@
     "Press forward until your arms are straight.",
     "Draw them back to your chest slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

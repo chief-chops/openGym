@@ -10,6 +10,7 @@
     "adductors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lying leg raises with legs crossing over each other. It targets the lower abs and inner thighs.",
   "instructions": [
     "Lie on your back with legs straight and raised.",
@@ -18,5 +19,19 @@
     "Switch the cross.",
     "Keep your lower back down."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

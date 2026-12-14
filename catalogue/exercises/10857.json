@@ -19,5 +19,21 @@
     "Roll back up slowly.",
     "Keep your knees soft."
   ],
+  "muscleMap": {
+    "primaries": [
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "gluteal",
+      "upper-back"
+    ],
+    "weights": {
+      "hamstring": 1,
+      "lower-back": 1,
+      "gluteal": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

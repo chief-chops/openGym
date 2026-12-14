@@ -11,6 +11,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "mergedInto": "1325",
   "description": "A wide pulldown to the back of the neck that works the lats and upper back.",
   "instructions": [
     "Sit at the pulldown station with your thighs secured.",
@@ -20,5 +21,25 @@
     "Control the bar back up.",
     "Move gently and keep your neck neutral."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "rear-delts",
+      "biceps",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "rear-delts": 0.4,
+      "biceps": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

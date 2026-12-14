@@ -1,6 +1,6 @@
 {
   "id": "1437",
-  "name": "dumbbell finger curls",
+  "name": "dumbbell finger curl",
   "bodyPart": "lower arms",
   "equipment": "dumbbell",
   "target": "forearms",
@@ -16,6 +16,15 @@
     "Allow the dumbbell to roll down to your fingertips, then curl it back up by flexing your fingers.",
     "Repeat for the desired number of repetitions, then switch to the other hand."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "femaleVariant": "3076",
   "textSource": "exercisedb"
 }

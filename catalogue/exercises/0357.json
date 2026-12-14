@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A single-arm dumbbell press with your upper back on a stability ball. Staying balanced makes your core work as hard as the chest.",
   "instructions": [
     "Sit on a stability ball with a dumbbell and walk your feet out until your upper back rests on the ball.",
@@ -19,5 +20,21 @@
     "Finish your reps, then switch arms.",
     "Keep your hips up and don't let your body twist."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

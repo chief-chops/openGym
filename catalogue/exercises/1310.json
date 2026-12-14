@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A weighted push-up variation where you drop and shift your hands between push-ups for extra load. It challenges the chest and triceps.",
   "instructions": [
     "Start in a high plank position with your hands slightly wider than shoulder-width apart and your feet together.",
@@ -19,5 +20,23 @@
     "Repeat the push-up motion, dropping down and catching yourself with your hands in the narrower position.",
     "Continue alternating between the wider and narrower hand positions for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "exercisedb"
 }

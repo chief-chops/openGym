@@ -10,6 +10,7 @@
     "feet"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A calf raise from a raised step with a chair for balance, giving a deeper stretch and fuller range.",
   "instructions": [
     "Stand with the balls of your feet on a step edge, holding a chair for balance.",
@@ -19,5 +20,14 @@
     "Lower slowly into the deep stretch.",
     "Keep your knees almost straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

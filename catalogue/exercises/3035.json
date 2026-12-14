@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "From all fours, you lift one bent leg out to the side. It works the outer hip and glutes.",
   "instructions": [
     "Start on hands and knees with a flat back.",
@@ -19,6 +20,15 @@
     "Lower under control.",
     "Finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [],
+    "weights": {
+      "gluteal": 1
+    }
+  },
   "femaleVariant": "1475",
   "textSource": "opengym"
 }

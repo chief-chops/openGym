@@ -10,6 +10,7 @@
     "feet"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A one-leg calf raise that also challenges balance. It builds calf strength and ankle stability.",
   "instructions": [
     "Stand tall on one foot with the other lifted.",
@@ -18,5 +19,14 @@
     "Hold briefly at the top, steady.",
     "Lower slowly, finish the reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

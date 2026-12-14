@@ -1,6 +1,6 @@
 {
   "id": "1360",
-  "name": "smith one arm row",
+  "name": "smith machine single arm row",
   "bodyPart": "back",
   "equipment": "smith machine",
   "machineKind": "smith",
@@ -20,5 +20,27 @@
     "Pause for a moment at the top of the movement, then slowly lower the bar back to the starting position.",
     "Repeat for the desired number of repetitions, then switch to the other arm."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

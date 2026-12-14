@@ -9,6 +9,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "mergedInto": "0204",
   "description": "A standing cable reverse fly that crosses over at the end. You open the arms out and back to hit the rear delts and upper back.",
   "instructions": [
     "Set both pulleys high with a handle on each and stand in the middle.",
@@ -17,5 +18,19 @@
     "Sweep your arms out and back to the sides at shoulder height, squeezing your shoulder blades.",
     "Return slowly to the crossed position."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -10,6 +10,7 @@
     "feet"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "Hopping on one leg using mostly the ankles. It builds calf power and springy ankles.",
   "instructions": [
     "Stand on one leg with a slight knee bend and arms relaxed.",
@@ -19,5 +20,21 @@
     "Rebound right away into the next hop.",
     "Complete your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

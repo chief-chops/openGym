@@ -9,6 +9,7 @@
     "triceps"
   ],
   "category": "strength",
+  "mergedInto": "4149",
   "description": "Lie on the floor and open your arms out with kettlebells, stopping when your elbows touch down. It trains the chest.",
   "instructions": [
     "Lie on your back holding a kettlebell in each hand above your chest.",
@@ -17,5 +18,17 @@
     "Squeeze your chest to bring the weights back up.",
     "Repeat with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

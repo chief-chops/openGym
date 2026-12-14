@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "calisthenics",
+  "mergedInto": "0251",
   "description": "A bodyweight dip using a stability ball as the support. The unstable surface makes your triceps and shoulders work harder to stay steady.",
   "instructions": [
     "Sit on the stability ball with your feet flat on the ground and your knees bent at a 90-degree angle.",
@@ -17,5 +18,23 @@
     "Lower your body back down by bending your elbows, keeping them close to your sides.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "triceps"
+    ],
+    "secondaries": [
+      "front-delts",
+      "abs",
+      "upper-back"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 1,
+      "front-delts": 0.5,
+      "abs": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

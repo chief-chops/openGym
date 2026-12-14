@@ -1,6 +1,6 @@
 {
   "id": "11880",
-  "name": "lever t bar close grip row (plate loaded)",
+  "name": "plate loaded machine t-bar close grip row",
   "bodyPart": "back",
   "equipment": "leverage machine",
   "machineKind": "t-bar-row",
@@ -20,5 +20,27 @@
     "Squeeze your shoulder blades together.",
     "Lower slowly to full extension."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,7 +9,7 @@ import { fmtDate, todayISO, weekOrder, weekStartOf } from '../lib/format.js'
 import { renderQrToCanvas } from '../lib/qr.js'
 import { assignRoutine, assignOutcome, assignResult, commentOn, makeCode, makeGymCode, sendOps, trainerError, weekdayName, exName } from '../lib/trainer-api.js'
 import { MEASUREMENT_FIELDS } from '../lib/measurements.js'
-import { CATALOGUE, searchExercises } from '../lib/exercises.js'
+import { SHOWN_CATALOGUE, searchExercises } from '../lib/exercises.js'
 import { Section, Row, SelectRow, Button, TextArea, TextField, NumberField, SearchField } from './ui.jsx'
 import DateField from './DateField.jsx'
 import Icon from './Icon.jsx'
@@ -223,7 +223,7 @@ export function WorkoutAddSheet({ member, recent = [], customEx, unit, level, cl
   const [q, setQ] = useState('')
   const [list, setList] = useState([])
   const [busy, setBusy] = useState(false)
-  const hits = q.trim() ? searchExercises(CATALOGUE, q).slice(0, 6) : []
+  const hits = q.trim() ? searchExercises(SHOWN_CATALOGUE, q).slice(0, 6) : []
   const add = id => { setList(l => [...l, { id, sets: [{ w: '', r: '' }, { w: '', r: '' }, { w: '', r: '' }] }]); setQ('') }
   const setOf = (i, j, f, v) => setList(l => l.map((x, k) => (k !== i ? x : { ...x, sets: x.sets.map((s, m) => (m === j ? { ...s, [f]: v } : s)) })))
   const entries = list.map(x => ({ id: x.id, sets: x.sets.filter(s => +s.r > 0).map(s => ({ w: +s.w || 0, r: +s.r })) })).filter(x => x.sets.length)

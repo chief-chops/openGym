@@ -31,6 +31,13 @@ if (problems.length) {
   process.exit(1)
 }
 
+// The names of the exercises merged into each one, so a search for an old name finds what replaced it.
+const mergedNames = {}
+for (const e of exercises) {
+  if (!e.mergedInto || typeof e.name !== 'string') continue
+  ;(mergedNames[e.mergedInto] ||= new Set()).add(e.name)
+}
+
 // Old ids sort the way they always did (by name, as the dataset shipped); the list order is what
 // the library shows before any filter, so it should not jump around between releases.
 const rows = exercises
@@ -49,6 +56,12 @@ const rows = exercises
     if (e.needs) row.nd = e.needs
     if (e.femaleVariant) row.fv = e.femaleVariant
     if (e.maleVariant) row.mv = e.maleVariant
+    // Kept for the workouts that name it, left out of the lists (lib/exercises.js allExercises).
+    if (e.hidden) row.hx = 1
+    if (e.mergedInto) row.mi = e.mergedInto
+    const old = mergedNames[e.id] && [...mergedNames[e.id]].filter(n => n !== e.name).sort()
+    // Search-only (lib/exercises.js): not "aliases", which the detail sheet shows as other names.
+    if (old?.length) row.mn = old
     return row
   })
 
@@ -101,7 +114,7 @@ files['frontend/src/lib/catalogue-langs.js'] = header +
 // running the app. Text only, with a plain link to each still: thousands of pictures inline on a
 // few pages would be a gallery of the licensed media, which the licence does not allow.
 const slug = s => s.replace(/\s+/g, '-')
-const visible = exercises.filter(e => !e.variantOf)
+const visible = exercises.filter(e => !e.variantOf && !e.hidden && !e.mergedInto)
 const parts = [...new Set(visible.map(e => e.bodyPart))].sort()
 const cell = s => String(s || '').replace(/\|/g, '\\|')
 files['catalogue/browse/README.md'] = '# Browse the catalogue\n\n' +

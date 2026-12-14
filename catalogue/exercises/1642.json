@@ -8,6 +8,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "1631",
   "description": "A seated one-arm concentration curl using a cable. It isolates the biceps on one side at a time.",
   "instructions": [
     "Sit on a bench with your feet flat on the floor and your back straight.",
@@ -17,6 +18,20 @@
     "Slowly lower the cable handle back to the starting position while inhaling.",
     "Repeat for the desired number of repetitions, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "femaleVariant": "3064",
   "textSource": "exercisedb"
 }

@@ -10,6 +10,7 @@
     "side delts"
   ],
   "category": "strength",
+  "mergedInto": "0405",
   "description": "A seated overhead press with a kettlebell in each hand. It trains the shoulders and triceps while the seat keeps your legs out of the lift.",
   "instructions": [
     "Sit on a bench with your back straight and feet flat on the ground.",
@@ -18,5 +19,23 @@
     "Pause for a moment at the top, then slowly lower the kettlebells back to shoulder level.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -10,6 +10,7 @@
     "upper back"
   ],
   "category": "strength",
+  "mergedInto": "0334",
   "description": "Raising dumbbells out to the sides one arm at a time. It builds the side delts.",
   "instructions": [
     "Stand holding light dumbbells at your sides.",
@@ -18,5 +19,23 @@
     "Lower it slowly.",
     "Switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

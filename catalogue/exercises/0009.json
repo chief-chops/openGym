@@ -1,6 +1,6 @@
 {
   "id": "0009",
-  "name": "assisted chest dip (kneeling)",
+  "name": "assisted kneeling dip",
   "bodyPart": "chest",
   "equipment": "leverage machine",
   "machineKind": "assisted-pullup",
@@ -20,12 +20,21 @@
   ],
   "muscleMap": {
     "primaries": [
-      "chest"
+      "chest",
+      "triceps"
     ],
     "secondaries": [
-      "triceps",
-      "front-delts"
-    ]
+      "front-delts",
+      "abs",
+      "upper-back"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 1,
+      "front-delts": 0.5,
+      "abs": 0.3,
+      "upper-back": 0.2
+    }
   },
   "femaleVariant": "2528",
   "textSource": "exercisedb"

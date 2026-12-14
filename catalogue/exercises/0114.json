@@ -19,6 +19,22 @@
     "Repeat with the opposite leg.",
     "Continue alternating legs for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "femaleVariant": "2501",
   "textSource": "exercisedb"
 }

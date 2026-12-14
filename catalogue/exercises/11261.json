@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0868",
   "description": "A standing curl with a rope on a low cable. The rope lets you turn your hands at the top for a stronger squeeze.",
   "instructions": [
     "Attach a rope to a low pulley and hold it with palms facing each other.",
@@ -17,5 +18,19 @@
     "Squeeze your biceps at the top.",
     "Lower slowly without swinging your body."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

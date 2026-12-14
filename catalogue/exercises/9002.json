@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "isometric",
+  "hidden": true,
   "description": "A plank where you extend an opposite arm and leg to challenge balance. It builds trunk stability.",
   "instructions": [
     "Get into a plank on your hands or forearms with your body in a line.",
@@ -19,5 +20,23 @@
     "Hold for a few seconds.",
     "Return and switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

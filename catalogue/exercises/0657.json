@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "mergedInto": "0725",
   "description": "A push-up with one hand on a stability ball. It makes the chest and shoulders work harder to stay stable.",
   "instructions": [
     "Get into a push-up position with one hand on a stability ball and one on the floor.",
@@ -19,5 +20,23 @@
     "Keep your core tight.",
     "Finish your reps, then switch the ball hand."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

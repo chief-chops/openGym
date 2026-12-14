@@ -10,6 +10,7 @@
     "triceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "An incline press using a band for resistance, targeting the upper chest and front shoulders.",
   "instructions": [
     "Set an incline bench and anchor a band behind it or under the bench.",
@@ -19,5 +20,21 @@
     "Lower slowly back to the start, feeling the band pull.",
     "Keep your wrists straight throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.5,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

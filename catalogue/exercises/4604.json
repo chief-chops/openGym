@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A hip hinge drill with a light pipe on your back, teaching you to bend at the hips with a flat spine.",
   "instructions": [
     "Stand with feet shoulder-width apart and a PVC pipe across your upper back.",
@@ -18,5 +19,23 @@
     "Drive your hips forward to stand tall again.",
     "Keep the pipe in contact with your head, upper back and tailbone if you can."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring",
+      "lower-back"
+    ],
+    "secondaries": [
+      "adductors",
+      "abs"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 1,
+      "adductors": 0.4,
+      "abs": 0.3
+    }
+  },
   "textSource": "opengym"
 }

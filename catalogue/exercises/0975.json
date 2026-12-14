@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A push-up with a band around the upper arms to keep the elbows in. It trains the triceps and chest.",
   "instructions": [
     "Place a band around your upper arms, just above the elbows.",
@@ -17,5 +18,23 @@
     "Push through your palms to extend your arms and return to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [
+      "chest",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "triceps": 1,
+      "chest": 0.8,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "exercisedb"
 }

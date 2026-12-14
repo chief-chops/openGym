@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A playful balance and leg drill where you keep a balloon in the air using quick footwork and small jumps.",
   "instructions": [
     "Toss a balloon into the air in an open space.",

@@ -9,6 +9,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "mergedInto": "4122",
   "description": "A one-arm cable reverse fly, hinged at 45 degrees to target the rear delt.",
   "instructions": [
     "Stand at a cable station and take one handle.",
@@ -17,5 +18,19 @@
     "Squeeze your shoulder blade.",
     "Return slowly and switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

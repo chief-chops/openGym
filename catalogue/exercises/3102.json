@@ -1,6 +1,6 @@
 {
   "id": "3102",
-  "name": "lever narrow grip seated row (plate loaded)",
+  "name": "plate loaded machine close grip seated row",
   "bodyPart": "back",
   "equipment": "leverage machine",
   "machineKind": "seated-row",
@@ -19,5 +19,27 @@
     "Pause briefly.",
     "Return slowly with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "forearm",
+      "lower-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

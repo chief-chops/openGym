@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "strength",
+  "mergedInto": "2966",
   "description": "A squat with a kettlebell held at chest height. The front load builds the quads and glutes and keeps your torso upright.",
   "instructions": [
     "Stand with your feet shoulder-width apart, toes slightly turned out.",
@@ -21,17 +22,29 @@
   ],
   "muscleMap": {
     "primaries": [
-      "quadriceps",
       "gluteal",
-      "adductors"
+      "quadriceps"
     ],
     "secondaries": [
-      "hamstring",
-      "calves",
-      "lower-back",
+      "adductors",
       "abs",
-      "obliques"
-    ]
+      "hamstring",
+      "lower-back",
+      "obliques",
+      "upper-back",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "abs": 0.3,
+      "hamstring": 0.3,
+      "lower-back": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.3,
+      "calves": 0.2
+    }
   },
   "femaleVariant": "2639",
   "textSource": "exercisedb"

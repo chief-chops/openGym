@@ -9,6 +9,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "mergedInto": "0385",
   "description": "Standing reverse wrist curls with dumbbells to strengthen the extensor muscles on top of your forearms.",
   "instructions": [
     "Stand with a dumbbell in each hand, palms facing down.",
@@ -17,5 +18,14 @@
     "Pause at the top.",
     "Lower slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

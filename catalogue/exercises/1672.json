@@ -1,6 +1,6 @@
 {
   "id": "1672",
-  "name": "dumbbell one arm zottman preacher curl",
+  "name": "dumbbell single arm preacher zottman curl",
   "bodyPart": "upper arms",
   "equipment": "dumbbell",
   "target": "biceps",
@@ -17,6 +17,20 @@
     "Slowly lower the dumbbell back down to the starting position, rotating your wrist back to the starting position.",
     "Repeat for the desired number of repetitions, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "femaleVariant": "3763",
   "textSource": "exercisedb"
 }

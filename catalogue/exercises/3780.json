@@ -10,6 +10,7 @@
     "upper chest"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A standing press against band tension. It builds your chest, shoulders and triceps.",
   "instructions": [
     "Anchor the band behind you at chest height and hold the handles at your chest.",
@@ -18,6 +19,24 @@
     "Pause briefly, then return slowly to your chest.",
     "Keep your shoulders down and your back still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "femaleVariant": "0920",
   "textSource": "opengym"
 }

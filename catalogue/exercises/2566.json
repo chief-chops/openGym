@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "4326",
   "description": "A lying pullover with a bent elbow that stretches and works the chest, with help from the lats and triceps.",
   "instructions": [
     "Lie back on a bench or the floor with knees bent and feet flat, holding one dumbbell over your chest.",
@@ -18,5 +19,23 @@
     "Pull the weight back over your chest along the same arc.",
     "Keep your ribs down and your lower back from arching."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "lats"
+    ],
+    "secondaries": [
+      "abs",
+      "triceps",
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "lats": 1,
+      "abs": 0.4,
+      "triceps": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

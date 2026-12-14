@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A triceps extension done on a sled machine, giving steady load through the whole motion.",
   "instructions": [
     "Set up on the sled and grip the handles or bar.",
@@ -18,5 +19,14 @@
     "Squeeze your triceps at the end.",
     "Return slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

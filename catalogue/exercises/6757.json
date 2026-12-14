@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "1670",
   "description": "A one-arm standing curl. It builds the biceps and lets you focus on each arm separately.",
   "instructions": [
     "Stand tall holding a dumbbell at your side, palm facing forward.",
@@ -18,5 +19,19 @@
     "Lower slowly until the arm is straight.",
     "Finish the reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Alternating curls with a bottle in each hand. It builds the biceps and keeps the pace easy.",
   "instructions": [
     "Stand tall with a bottle in each hand, palms forward.",
@@ -18,5 +19,19 @@
     "Keep your elbows by your sides.",
     "Avoid swinging your torso."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

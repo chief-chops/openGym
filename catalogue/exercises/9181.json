@@ -8,6 +8,7 @@
     "rotator cuff"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Using a stick to guide the arm, you rotate the shoulder outward. It improves external rotation range.",
   "instructions": [
     "Stand holding a stick with both hands, elbows tucked at your sides and bent.",
@@ -17,5 +18,17 @@
     "Return to the start slowly.",
     "Switch sides and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

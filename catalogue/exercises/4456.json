@@ -1,6 +1,6 @@
 {
   "id": "4456",
-  "name": "glute ham raise v. 2",
+  "name": "glute ham raise",
   "bodyPart": "upper legs",
   "equipment": "body weight",
   "target": "hamstrings",
@@ -20,6 +20,20 @@
     "Lower slowly with control, keeping your hips locked.",
     "Repeat for reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 0.4
+    }
+  },
   "femaleVariant": "5777",
   "textSource": "opengym"
 }

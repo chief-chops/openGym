@@ -1,6 +1,6 @@
 {
   "id": "6514",
-  "name": "lever bent over neutral grip row (with chest support)",
+  "name": "machine bent over neutral grip row chest supported",
   "bodyPart": "back",
   "equipment": "leverage machine",
   "machineKind": "t-bar-row",
@@ -19,5 +19,31 @@
     "Squeeze at the end.",
     "Return slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm",
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2,
+      "gluteal": 0.2,
+      "hamstring": 0.2
+    }
+  },
   "textSource": "opengym"
 }

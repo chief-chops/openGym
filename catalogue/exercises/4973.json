@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0315",
   "description": "A biceps curl seated on a bench set to 70 degrees. The slight lean keeps the arms hanging for a good stretch.",
   "instructions": [
     "Set a bench to 70 degrees and sit back with a dumbbell in each hand.",
@@ -18,5 +19,19 @@
     "Lower slowly to a full stretch.",
     "Keep your back against the bench."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

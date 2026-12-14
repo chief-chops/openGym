@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lie with legs raised and reach toward your heels. It works the abs and obliques.",
   "instructions": [
     "Lie with your legs up and knees bent at 90 degrees.",
@@ -17,5 +18,16 @@
     "Switch sides.",
     "Keep your legs still."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

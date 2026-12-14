@@ -10,6 +10,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A side plank where you crunch the top elbow toward the knee. It targets the obliques and core.",
   "instructions": [
     "Set up in a side plank on your forearm, top hand behind your head.",
@@ -19,6 +20,18 @@
     "Keep your hips lifted throughout.",
     "Finish your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "femaleVariant": "3936",
   "textSource": "opengym"
 }

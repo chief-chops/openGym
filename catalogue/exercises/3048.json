@@ -1,6 +1,6 @@
 {
   "id": "3048",
-  "name": "cable hip abduction v. 2",
+  "name": "cable hip abduction",
   "bodyPart": "upper legs",
   "equipment": "cable",
   "target": "abductors",
@@ -19,6 +19,15 @@
     "Pause at the top, then lower slowly.",
     "Finish your reps and switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [],
+    "weights": {
+      "gluteal": 1
+    }
+  },
   "femaleVariant": "0879",
   "textSource": "opengym"
 }

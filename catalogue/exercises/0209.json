@@ -1,6 +1,6 @@
 {
   "id": "0209",
-  "name": "cable reverse preacher curl",
+  "name": "cable pronated grip preacher biceps curl",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "biceps",
@@ -18,5 +18,19 @@
     "Inhale and slowly lower the handles back to the starting position, fully extending your elbows.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

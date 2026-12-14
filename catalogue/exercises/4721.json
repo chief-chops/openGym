@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A standard bar curl for building the biceps with a steady, controlled lift.",
   "instructions": [
     "Stand holding a bar with an underhand shoulder-width grip.",
@@ -17,5 +18,19 @@
     "Squeeze your biceps.",
     "Lower slowly without swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Standing cable kickback angled out to the side that targets the upper glutes (gluteus medius) and hip stability.",
   "instructions": [
     "Attach an ankle strap to a low pulley and clip it to one ankle.",
@@ -17,5 +18,23 @@
     "Pause briefly, then return slowly without leaning.",
     "Finish all reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

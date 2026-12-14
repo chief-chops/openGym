@@ -11,6 +11,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Carrying a heavy sandbag over a set distance to train grip, back and core.",
   "instructions": [
     "Lift the sandbag off the floor and hug it against your chest.",
@@ -19,5 +20,23 @@
     "Keep your posture upright and do not lean back.",
     "Set the bag down under control at the end."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm",
+      "trapezius"
+    ],
+    "secondaries": [
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "forearm": 1,
+      "trapezius": 1,
+      "abs": 0.4,
+      "obliques": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A curved punch thrown from the rear hand, rotating the torso to hit the side of the bag.",
   "instructions": [
     "Stand in a boxing stance facing the bag.",

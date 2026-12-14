@@ -1,6 +1,6 @@
 {
   "id": "9931",
-  "name": "dumbbell spider curl",
+  "name": "dumbbell spider biceps curl",
   "bodyPart": "upper arms",
   "equipment": "dumbbell",
   "target": "biceps",
@@ -18,5 +18,19 @@
     "Lower slowly until your arms are fully extended.",
     "Keep your chest on the pad and avoid swinging."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

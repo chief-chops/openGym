@@ -9,6 +9,7 @@
     "front delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A rep-based version of the front lever, pulling the body in a horizontal line from a bar. It trains the lats, upper back and core.",
   "instructions": [
     "Hang from a bar with an overhand grip, shoulder-width apart.",
@@ -17,5 +18,21 @@
     "Lower slowly back to straight arms without dropping your hips.",
     "Lower your legs to rest between sets."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats"
+    ],
+    "secondaries": [
+      "rear-delts",
+      "triceps",
+      "upper-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "rear-delts": 0.4,
+      "triceps": 0.3,
+      "upper-back": 0.3
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A crunch holding a dumbbell straight above your chest. It loads the abs while your arms stay locked.",
   "instructions": [
     "Lie on your back with your knees bent and feet flat.",
@@ -19,5 +20,17 @@
     "Lower slowly.",
     "Keep your arms straight and your neck relaxed."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -12,6 +12,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "0352",
   "description": "A lying press with the palms facing each other. It works the chest and arms with a shoulder-friendly grip.",
   "instructions": [
     "Lie flat on a bench with a dumbbell in each hand, palms facing each other and arms extended straight up.",
@@ -19,6 +20,22 @@
     "Press the dumbbells back up to the starting position, fully extending your arms.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "femaleVariant": "2486",
   "textSource": "exercisedb"
 }

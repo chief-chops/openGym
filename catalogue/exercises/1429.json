@@ -19,19 +19,24 @@
   ],
   "muscleMap": {
     "primaries": [
-      "lats"
+      "lats",
+      "upper-back"
     ],
     "secondaries": [
-      "biceps",
       "rear-delts",
+      "abs",
+      "biceps",
+      "trapezius",
       "forearm"
     ],
     "weights": {
       "lats": 1,
-      "biceps": 0.4,
+      "upper-back": 1,
       "rear-delts": 0.4,
-      "forearm": 0.4,
-      "triceps": 0
+      "abs": 0.3,
+      "biceps": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
     }
   },
   "femaleVariant": "3627",

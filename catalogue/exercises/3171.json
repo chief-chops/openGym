@@ -11,6 +11,7 @@
     "calves"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A right-handed hook punch thrown in a boxing stance. It trains rotation and power from the hips.",
   "instructions": [
     "Stand in a boxing stance with your hands up.",

@@ -11,6 +11,7 @@
     "ankles"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A single-leg squat on a bosu ball with the free leg reaching back for balance, challenging the legs and stability.",
   "instructions": [
     "Stand on one foot on the bosu ball and hold your arms in front for balance.",
@@ -19,5 +20,31 @@
     "Drive through the standing foot to rise.",
     "Finish the reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

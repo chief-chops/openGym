@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A standing movement that presses the arms overhead to open up the thoracic spine. It improves upper back extension.",
   "instructions": [
     "Stand with your feet hip width apart.",
@@ -19,5 +20,14 @@
     "Return to the start under control.",
     "Repeat for smooth, slow reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -12,6 +12,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "mergedInto": "0606",
   "description": "A chest-supported T-bar row lying on the machine pad.",
   "instructions": [
     "Lie chest-down on the pad and grab the handles.",
@@ -20,6 +21,28 @@
     "Squeeze your shoulder blades.",
     "Lower under control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "femaleVariant": "11307",
   "textSource": "opengym"
 }

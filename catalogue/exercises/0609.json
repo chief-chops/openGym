@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Holding a rope hung from a high point, you walk your hands down it to lean back, then climb back up. It trains the back, arms, grip and core.",
   "instructions": [
     "Stand facing a rope hung from a high anchor, feet close to its base.",

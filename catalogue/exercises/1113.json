@@ -9,6 +9,7 @@
     "rotator cuff"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A strap row to the face with elbows high that targets the rear shoulders and upper back.",
   "instructions": [
     "Hold the handles with palms facing in and lean back.",
@@ -18,5 +19,25 @@
     "Lower slowly to full arm extension.",
     "Do not let your hips drop."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back",
+      "biceps",
+      "trapezius",
+      "forearm",
+      "lats"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.6,
+      "biceps": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lats": 0.2
+    }
+  },
   "textSource": "opengym"
 }

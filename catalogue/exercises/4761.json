@@ -1,6 +1,6 @@
 {
   "id": "4761",
-  "name": "elevated standing single leg calf raise",
+  "name": "elevated single leg calf raise",
   "bodyPart": "lower legs",
   "equipment": "body weight",
   "target": "calves",
@@ -18,5 +18,14 @@
     "Press up onto your toes as high as you can.",
     "Lower slowly, finish the reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

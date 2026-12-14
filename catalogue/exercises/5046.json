@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Hold a V sit and reach to tap your toes. It strengthens the abs and challenges balance.",
   "instructions": [
     "Sit on the floor and lean back, lifting your legs into a V.",
@@ -18,5 +19,16 @@
     "Lower slightly back while keeping your feet up.",
     "Keep your chest open and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

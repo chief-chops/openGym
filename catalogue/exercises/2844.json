@@ -10,6 +10,7 @@
     "upper back"
   ],
   "category": "pilates",
+  "hidden": true,
   "description": "A face-down back lift that strengthens the spine and glutes.",
   "instructions": [
     "Lie face down with arms extended in front.",
@@ -18,5 +19,19 @@
     "Hold briefly.",
     "Lower slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "lower-back",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "lower-back": 0.8,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

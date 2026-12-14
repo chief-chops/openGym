@@ -1,0 +1,3102 @@
+{
+ "0009": {
+  "was": "assisted chest dip (kneeling)",
+  "now": "assisted kneeling dip"
+ },
+ "0015": {
+  "was": "assisted parallel close grip pull-up",
+  "now": "assisted neutral grip close grip pull-up"
+ },
+ "0016": {
+  "was": "assisted prone hamstring",
+  "now": "assisted prone hamstring curl"
+ },
+ "0023": {
+  "was": "barbell alternate biceps curl",
+  "now": "barbell biceps curl"
+ },
+ "0029": {
+  "was": "barbell clean-grip front squat",
+  "now": "barbell clean grip front squat"
+ },
+ "0030": {
+  "was": "barbell close-grip bench press",
+  "now": "barbell close grip bench press"
+ },
+ "0035": {
+  "was": "barbell decline close grip to skull press",
+  "now": "barbell decline close grip skullcrusher"
+ },
+ "0036": {
+  "was": "barbell decline wide-grip press",
+  "now": "barbell decline wide grip bench press"
+ },
+ "0037": {
+  "was": "barbell decline wide-grip pullover",
+  "now": "barbell decline wide grip pullover"
+ },
+ "0044": {
+  "was": "barbell good morning",
+  "now": "barbell goodmorning"
+ },
+ "0050": {
+  "was": "barbell incline shoulder raise",
+  "now": "barbell incline chest shrug"
+ },
+ "0052": {
+  "was": "barbell jm bench press",
+  "now": "barbell jm press"
+ },
+ "0056": {
+  "was": "barbell lying close-grip triceps extension",
+  "now": "barbell close grip skullcrusher"
+ },
+ "0057": {
+  "was": "barbell lying extension",
+  "now": "barbell skullcrusher"
+ },
+ "0062": {
+  "was": "barbell narrow row",
+  "now": "barbell close grip row"
+ },
+ "0064": {
+  "was": "barbell one arm bent over row",
+  "now": "barbell bent over single arm row"
+ },
+ "0065": {
+  "was": "barbell one arm floor press",
+  "now": "barbell single arm floor press"
+ },
+ "0066": {
+  "was": "barbell one arm side deadlift",
+  "now": "barbell single arm side deadlift"
+ },
+ "0067": {
+  "was": "barbell one arm snatch",
+  "now": "barbell single arm snatch"
+ },
+ "0070": {
+  "was": "barbell preacher curl",
+  "now": "barbell preacher biceps curl"
+ },
+ "0075": {
+  "was": "barbell rear delt raise",
+  "now": "barbell rear delt fly"
+ },
+ "0077": {
+  "was": "barbell rear lunge v. 2",
+  "now": "barbell reverse lunge"
+ },
+ "0079": {
+  "was": "barbell revers wrist curl v. 2",
+  "now": "barbell wrist extension"
+ },
+ "0080": {
+  "was": "barbell reverse curl",
+  "now": "barbell pronated grip biceps curl"
+ },
+ "0081": {
+  "was": "barbell reverse preacher curl",
+  "now": "barbell pronated grip preacher biceps curl"
+ },
+ "0083": {
+  "was": "barbell rollerout from bench",
+  "now": "barbell ab rollout from bench"
+ },
+ "0084": {
+  "was": "barbell rollerout",
+  "now": "barbell kneeling ab rollout"
+ },
+ "0086": {
+  "was": "barbell seated behind head military press",
+  "now": "barbell seated behind the neck shoulder press"
+ },
+ "0090": {
+  "was": "barbell seated good morning",
+  "now": "barbell seated goodmorning"
+ },
+ "0091": {
+  "was": "barbell seated overhead press",
+  "now": "barbell seated shoulder press"
+ },
+ "0099": {
+  "was": "barbell single leg split squat",
+  "now": "barbell bulgarian split squat"
+ },
+ "0102": {
+  "was": "barbell squat (on knees)",
+  "now": "barbell squat kneeling"
+ },
+ "0103": {
+  "was": "barbell standing ab rollerout",
+  "now": "barbell standing ab rollout"
+ },
+ "0104": {
+  "was": "barbell standing back wrist curl",
+  "now": "barbell back wrist curl"
+ },
+ "0105": {
+  "was": "barbell standing bradford press",
+  "now": "barbell bradford press"
+ },
+ "0108": {
+  "was": "barbell standing leg calf raise",
+  "now": "barbell calf raise"
+ },
+ "0113": {
+  "was": "barbell standing wide-grip curl",
+  "now": "barbell wide grip biceps curl"
+ },
+ "0116": {
+  "was": "barbell straight leg deadlift",
+  "now": "barbell stiff leg deadlift"
+ },
+ "0118": {
+  "was": "barbell reverse grip bent over row",
+  "now": "barbell bent over supinated grip row"
+ },
+ "0122": {
+  "was": "barbell wide bench press",
+  "now": "barbell wide grip bench press"
+ },
+ "0123": {
+  "was": "barbell wide-grip upright row",
+  "now": "barbell wide grip upright row"
+ },
+ "0124": {
+  "was": "barbell wide squat",
+  "now": "barbell wide stance squat"
+ },
+ "0153": {
+  "was": "cable cross-over lateral pulldown",
+  "now": "cable cross-over pulldown"
+ },
+ "0159": {
+  "was": "cable decline seated wide-grip row",
+  "now": "cable decline seated wide grip row"
+ },
+ "0167": {
+  "was": "cable high row (kneeling)",
+  "now": "cable high row kneeling"
+ },
+ "0172": {
+  "was": "cable incline pushdown",
+  "now": "cable incline triceps pushdown"
+ },
+ "0181": {
+  "was": "cable lying close grip curl",
+  "now": "cable lying close grip biceps curl"
+ },
+ "0183": {
+  "was": "cable lying curl",
+  "now": "cable lying biceps curl"
+ },
+ "0184": {
+  "was": "cable lying extension pullover (with rope attachment)",
+  "now": "cable lying pullover rope attachment"
+ },
+ "0186": {
+  "was": "cable lying triceps extension v. 2",
+  "now": "cable skullcrusher"
+ },
+ "0189": {
+  "was": "cable one arm bent over row",
+  "now": "cable single arm bent over row"
+ },
+ "0190": {
+  "was": "cable one arm curl",
+  "now": "cable single arm biceps curl"
+ },
+ "0192": {
+  "was": "cable one arm lateral raise",
+  "now": "cable single arm lateral raise"
+ },
+ "0194": {
+  "was": "cable overhead triceps extension (rope attachment)",
+  "now": "cable overhead triceps extension rope attachment"
+ },
+ "0195": {
+  "was": "cable preacher curl",
+  "now": "cable preacher biceps curl"
+ },
+ "0200": {
+  "was": "cable pushdown (with rope attachment)",
+  "now": "cable triceps pushdown rope attachment"
+ },
+ "0201": {
+  "was": "cable pushdown",
+  "now": "cable triceps pushdown"
+ },
+ "0204": {
+  "was": "cable rear drive",
+  "now": "cable rear delt fly"
+ },
+ "0205": {
+  "was": "cable rear pulldown",
+  "now": "cable behind the neck pulldown"
+ },
+ "0206": {
+  "was": "cable reverse curl",
+  "now": "cable pronated grip biceps curl"
+ },
+ "0207": {
+  "was": "cable reverse-grip pushdown",
+  "now": "cable supinated grip triceps pushdown"
+ },
+ "0208": {
+  "was": "cable reverse-grip straight back seated high row",
+  "now": "cable supinated grip flat back seated high row"
+ },
+ "0209": {
+  "was": "cable reverse preacher curl",
+  "now": "cable pronated grip preacher biceps curl"
+ },
+ "0210": {
+  "was": "cable reverse wrist curl",
+  "now": "cable wrist extension"
+ },
+ "0214": {
+  "was": "cable seated one arm alternate row",
+  "now": "cable seated single arm alternate row"
+ },
+ "0218": {
+  "was": "cable seated wide-grip row",
+  "now": "cable seated wide grip row"
+ },
+ "0224": {
+  "was": "cable standing back wrist curl",
+  "now": "cable back wrist curl"
+ },
+ "0228": {
+  "was": "cable standing hip extension",
+  "now": "cable hip extension"
+ },
+ "0231": {
+  "was": "cable standing one arm triceps extension",
+  "now": "cable single arm triceps extension"
+ },
+ "0235": {
+  "was": "cable standing shoulder external rotation",
+  "now": "cable external shoulder rotation"
+ },
+ "0240": {
+  "was": "cable supine reverse fly",
+  "now": "cable supinated grip rear delt fly"
+ },
+ "0241": {
+  "was": "cable triceps pushdown (v-bar)",
+  "now": "cable triceps pushdown v-bar"
+ },
+ "0245": {
+  "was": "cable underhand pulldown",
+  "now": "cable supinated grip pulldown"
+ },
+ "0251": {
+  "was": "chest dip",
+  "now": "dip"
+ },
+ "0259": {
+  "was": "close-grip push-up",
+  "now": "close grip push-up"
+ },
+ "0296": {
+  "was": "dumbbell close-grip press",
+  "now": "dumbbell close grip bench press"
+ },
+ "0303": {
+  "was": "dumbbell decline hammer press",
+  "now": "dumbbell decline neutral grip bench press"
+ },
+ "0321": {
+  "was": "dumbbell incline hammer press",
+  "now": "dumbbell incline neutral grip bench press"
+ },
+ "0323": {
+  "was": "dumbbell incline one arm lateral raise",
+  "now": "dumbbell incline single arm lateral raise"
+ },
+ "0326": {
+  "was": "dumbbell incline rear lateral raise",
+  "now": "dumbbell incline rear delt fly"
+ },
+ "0328": {
+  "was": "dumbbell incline shoulder raise",
+  "now": "dumbbell incline chest shrug"
+ },
+ "0331": {
+  "was": "dumbbell incline twisted flyes",
+  "now": "dumbbell incline twist fly"
+ },
+ "0333": {
+  "was": "dumbbell kickback",
+  "now": "dumbbell triceps kickback"
+ },
+ "0337": {
+  "was": "dumbbell lying extension (across face)",
+  "now": "dumbbell lying triceps extension across face"
+ },
+ "0341": {
+  "was": "dumbbell lying one arm deltoid rear",
+  "now": "dumbbell side lying single arm rear delt fly"
+ },
+ "0342": {
+  "was": "dumbbell lying one arm press v. 2",
+  "now": "dumbbell single arm bench press"
+ },
+ "0344": {
+  "was": "dumbbell lying one arm pronated triceps extension",
+  "now": "dumbbell single arm pronated grip skullcrusher"
+ },
+ "0345": {
+  "was": "dumbbell lying one arm rear lateral raise",
+  "now": "dumbbell prone single arm rear delt fly"
+ },
+ "0346": {
+  "was": "dumbbell lying one arm supinated triceps extension",
+  "now": "dumbbell single arm supinated grip skullcrusher"
+ },
+ "0348": {
+  "was": "dumbbell lying rear lateral raise",
+  "now": "dumbbell prone rear delt fly"
+ },
+ "0351": {
+  "was": "dumbbell lying triceps extension",
+  "now": "dumbbell skullcrusher"
+ },
+ "0354": {
+  "was": "dumbbell one arm kickback",
+  "now": "dumbbell single arm triceps kickback"
+ },
+ "0355": {
+  "was": "dumbbell one arm lateral raise",
+  "now": "dumbbell single arm lateral raise"
+ },
+ "0358": {
+  "was": "dumbbell one arm reverse wrist curl",
+  "now": "dumbbell single arm wrist extension"
+ },
+ "0359": {
+  "was": "dumbbell one arm reverse fly (with support)",
+  "now": "dumbbell single arm rear delt fly supported"
+ },
+ "0360": {
+  "was": "dumbbell one arm shoulder press v. 2",
+  "now": "dumbbell single arm shoulder press"
+ },
+ "0363": {
+  "was": "dumbbell one arm upright row",
+  "now": "dumbbell single arm upright row"
+ },
+ "0364": {
+  "was": "dumbbell one arm wrist curl",
+  "now": "dumbbell single arm wrist curl"
+ },
+ "0366": {
+  "was": "dumbbell over bench one arm neutral wrist curl",
+  "now": "dumbbell over bench single arm neutral wrist curl"
+ },
+ "0370": {
+  "was": "dumbbell peacher hammer curl",
+  "now": "dumbbell preacher hammer curl"
+ },
+ "0372": {
+  "was": "dumbbell preacher curl",
+  "now": "dumbbell preacher biceps curl"
+ },
+ "0377": {
+  "was": "dumbbell rear delt row_shoulder",
+  "now": "dumbbell rear delt row"
+ },
+ "0379": {
+  "was": "dumbbell rear lateral raise (support head)",
+  "now": "dumbbell rear delt fly head supported"
+ },
+ "0381": {
+  "was": "dumbbell rear lunge",
+  "now": "dumbbell reverse lunge"
+ },
+ "0382": {
+  "was": "dumbbell revers grip biceps curl",
+  "now": "dumbbell pronated grip biceps curl"
+ },
+ "0384": {
+  "was": "dumbbell reverse preacher curl",
+  "now": "dumbbell pronated grip preacher biceps curl"
+ },
+ "0385": {
+  "was": "dumbbell reverse wrist curl",
+  "now": "dumbbell wrist extension"
+ },
+ "0399": {
+  "was": "dumbbell seated one arm rotate",
+  "now": "dumbbell seated single arm rotation"
+ },
+ "0400": {
+  "was": "dumbbell seated one leg calf raise",
+  "now": "dumbbell seated single leg calf raise"
+ },
+ "0403": {
+  "was": "dumbbell seated revers grip concentration curl",
+  "now": "dumbbell seated pronated grip concentration curl"
+ },
+ "0404": {
+  "was": "dumbbell seated shoulder press (parallel grip)",
+  "now": "dumbbell seated neutral grip shoulder press"
+ },
+ "0408": {
+  "was": "dumbbell side lying one hand raise",
+  "now": "dumbbell side lying single arm lateral raise"
+ },
+ "0417": {
+  "was": "dumbbell standing calf raise",
+  "now": "dumbbell calf raise"
+ },
+ "0422": {
+  "was": "dumbbell standing one arm curl (over incline bench)",
+  "now": "dumbbell standing single arm biceps curl over incline bench"
+ },
+ "0423": {
+  "was": "dumbbell standing one arm extension",
+  "now": "dumbbell single arm triceps extension"
+ },
+ "0424": {
+  "was": "dumbbell standing one arm palm in press",
+  "now": "dumbbell single arm neutral grip shoulder press"
+ },
+ "0425": {
+  "was": "dumbbell standing one arm reverse curl",
+  "now": "dumbbell single arm pronated grip biceps curl"
+ },
+ "0426": {
+  "was": "dumbbell standing overhead press",
+  "now": "dumbbell shoulder press"
+ },
+ "0427": {
+  "was": "dumbbell standing palms in press",
+  "now": "dumbbell neutral grip shoulder press"
+ },
+ "0430": {
+  "was": "dumbbell standing triceps extension",
+  "now": "dumbbell triceps extension"
+ },
+ "0449": {
+  "was": "ez barbell incline triceps extension",
+  "now": "ez-barbell incline triceps extension"
+ },
+ "0453": {
+  "was": "ez barbell seated triceps extension",
+  "now": "ez-barbell seated triceps extension"
+ },
+ "0455": {
+  "was": "finger curls",
+  "now": "finger curl"
+ },
+ "0458": {
+  "was": "floor fly (with barbell)",
+  "now": "barbell floor fly"
+ },
+ "0463": {
+  "was": "front plank",
+  "now": "plank"
+ },
+ "0498": {
+  "was": "inverted row with straps",
+  "now": "inverted row straps"
+ },
+ "0521": {
+  "was": "kettlebell alternating renegade row",
+  "now": "kettlebell alternate renegade row"
+ },
+ "0540": {
+  "was": "kettlebell one arm push press",
+  "now": "kettlebell single arm push press"
+ },
+ "0541": {
+  "was": "kettlebell one arm row",
+  "now": "kettlebell single arm row"
+ },
+ "0569": {
+  "was": "leg curl (on stability ball)",
+  "now": "hamstring curl exercise ball"
+ },
+ "0572": {
+  "was": "lever assisted chin-up",
+  "now": "assisted chin-up"
+ },
+ "0573": {
+  "was": "lever back extension",
+  "now": "machine back extension"
+ },
+ "0574": {
+  "was": "lever bent over row",
+  "now": "machine bent over row"
+ },
+ "0575": {
+  "was": "lever bicep curl",
+  "now": "machine biceps curl"
+ },
+ "0576": {
+  "was": "lever chest press",
+  "now": "machine chest press"
+ },
+ "0578": {
+  "was": "lever deadlift",
+  "now": "machine deadlift"
+ },
+ "0579": {
+  "was": "lever front pulldown",
+  "now": "machine pulldown"
+ },
+ "0581": {
+  "was": "lever high row",
+  "now": "machine high row"
+ },
+ "0582": {
+  "was": "lever kneeling leg curl",
+  "now": "machine kneeling hamstring curl"
+ },
+ "0583": {
+  "was": "lever kneeling twist",
+  "now": "machine kneeling twist"
+ },
+ "0584": {
+  "was": "lever lateral raise",
+  "now": "machine lateral raise"
+ },
+ "0585": {
+  "was": "lever leg extension",
+  "now": "machine leg extension"
+ },
+ "0586": {
+  "was": "lever lying leg curl",
+  "now": "machine lying hamstring curl"
+ },
+ "0587": {
+  "was": "lever military press",
+  "now": "machine shoulder press"
+ },
+ "0588": {
+  "was": "lever narrow grip seated row",
+  "now": "machine seated close grip row"
+ },
+ "0590": {
+  "was": "lever one arm shoulder press",
+  "now": "machine single arm shoulder press"
+ },
+ "0591": {
+  "was": "lever overhand triceps dip",
+  "now": "machine pronated grip dip"
+ },
+ "0592": {
+  "was": "lever preacher curl",
+  "now": "machine preacher biceps curl"
+ },
+ "0593": {
+  "was": "lever reverse hyperextension",
+  "now": "machine reverse hyperextension"
+ },
+ "0594": {
+  "was": "lever seated calf raise",
+  "now": "machine seated calf raise"
+ },
+ "0597": {
+  "was": "lever seated hip abduction",
+  "now": "machine seated hip abduction"
+ },
+ "0598": {
+  "was": "lever seated hip adduction",
+  "now": "machine seated hip adduction"
+ },
+ "0599": {
+  "was": "lever seated leg curl",
+  "now": "machine seated hamstring curl"
+ },
+ "0600": {
+  "was": "lever seated leg raise crunch",
+  "now": "machine seated leg raise crunch"
+ },
+ "0602": {
+  "was": "lever seated reverse fly",
+  "now": "machine seated rear delt fly"
+ },
+ "0604": {
+  "was": "lever shrug",
+  "now": "machine shrug"
+ },
+ "0606": {
+  "was": "lever t bar row",
+  "now": "machine t-bar row"
+ },
+ "0607": {
+  "was": "lever triceps extension",
+  "now": "machine triceps extension"
+ },
+ "0608": {
+  "was": "lever twist",
+  "now": "machine twist"
+ },
+ "0631": {
+  "was": "muscle up",
+  "now": "muscle-up"
+ },
+ "0636": {
+  "was": "olympic barbell hammer curl",
+  "now": "barbell hammer curl"
+ },
+ "0637": {
+  "was": "olympic barbell triceps extension",
+  "now": "barbell seated behind the neck triceps extension"
+ },
+ "0651": {
+  "was": "pull up (neutral grip)",
+  "now": "neutral grip pull-up"
+ },
+ "0660": {
+  "was": "push-up close-grip off dumbbell",
+  "now": "dumbbell close grip push-up"
+ },
+ "0677": {
+  "was": "ring dips",
+  "now": "ring dip"
+ },
+ "0680": {
+  "was": "rope climb",
+  "now": "rope attachment climb"
+ },
+ "0697": {
+  "was": "self assisted inverse leg curl",
+  "now": "self assisted inverse hamstring curl"
+ },
+ "0727": {
+  "was": "single leg calf raise (on a dumbbell)",
+  "now": "single leg calf raise on a dumbbell"
+ },
+ "0734": {
+  "was": "sit (wall)",
+  "now": "sit wall"
+ },
+ "0735": {
+  "was": "sit-up v. 2",
+  "now": "sit-up"
+ },
+ "0739": {
+  "was": "sled 45° leg press",
+  "now": "sled 45 degree leg press"
+ },
+ "0740": {
+  "was": "sled 45° leg wide press",
+  "now": "sled 45 degree wide stance leg press"
+ },
+ "0746": {
+  "was": "smith back shrug",
+  "now": "smith machine back shrug"
+ },
+ "0747": {
+  "was": "smith behind neck press",
+  "now": "smith machine behind the neck press"
+ },
+ "0748": {
+  "was": "smith bench press",
+  "now": "smith machine bench press"
+ },
+ "0749": {
+  "was": "smith bent knee good morning",
+  "now": "smith machine bent knee goodmorning"
+ },
+ "0751": {
+  "was": "smith close-grip bench press",
+  "now": "smith machine close grip bench press"
+ },
+ "0752": {
+  "was": "smith deadlift",
+  "now": "smith machine deadlift"
+ },
+ "0753": {
+  "was": "smith decline bench press",
+  "now": "smith machine decline bench press"
+ },
+ "0755": {
+  "was": "smith hack squat",
+  "now": "smith machine hack squat"
+ },
+ "0756": {
+  "was": "smith hip raise",
+  "now": "smith machine hip raise"
+ },
+ "0757": {
+  "was": "smith incline bench press",
+  "now": "smith machine incline bench press"
+ },
+ "0759": {
+  "was": "smith incline shoulder raises",
+  "now": "smith machine incline chest shrug"
+ },
+ "0760": {
+  "was": "smith leg press",
+  "now": "smith machine leg press"
+ },
+ "0761": {
+  "was": "smith narrow row",
+  "now": "smith machine close grip row"
+ },
+ "0762": {
+  "was": "smith rear delt row",
+  "now": "smith machine rear delt row"
+ },
+ "0763": {
+  "was": "smith reverse calf raises",
+  "now": "smith machine tibialis raise"
+ },
+ "0765": {
+  "was": "smith seated shoulder press",
+  "now": "smith machine seated shoulder press"
+ },
+ "0766": {
+  "was": "smith shoulder press",
+  "now": "smith machine shoulder press"
+ },
+ "0767": {
+  "was": "smith shrug",
+  "now": "smith machine shrug"
+ },
+ "0768": {
+  "was": "smith single leg split squat",
+  "now": "smith machine split squat"
+ },
+ "0769": {
+  "was": "smith sprint lunge",
+  "now": "smith machine sprint lunge"
+ },
+ "0770": {
+  "was": "smith squat",
+  "now": "smith machine squat"
+ },
+ "0771": {
+  "was": "smith standing back wrist curl",
+  "now": "smith machine back wrist curl"
+ },
+ "0773": {
+  "was": "smith standing leg calf raise",
+  "now": "smith machine calf raise"
+ },
+ "0775": {
+  "was": "smith upright row",
+  "now": "smith machine upright row"
+ },
+ "0788": {
+  "was": "standing behind neck press",
+  "now": "behind the neck press"
+ },
+ "0830": {
+  "was": "weighted bench dip",
+  "now": "bench dip"
+ },
+ "0832": {
+  "was": "weighted crunch",
+  "now": "crunch"
+ },
+ "0857": {
+  "was": "wheel rollerout",
+  "now": "wheel ab rollout"
+ },
+ "0859": {
+  "was": "wrist rollerer",
+  "now": "wrist roll"
+ },
+ "0860": {
+  "was": "cable kickback",
+  "now": "cable triceps kickback"
+ },
+ "0864": {
+  "was": "dumbbell upright shoulder external rotation",
+  "now": "dumbbell upright external shoulder rotation"
+ },
+ "0868": {
+  "was": "cable curl",
+  "now": "cable biceps curl"
+ },
+ "0884": {
+  "was": "smith lateral step up",
+  "now": "smith machine lateral step-up"
+ },
+ "0886": {
+  "was": "smith one leg deadlift",
+  "now": "smith machine single leg deadlift"
+ },
+ "10043": {
+  "was": "dumbbell single arm z press",
+  "now": "dumbbell single arm z-press"
+ },
+ "10047": {
+  "was": "barbell split stance rdl",
+  "now": "barbell split stance romanian deadlift"
+ },
+ "10048": {
+  "was": "cable step up",
+  "now": "cable step-up"
+ },
+ "10097": {
+  "was": "weighted plate side up squat",
+  "now": "weight plate side up squat"
+ },
+ "10110": {
+  "was": "barbell fat bar reverse curl",
+  "now": "barbell fat bar pronated grip biceps curl"
+ },
+ "10114": {
+  "was": "weighted plate lu raise",
+  "now": "weight plate lu raise"
+ },
+ "10115": {
+  "was": "barbell decline close grip press",
+  "now": "barbell decline close grip bench press"
+ },
+ "10116": {
+  "was": "smith incline close grip bench press",
+  "now": "smith machine incline close grip bench press"
+ },
+ "10119": {
+  "was": "cable lateral step up",
+  "now": "cable lateral step-up"
+ },
+ "10198": {
+  "was": "sled alternating single leg negative press",
+  "now": "sled alternate single leg negative leg press"
+ },
+ "1027": {
+  "was": "assisted single leg press",
+  "now": "assisted single leg leg press"
+ },
+ "1028": {
+  "was": "assisted standing triceps dip",
+  "now": "assisted standing dip"
+ },
+ "1029": {
+  "was": "lever parallel chest press",
+  "now": "machine neutral grip chest press"
+ },
+ "1030": {
+  "was": "lever pec deck fly",
+  "now": "machine fly"
+ },
+ "1031": {
+  "was": "lever standing hip extension",
+  "now": "machine hip extension"
+ },
+ "10328": {
+  "was": "lever belt bulgarian split squat",
+  "now": "machine belt bulgarian split squat"
+ },
+ "1034": {
+  "was": "lever side hip abduction",
+  "now": "machine side hip abduction"
+ },
+ "1035": {
+  "was": "lever side hip adduction",
+  "now": "machine side hip adduction"
+ },
+ "10367": {
+  "was": "kettlebell sitting tibialis press",
+  "now": "kettlebell seated tibialis raise"
+ },
+ "1037": {
+  "was": "lever standing rear kick",
+  "now": "machine glute kickback"
+ },
+ "1039": {
+  "was": "lever full squat",
+  "now": "machine squat"
+ },
+ "1040": {
+  "was": "lever pistol squat",
+  "now": "machine pistol squat"
+ },
+ "1041": {
+  "was": "lever lying chest press (plate loaded)",
+  "now": "plate loaded machine lying chest press"
+ },
+ "10437": {
+  "was": "cable single arm low row (with rope)",
+  "now": "cable single arm low row rope attachment"
+ },
+ "1047": {
+  "was": "cable close grip front lat pulldown",
+  "now": "cable close grip pulldown"
+ },
+ "10503": {
+  "was": "cable reverse narrow grip lat pulldown",
+  "now": "cable supinated grip close grip pulldown"
+ },
+ "1061": {
+  "was": "barbell one leg hip thrust",
+  "now": "barbell single leg hip thrust"
+ },
+ "10662": {
+  "was": "ring rocky pull up pulldown",
+  "now": "ring rocky pull-up pulldown"
+ },
+ "10670": {
+  "was": "lever stack seated incline single arm chest press",
+  "now": "machine incline single arm chest press"
+ },
+ "10672": {
+  "was": "lever stack seated single arm chest press",
+  "now": "machine seated single arm chest press"
+ },
+ "10763": {
+  "was": "lever seated single leg curl (plate loaded)",
+  "now": "plate loaded machine seated single leg hamstring curl"
+ },
+ "10860": {
+  "was": "cable side leg kick from back",
+  "now": "cable side leg raise"
+ },
+ "10863": {
+  "was": "smith seated single arm neutral grip shoulders press",
+  "now": "smith machine seated single arm neutral grip shoulder press"
+ },
+ "10866": {
+  "was": "lever bent over single arm lats focused row",
+  "now": "machine bent over single arm lats focused row"
+ },
+ "11053": {
+  "was": "smith staggered stance hip thrust",
+  "now": "smith machine b-stance hip thrust"
+ },
+ "11054": {
+  "was": "lever staggered stance hip thrust (plate loaded)",
+  "now": "plate loaded machine b-stance hip thrust"
+ },
+ "11055": {
+  "was": "lever belt sumo deadlift (v bar)",
+  "now": "machine belt sumo deadlift v-bar"
+ },
+ "11056": {
+  "was": "lever seated scapular retraction (plate loaded)",
+  "now": "plate loaded machine seated scapular retraction"
+ },
+ "11251": {
+  "was": "cable kneeling woodchop v. 3",
+  "now": "cable kneeling woodchop"
+ },
+ "11252": {
+  "was": "cable overhead squat v. 3",
+  "now": "cable overhead squat"
+ },
+ "11253": {
+  "was": "cable kneeling pulldown v. 3",
+  "now": "cable kneeling pulldown"
+ },
+ "11257": {
+  "was": "cable seated high row v. 3",
+  "now": "cable seated high row"
+ },
+ "11276": {
+  "was": "cable prone single leg curl v. 3",
+  "now": "cable prone single leg hamstring curl"
+ },
+ "11279": {
+  "was": "cable standing single arm overhead triceps extension v. 3",
+  "now": "cable single arm overhead triceps extension"
+ },
+ "11309": {
+  "was": "lever single arm reverse grip lateral pulldown (plate loaded)",
+  "now": "plate loaded machine single arm supinated grip pulldown"
+ },
+ "11317": {
+  "was": "weighted plate hyperextension v. 2",
+  "now": "weight plate hyperextension"
+ },
+ "11529": {
+  "was": "lever belt single leg romanian deadlift",
+  "now": "machine belt single leg romanian deadlift"
+ },
+ "11568": {
+  "was": "smith unilateral bulgarian split squat from deficit",
+  "now": "smith machine bulgarian split squat deficit"
+ },
+ "1162": {
+  "was": "barbell standing military press",
+  "now": "barbell shoulder press"
+ },
+ "11657": {
+  "was": "weighted plate overhead reverse lunge",
+  "now": "weight plate overhead reverse lunge"
+ },
+ "11714": {
+  "was": "bodyweight rope pull up",
+  "now": "bodyweight rope attachment pull-up"
+ },
+ "11715": {
+  "was": "bodyweight rope inverted row",
+  "now": "bodyweight rope attachment inverted row"
+ },
+ "11718": {
+  "was": "lever incline chest supported reverse delt fly (plate loaded)",
+  "now": "plate loaded machine incline chest supported rear delt fly"
+ },
+ "11762": {
+  "was": "smith bent over row (chest supported)",
+  "now": "smith machine bent over row chest supported"
+ },
+ "11764": {
+  "was": "cable standing single arm supinated grip chest press",
+  "now": "cable standing single arm neutral grip chest press"
+ },
+ "11789": {
+  "was": "barbell staggered stance stiff legged deadlift",
+  "now": "barbell b-stance stiff leg deadlift"
+ },
+ "11800": {
+  "was": "dumbbell lying single straight arm press on floor",
+  "now": "dumbbell floor single arm chest shrug"
+ },
+ "1182": {
+  "was": "push up (on knees)",
+  "now": "push-up kneeling"
+ },
+ "1183": {
+  "was": "smith kneeling rear kick",
+  "now": "smith machine kneeling glute kickback"
+ },
+ "11879": {
+  "was": "smith step up",
+  "now": "smith machine step-up"
+ },
+ "11880": {
+  "was": "lever t bar close grip row (plate loaded)",
+  "now": "plate loaded machine t-bar close grip row"
+ },
+ "1195": {
+  "was": "lever incline hammer chest press",
+  "now": "machine incline neutral grip chest press"
+ },
+ "1204": {
+  "was": "cable one arm lat pulldown",
+  "now": "cable single arm pulldown"
+ },
+ "1205": {
+  "was": "cable one arm twisting seated row",
+  "now": "cable single arm twist seated row"
+ },
+ "1210": {
+  "was": "cable twisting standing high row",
+  "now": "cable twist standing high row"
+ },
+ "1211": {
+  "was": "cable twisting standing one arm chest press",
+  "now": "cable twist standing single arm chest press"
+ },
+ "1216": {
+  "was": "lever seated one leg calf raise",
+  "now": "machine seated single leg calf raise"
+ },
+ "1222": {
+  "was": "assisted close grip underhand chin up",
+  "now": "assisted close grip chin-up"
+ },
+ "1223": {
+  "was": "underhand grip inverted back row",
+  "now": "supinated grip inverted back row"
+ },
+ "1225": {
+  "was": "standing plate presses",
+  "now": "weight plate svend press"
+ },
+ "1227": {
+  "was": "cable standing one arm triceps pushdown (overhand grip)",
+  "now": "cable single arm triceps pushdown"
+ },
+ "1231": {
+  "was": "dumbbell seated one arm shoulder press",
+  "now": "dumbbell seated single arm shoulder press"
+ },
+ "1232": {
+  "was": "lever seated squat",
+  "now": "machine seated squat"
+ },
+ "1237": {
+  "was": "lever row (plate loaded)",
+  "now": "plate loaded machine row"
+ },
+ "1253": {
+  "was": "lever donkey calf raise",
+  "now": "machine donkey calf raise"
+ },
+ "1260": {
+  "was": "cable decline one arm press",
+  "now": "cable decline single arm bench press"
+ },
+ "1261": {
+  "was": "cable decline press",
+  "now": "cable decline bench press"
+ },
+ "1262": {
+  "was": "cable one arm decline chest fly",
+  "now": "cable decline single arm fly"
+ },
+ "1265": {
+  "was": "cable one arm incline press",
+  "now": "cable incline single arm bench press"
+ },
+ "1276": {
+  "was": "dumbbell decline one arm fly",
+  "now": "dumbbell decline single arm fly"
+ },
+ "1279": {
+  "was": "dumbbell incline one arm fly",
+  "now": "dumbbell incline single arm fly"
+ },
+ "1281": {
+  "was": "dumbbell incline one arm press",
+  "now": "dumbbell incline single arm bench press"
+ },
+ "1285": {
+  "was": "dumbbell one arm bench fly",
+  "now": "dumbbell single arm bench fly"
+ },
+ "1287": {
+  "was": "dumbbell one arm decline chest press",
+  "now": "dumbbell decline single arm bench press"
+ },
+ "1289": {
+  "was": "dumbbell one arm incline chest press",
+  "now": "dumbbell incline single arm bench press"
+ },
+ "1299": {
+  "was": "lever incline chest press",
+  "now": "machine incline chest press"
+ },
+ "1300": {
+  "was": "lever decline chest press",
+  "now": "machine decline chest press"
+ },
+ "1306": {
+  "was": "plyo push up",
+  "now": "plyo push-up"
+ },
+ "1308": {
+  "was": "smith wide grip bench press",
+  "now": "smith machine wide grip bench press"
+ },
+ "1309": {
+  "was": "smith wide grip decline bench press",
+  "now": "smith machine decline wide grip bench press"
+ },
+ "1311": {
+  "was": "wide hand push up",
+  "now": "wide grip push-up"
+ },
+ "1313": {
+  "was": "lever unilateral row",
+  "now": "machine single arm row"
+ },
+ "1317": {
+  "was": "barbell reverse grip incline bench row",
+  "now": "barbell incline supinated grip bench row"
+ },
+ "1325": {
+  "was": "cable wide grip rear pulldown behind neck",
+  "now": "cable wide grip rear pulldown behind the neck"
+ },
+ "1328": {
+  "was": "dumbbell lying rear delt row",
+  "now": "dumbbell prone rear delt row"
+ },
+ "1330": {
+  "was": "dumbbell reverse grip incline bench one arm row",
+  "now": "dumbbell incline supinated grip bench single arm row"
+ },
+ "1331": {
+  "was": "dumbbell reverse grip incline bench two arm row",
+  "now": "dumbbell incline supinated grip bench row"
+ },
+ "1347": {
+  "was": "lever one arm lateral wide pulldown",
+  "now": "machine single arm wide grip pulldown"
+ },
+ "1348": {
+  "was": "lever reverse grip vertical row",
+  "now": "machine supinated grip vertical row"
+ },
+ "1349": {
+  "was": "lever reverse t-bar row",
+  "now": "machine supinated grip t-bar row"
+ },
+ "1350": {
+  "was": "lever seated row",
+  "now": "machine seated row"
+ },
+ "1356": {
+  "was": "lever one arm lateral high row",
+  "now": "machine single arm lateral high row"
+ },
+ "1359": {
+  "was": "smith bent over row",
+  "now": "smith machine bent over row"
+ },
+ "1360": {
+  "was": "smith one arm row",
+  "now": "smith machine single arm row"
+ },
+ "1361": {
+  "was": "smith reverse grip bent over row",
+  "now": "smith machine bent over supinated grip row"
+ },
+ "1375": {
+  "was": "cable standing calf raise",
+  "now": "cable calf raise"
+ },
+ "1376": {
+  "was": "cable standing one leg calf raise",
+  "now": "cable single leg calf raise"
+ },
+ "1391": {
+  "was": "sled calf press on leg press",
+  "now": "sled calf raise on leg press"
+ },
+ "1392": {
+  "was": "sled one leg calf press on leg press",
+  "now": "sled single leg calf raise on leg press"
+ },
+ "1393": {
+  "was": "smith one leg floor calf raise",
+  "now": "smith machine single leg floor calf raise"
+ },
+ "1395": {
+  "was": "smith seated one leg calf raise",
+  "now": "smith machine seated single leg calf raise"
+ },
+ "1402": {
+  "was": "l sit",
+  "now": "l-sit"
+ },
+ "1413": {
+  "was": "cable reverse one arm curl",
+  "now": "cable pronated grip single arm biceps curl"
+ },
+ "1414": {
+  "was": "dumbbell one arm reverse preacher curl",
+  "now": "dumbbell single arm pronated grip preacher biceps curl"
+ },
+ "1415": {
+  "was": "dumbbell one arm seated neutral wrist curl",
+  "now": "dumbbell seated single arm neutral wrist curl"
+ },
+ "1423": {
+  "was": "reverse hyper on flat bench",
+  "now": "reverse hyperextension on flat bench"
+ },
+ "1425": {
+  "was": "sled 45 degrees one leg press",
+  "now": "sled 45 degree single leg leg press"
+ },
+ "1426": {
+  "was": "smith seated wrist curl",
+  "now": "smith machine seated wrist curl"
+ },
+ "1433": {
+  "was": "smith front squat (clean grip)",
+  "now": "smith machine clean grip front squat"
+ },
+ "1434": {
+  "was": "smith low bar squat",
+  "now": "smith machine low bar squat"
+ },
+ "1437": {
+  "was": "dumbbell finger curls",
+  "now": "dumbbell finger curl"
+ },
+ "1451": {
+  "was": "lever seated dip",
+  "now": "machine seated dip"
+ },
+ "1452": {
+  "was": "lever seated crunch",
+  "now": "machine seated crunch"
+ },
+ "1456": {
+  "was": "barbell standing close grip military press",
+  "now": "barbell close grip shoulder press"
+ },
+ "1457": {
+  "was": "barbell standing wide military press",
+  "now": "barbell wide grip shoulder press"
+ },
+ "1458": {
+  "was": "ez barbell seated curls",
+  "now": "ez-barbell seated biceps curl"
+ },
+ "1495": {
+  "was": "oblique crunch v. 2",
+  "now": "oblique crunch"
+ },
+ "1506": {
+  "was": "band ez barbell close grip curl",
+  "now": "ez-barbell banded close grip biceps curl"
+ },
+ "1509": {
+  "was": "barbell bench squat (with chains)",
+  "now": "barbell box squat chains"
+ },
+ "1516": {
+  "was": "barbell clean from blocks",
+  "now": "barbell block clean"
+ },
+ "1519": {
+  "was": "smith good morning off pins",
+  "now": "smith machine goodmorning off pins"
+ },
+ "1528": {
+  "was": "barbell power clean from blocks",
+  "now": "barbell block power clean"
+ },
+ "1531": {
+  "was": "barbell power snatch from blocks",
+  "now": "barbell block power snatch"
+ },
+ "1532": {
+  "was": "barbell romanian deadlift from deficit",
+  "now": "barbell romanian deadlift deficit"
+ },
+ "1535": {
+  "was": "barbell snatch deadlift",
+  "now": "barbell snatch grip deadlift"
+ },
+ "1536": {
+  "was": "barbell snatch from blocks",
+  "now": "barbell block snatch"
+ },
+ "1542": {
+  "was": "barbell stiff leg deadlift on bench",
+  "now": "barbell stiff leg deadlift deficit"
+ },
+ "1547": {
+  "was": "cable standing leg curl",
+  "now": "cable standing hamstring curl"
+ },
+ "1556": {
+  "was": "dumbbell stiff leg deadlift on bench",
+  "now": "dumbbell stiff leg deadlift deficit"
+ },
+ "1566": {
+  "was": "kettlebell one arm overhead squat (thighs)",
+  "now": "kettlebell single arm overhead squat thighs"
+ },
+ "1571": {
+  "was": "lever one leg extension",
+  "now": "machine single leg leg extension"
+ },
+ "1572": {
+  "was": "lever seated one leg wide squat",
+  "now": "machine seated single leg wide stance squat"
+ },
+ "1573": {
+  "was": "lever seated one leg squat",
+  "now": "machine seated single leg squat"
+ },
+ "1574": {
+  "was": "lever seated wide squat",
+  "now": "machine seated wide stance squat"
+ },
+ "1575": {
+  "was": "sled 45° narrow stance leg press",
+  "now": "sled 45 degree narrow stance leg press"
+ },
+ "1579": {
+  "was": "sled one leg hack squat",
+  "now": "sled single leg hack squat"
+ },
+ "1586": {
+  "was": "lever seated one leg curl",
+  "now": "machine seated single leg hamstring curl"
+ },
+ "1590": {
+  "was": "lever lying single leg curl",
+  "now": "machine lying single leg hamstring curl"
+ },
+ "1595": {
+  "was": "smith front squat",
+  "now": "smith machine front squat"
+ },
+ "1596": {
+  "was": "smith squat to bench",
+  "now": "smith machine box squat"
+ },
+ "1597": {
+  "was": "smith stiff legged deadlift",
+  "now": "smith machine stiff leg deadlift"
+ },
+ "1598": {
+  "was": "smith zercher squat",
+  "now": "smith machine zercher squat"
+ },
+ "1600": {
+  "was": "standing long jump",
+  "now": "long jump"
+ },
+ "1609": {
+  "was": "cable one arm side triceps pushdown",
+  "now": "cable single arm side triceps pushdown"
+ },
+ "1615": {
+  "was": "lever hammer grip preacher curl",
+  "now": "machine preacher hammer curl"
+ },
+ "1616": {
+  "was": "lever reverse grip preacher curl",
+  "now": "machine pronated grip preacher biceps curl"
+ },
+ "1617": {
+  "was": "dumbbell decline one arm hammer press",
+  "now": "dumbbell decline single arm neutral grip bench press"
+ },
+ "1619": {
+  "was": "dumbbell incline one arm hammer press",
+  "now": "dumbbell incline single arm neutral grip bench press"
+ },
+ "1627": {
+  "was": "ez barbell close grip preacher curl",
+  "now": "ez-barbell close grip preacher biceps curl"
+ },
+ "1630": {
+  "was": "cable close grip curl",
+  "now": "cable close grip biceps curl"
+ },
+ "1633": {
+  "was": "cable one arm preacher curl",
+  "now": "cable single arm preacher biceps curl"
+ },
+ "1635": {
+  "was": "cable one arm reverse preacher curl",
+  "now": "cable single arm pronated grip preacher biceps curl"
+ },
+ "1636": {
+  "was": "cable overhead curl",
+  "now": "cable overhead biceps curl"
+ },
+ "1638": {
+  "was": "cable pulldown bicep curl",
+  "now": "cable pulldown biceps curl"
+ },
+ "1639": {
+  "was": "cable rope hammer preacher curl",
+  "now": "cable preacher hammer curl rope attachment"
+ },
+ "1640": {
+  "was": "cable rope one arm hammer preacher curl",
+  "now": "cable single arm preacher hammer curl rope attachment"
+ },
+ "1645": {
+  "was": "cable two arm curl on incline bench",
+  "now": "cable biceps curl incline"
+ },
+ "1661": {
+  "was": "dumbbell lying supine biceps curl",
+  "now": "dumbbell lying biceps curl"
+ },
+ "1662": {
+  "was": "dumbbell lying wide curl",
+  "now": "dumbbell lying wide grip biceps curl"
+ },
+ "1663": {
+  "was": "dumbbell one arm hammer preacher curl",
+  "now": "dumbbell single arm preacher hammer curl"
+ },
+ "1664": {
+  "was": "dumbbell high curl",
+  "now": "dumbbell high biceps curl"
+ },
+ "1667": {
+  "was": "dumbbell one arm reverse spider curl",
+  "now": "dumbbell single arm pronated grip spider biceps curl"
+ },
+ "1670": {
+  "was": "dumbbell one arm standing curl",
+  "now": "dumbbell single arm biceps curl"
+ },
+ "1671": {
+  "was": "dumbbell one arm standing hammer curl",
+  "now": "dumbbell single arm hammer curl"
+ },
+ "1672": {
+  "was": "dumbbell one arm zottman preacher curl",
+  "now": "dumbbell single arm preacher zottman curl"
+ },
+ "1675": {
+  "was": "dumbbell reverse spider curl",
+  "now": "dumbbell pronated grip spider biceps curl"
+ },
+ "1683": {
+  "was": "smith machine bicep curl",
+  "now": "smith machine biceps curl"
+ },
+ "1696": {
+  "was": "transverse plane dumbbell lunge",
+  "now": "dumbbell transverse plane lunge"
+ },
+ "1718": {
+  "was": "barbell seated close grip behind neck triceps extension",
+  "now": "barbell seated close grip behind the neck triceps extension"
+ },
+ "1720": {
+  "was": "barbell lying back of the head tricep extension",
+  "now": "barbell behind the neck skullcrusher"
+ },
+ "1721": {
+  "was": "barbell reverse grip skullcrusher",
+  "now": "barbell supinated grip skullcrusher"
+ },
+ "1725": {
+  "was": "cable rope incline tricep extension",
+  "now": "cable incline triceps extension rope attachment"
+ },
+ "1727": {
+  "was": "cable standing reverse grip one arm overhead tricep extension",
+  "now": "cable supinated grip single arm overhead triceps extension"
+ },
+ "1735": {
+  "was": "dumbbell lying single extension",
+  "now": "dumbbell single arm skullcrusher"
+ },
+ "1738": {
+  "was": "dumbbell seated reverse grip one arm overhead tricep extension",
+  "now": "dumbbell seated supinated grip single arm overhead triceps extension"
+ },
+ "1748": {
+  "was": "ez bar lying close grip triceps extension behind head",
+  "now": "ez-barbell close grip behind the neck skullcrusher"
+ },
+ "1749": {
+  "was": "ez bar standing french press",
+  "now": "ez-barbell french press"
+ },
+ "1751": {
+  "was": "barbell pin presses",
+  "now": "barbell pin shoulder press"
+ },
+ "1752": {
+  "was": "smith machine incline tricep extension",
+  "now": "smith machine incline triceps extension"
+ },
+ "1759": {
+  "was": "single leg squat (pistol) male",
+  "now": "single leg squat pistol"
+ },
+ "1856": {
+  "was": "lever lying leg raise (bent knee)",
+  "now": "machine lying knee raise"
+ },
+ "1857": {
+  "was": "lever total abdominal crunch",
+  "now": "machine total abdominal crunch"
+ },
+ "1858": {
+  "was": "lever decline sit up",
+  "now": "machine decline sit-up"
+ },
+ "1862": {
+  "was": "lever cable shoulder press",
+  "now": "machine cable shoulder press"
+ },
+ "1863": {
+  "was": "lever cable rear pulldown",
+  "now": "machine behind the neck pulldown"
+ },
+ "1870": {
+  "was": "lever lateral pulldown (plate loaded)",
+  "now": "plate loaded machine pulldown"
+ },
+ "1871": {
+  "was": "lever triceps dip (plate loaded)",
+  "now": "plate loaded machine dip"
+ },
+ "1872": {
+  "was": "lever preacher curl (plate loaded)",
+  "now": "plate loaded machine preacher biceps curl"
+ },
+ "1873": {
+  "was": "lever leg extension (plate loaded)",
+  "now": "plate loaded machine leg extension"
+ },
+ "1875": {
+  "was": "lever squat (plate loaded)",
+  "now": "plate loaded machine squat"
+ },
+ "1876": {
+  "was": "lever lateral raise (plate loaded)",
+  "now": "plate loaded machine lateral raise"
+ },
+ "2146": {
+  "was": "lever hip thrust",
+  "now": "machine hip thrust"
+ },
+ "2147": {
+  "was": "lever hip thrust with resistance band",
+  "now": "machine hip thrust resistance band"
+ },
+ "2148": {
+  "was": "lever single leg hip thrust",
+  "now": "machine single leg hip thrust"
+ },
+ "2186": {
+  "was": "ez barbell decline triceps extension",
+  "now": "ez-barbell decline triceps extension"
+ },
+ "2267": {
+  "was": "lever seated leg press",
+  "now": "machine seated leg press"
+ },
+ "2276": {
+  "was": "lever lying crunch",
+  "now": "machine lying crunch"
+ },
+ "2282": {
+  "was": "lever neck extension (plate loaded)",
+  "now": "plate loaded machine neck extension"
+ },
+ "2283": {
+  "was": "lever neck left side flexion (plate loaded)",
+  "now": "plate loaded machine neck side flexion"
+ },
+ "2285": {
+  "was": "lever pullover",
+  "now": "machine pullover"
+ },
+ "2287": {
+  "was": "lever alternate leg press",
+  "now": "machine alternate leg press"
+ },
+ "2288": {
+  "was": "lever gripper hands",
+  "now": "machine gripper hands"
+ },
+ "2289": {
+  "was": "lever calf press",
+  "now": "machine calf raise"
+ },
+ "2291": {
+  "was": "cable wide grip lat pulldown",
+  "now": "cable wide grip pulldown"
+ },
+ "2293": {
+  "was": "dumbbell standing zottman preacher curl",
+  "now": "dumbbell preacher zottman curl"
+ },
+ "2296": {
+  "was": "stability ball rollout",
+  "now": "exercise ball ab rollout"
+ },
+ "2315": {
+  "was": "lever rotary calf",
+  "now": "machine rotary calf raise"
+ },
+ "2325": {
+  "was": "dumbbell pronated to neutral grip row",
+  "now": "dumbbell row"
+ },
+ "2327": {
+  "was": "dumbbell reverse grip row (female)",
+  "now": "dumbbell supinated grip row"
+ },
+ "2334": {
+  "was": "sled lying calf press",
+  "now": "sled lying calf raise"
+ },
+ "2364": {
+  "was": "assisted wide-grip chest dip (kneeling)",
+  "now": "assisted kneeling wide grip dip"
+ },
+ "2367": {
+  "was": "dumbbell rear lunge from step",
+  "now": "dumbbell reverse lunge from step"
+ },
+ "2400": {
+  "was": "inverse leg curl (on pull-up cable machine)",
+  "now": "inverse hamstring curl on pull-up cable machine"
+ },
+ "2401": {
+  "was": "dumbbell biceps curl (with arm blaster)",
+  "now": "dumbbell biceps curl arm blaster"
+ },
+ "2402": {
+  "was": "dumbbell hammer curls (with arm blaster)",
+  "now": "dumbbell hammer curl arm blaster"
+ },
+ "2405": {
+  "was": "cable triceps pushdown (v-bar) (with arm blaster)",
+  "now": "cable triceps pushdown arm blaster v-bar"
+ },
+ "2406": {
+  "was": "cable reverse grip triceps pushdown (sz-bar) (with arm blaster)",
+  "now": "cable supinated grip triceps pushdown ez-bar arm blaster"
+ },
+ "2407": {
+  "was": "barbell biceps curl (with arm blaster)",
+  "now": "barbell biceps curl arm blaster"
+ },
+ "2411": {
+  "was": "cable seated neck extension (with head harness)",
+  "now": "cable seated neck extension head harness"
+ },
+ "2412": {
+  "was": "cable seated neck flexion (with head harness)",
+  "now": "cable seated neck flexion head harness"
+ },
+ "2414": {
+  "was": "barbell standing concentration curl",
+  "now": "barbell concentration curl"
+ },
+ "2462": {
+  "was": "chest dip on straight bar",
+  "now": "dip straight bar"
+ },
+ "2468": {
+  "was": "dumbbell lateral step up",
+  "now": "dumbbell lateral step-up"
+ },
+ "2509": {
+  "was": "barbell reverse grip incline row",
+  "now": "barbell incline supinated grip row"
+ },
+ "2511": {
+  "was": "dumbbell reverse grip incline row",
+  "now": "dumbbell incline supinated grip row"
+ },
+ "2611": {
+  "was": "lever horizontal one leg press",
+  "now": "machine horizontal single leg leg press"
+ },
+ "2659": {
+  "was": "lever incline chest press (plate loaded)",
+  "now": "plate loaded machine incline chest press"
+ },
+ "2662": {
+  "was": "lever high row (plate loaded) v. 2",
+  "now": "plate loaded machine high row"
+ },
+ "2665": {
+  "was": "lever lateral wide pulldown",
+  "now": "machine wide grip pulldown"
+ },
+ "2666": {
+  "was": "lever seated calf raise (plate loaded) v. 2",
+  "now": "plate loaded machine seated calf raise"
+ },
+ "2689": {
+  "was": "cable one arm front raise",
+  "now": "cable single arm front raise"
+ },
+ "2736": {
+  "was": "lever reverse grip lateral pulldown",
+  "now": "machine supinated grip pulldown"
+ },
+ "2745": {
+  "was": "smith reverse hyperextension",
+  "now": "smith machine reverse hyperextension"
+ },
+ "2746": {
+  "was": "lever abduction squat",
+  "now": "machine abduction squat"
+ },
+ "2747": {
+  "was": "lever adduction thrust",
+  "now": "machine adduction thrust"
+ },
+ "2748": {
+  "was": "lever kneeling reverse hyperextension",
+  "now": "machine kneeling reverse hyperextension"
+ },
+ "2751": {
+  "was": "kettlebell dumbbell sumo squat off stepbox",
+  "now": "elevated kettlebell dumbbell sumo squat"
+ },
+ "2753": {
+  "was": "kettlebell resistance band full squat from deficit",
+  "now": "kettlebell resistance band squat deficit"
+ },
+ "2805": {
+  "was": "dumbbell single leg deadlift with stepbox support",
+  "now": "dumbbell single leg deadlift box supported"
+ },
+ "2830": {
+  "was": "power sled rear lunge",
+  "now": "power sled reverse lunge"
+ },
+ "2836": {
+  "was": "cable stiff leg deadlift from stepbox",
+  "now": "cable stiff leg deadlift deficit"
+ },
+ "2837": {
+  "was": "cable rear lunge from stepbox",
+  "now": "cable reverse lunge from stepbox"
+ },
+ "2850": {
+  "was": "leg raise (bent knee)",
+  "now": "knee raise"
+ },
+ "2919": {
+  "was": "smith hex press",
+  "now": "smith machine squeeze chest press"
+ },
+ "2921": {
+  "was": "pike push up",
+  "now": "pike push-up"
+ },
+ "2925": {
+  "was": "dumbbell single leg step up",
+  "now": "dumbbell single leg step-up"
+ },
+ "2950": {
+  "was": "lever belt squat",
+  "now": "machine belt squat"
+ },
+ "2951": {
+  "was": "lever horizontal leg press",
+  "now": "machine horizontal leg press"
+ },
+ "2962": {
+  "was": "lever seated hammer grip shoulder press",
+  "now": "machine seated neutral grip shoulder press"
+ },
+ "2974": {
+  "was": "lever one arm chest press (plate loaded)",
+  "now": "plate loaded machine single arm chest press"
+ },
+ "3010": {
+  "was": "ez bar lying bent arms pullover",
+  "now": "ez-barbell bent arms pullover"
+ },
+ "3048": {
+  "was": "cable hip abduction v. 2",
+  "now": "cable hip abduction"
+ },
+ "3084": {
+  "was": "dumbbell single arm preacher curl",
+  "now": "dumbbell single arm preacher biceps curl"
+ },
+ "3102": {
+  "was": "lever narrow grip seated row (plate loaded)",
+  "now": "plate loaded machine close grip seated row"
+ },
+ "3110": {
+  "was": "smith hip thrust",
+  "now": "smith machine hip thrust"
+ },
+ "3142": {
+  "was": "smith sumo squat",
+  "now": "smith machine sumo squat"
+ },
+ "3184": {
+  "was": "barbell squat (with hanging band technique)",
+  "now": "barbell squat hang-bands"
+ },
+ "3186": {
+  "was": "barbell military press (with hanging band technique)",
+  "now": "barbell shoulder press hang-bands"
+ },
+ "3188": {
+  "was": "dumbbell straight arm pullover (with hanging band technique)",
+  "now": "dumbbell pullover hang-bands"
+ },
+ "3233": {
+  "was": "cable seated supine grip row",
+  "now": "cable seated supinated grip row"
+ },
+ "3235": {
+  "was": "cable assisted inverse leg curl",
+  "now": "cable assisted inverse hamstring curl"
+ },
+ "3293": {
+  "was": "archer pull up",
+  "now": "archer pull-up"
+ },
+ "3294": {
+  "was": "archer push up",
+  "now": "archer push-up"
+ },
+ "3319": {
+  "was": "dumbbell lying on floor hammer press",
+  "now": "dumbbell neutral grip floor chest press"
+ },
+ "3320": {
+  "was": "dumbbell hammer grip incline bench two arm row",
+  "now": "dumbbell incline neutral grip bench row"
+ },
+ "3329": {
+  "was": "roman chair sit up",
+  "now": "roman chair sit-up"
+ },
+ "3333": {
+  "was": "dumbbell one arm wide grip bench press",
+  "now": "dumbbell single arm wide grip bench press"
+ },
+ "3334": {
+  "was": "dumbbell one arm floor fly",
+  "now": "dumbbell single arm floor fly"
+ },
+ "3339": {
+  "was": "dumbbell one arm lunge",
+  "now": "dumbbell single arm lunge"
+ },
+ "3342": {
+  "was": "cable y raise",
+  "now": "cable y-raise"
+ },
+ "3362": {
+  "was": "cable lying close press",
+  "now": "cable close grip bench press"
+ },
+ "3363": {
+  "was": "cable standing close press",
+  "now": "cable standing close grip chest press"
+ },
+ "3364": {
+  "was": "cable seating close press",
+  "now": "cable seated close grip chest press"
+ },
+ "3395": {
+  "was": "sliding leg curl on floor with towel",
+  "now": "sliding hamstring curl on floor towel"
+ },
+ "3415": {
+  "was": "assisted inverse leg curl",
+  "now": "assisted inverse hamstring curl"
+ },
+ "3418": {
+  "was": "l-pull-up",
+  "now": "l-sit pull-up"
+ },
+ "3525": {
+  "was": "landmine kneeling one arm shoulder press",
+  "now": "landmine kneeling single arm shoulder press"
+ },
+ "3542": {
+  "was": "dumbbell incline t-raise",
+  "now": "dumbbell incline lateral raise"
+ },
+ "3580": {
+  "was": "kettlebell deep push up",
+  "now": "kettlebell deep push-up"
+ },
+ "3622": {
+  "was": "v up",
+  "now": "v-up"
+ },
+ "3650": {
+  "was": "jump box",
+  "now": "box jump"
+ },
+ "3652": {
+  "was": "trap bar split stance rdl",
+  "now": "trap bar split stance romanian deadlift"
+ },
+ "3654": {
+  "was": "barbell lying row on rack",
+  "now": "barbell seal row"
+ },
+ "3668": {
+  "was": "dumbbell lying on floor chest press",
+  "now": "dumbbell floor chest press"
+ },
+ "3684": {
+  "was": "dumbbell external rotation",
+  "now": "dumbbell external shoulder rotation"
+ },
+ "3685": {
+  "was": "dumbbell chest supported lateral raises",
+  "now": "dumbbell chest supported lateral raise"
+ },
+ "3687": {
+  "was": "dumbbell drag bicep curl",
+  "now": "dumbbell drag curl"
+ },
+ "3693": {
+  "was": "dumbbell bench supported external rotation",
+  "now": "dumbbell bench supported external shoulder rotation"
+ },
+ "3697": {
+  "was": "cable kneeling rear delt row (with rope) (male)",
+  "now": "cable kneeling rear delt row rope attachment"
+ },
+ "3700": {
+  "was": "tuck jump v. 2",
+  "now": "tuck jump"
+ },
+ "3719": {
+  "was": "cable standing high cross triceps extension",
+  "now": "cable high cross triceps extension"
+ },
+ "3727": {
+  "was": "barbell front bench squat",
+  "now": "barbell front box squat"
+ },
+ "3728": {
+  "was": "barbell front step up",
+  "now": "barbell front step-up"
+ },
+ "3734": {
+  "was": "kettlebell kickstand one leg deadlift",
+  "now": "kettlebell kickstand single leg deadlift"
+ },
+ "3735": {
+  "was": "kettlebell pullover 3 month position",
+  "now": "kettlebell floor pullover"
+ },
+ "3758": {
+  "was": "lever standing chest press",
+  "now": "machine standing chest press"
+ },
+ "3759": {
+  "was": "lever seated good morning",
+  "now": "machine seated goodmorning"
+ },
+ "3812": {
+  "was": "elevated push up",
+  "now": "deficit push-up"
+ },
+ "3854": {
+  "was": "front plank walkout",
+  "now": "plank walkout"
+ },
+ "3856": {
+  "was": "resistance band smith squat",
+  "now": "smith machine squat resistance band"
+ },
+ "3857": {
+  "was": "resistance band cable squat",
+  "now": "cable squat resistance band"
+ },
+ "3860": {
+  "was": "weighted plate bent over row",
+  "now": "weight plate bent over row"
+ },
+ "3868": {
+  "was": "cable fly with chest supported",
+  "now": "cable fly chest supported"
+ },
+ "3869": {
+  "was": "cable seated chest fly",
+  "now": "cable seated fly"
+ },
+ "3871": {
+  "was": "barbell front chest squat with resistance band",
+  "now": "barbell front squat resistance band"
+ },
+ "3873": {
+  "was": "barbell hip thrust with resistance band",
+  "now": "barbell banded hip thrust"
+ },
+ "3874": {
+  "was": "smith kneeling hip thrust",
+  "now": "smith machine kneeling hip thrust"
+ },
+ "3882": {
+  "was": "lever seated left side crunch",
+  "now": "machine seated side crunch"
+ },
+ "3891": {
+  "was": "hanging toes to bar",
+  "now": "hanging toes-to-bar"
+ },
+ "3913": {
+  "was": "dumbbell one arm front raise",
+  "now": "dumbbell single arm front raise"
+ },
+ "3919": {
+  "was": "landmine rear lunge",
+  "now": "landmine reverse lunge"
+ },
+ "3921": {
+  "was": "landmine kneeling squeeze press",
+  "now": "landmine kneeling shoulder press"
+ },
+ "3923": {
+  "was": "landmine floor one arm chest fly",
+  "now": "landmine floor single arm fly"
+ },
+ "3943": {
+  "was": "cable seated rear delt fly with chest support",
+  "now": "cable seated rear delt fly chest supported"
+ },
+ "3980": {
+  "was": "dumbbell incline front raise with chest support",
+  "now": "dumbbell incline front raise chest supported"
+ },
+ "3983": {
+  "was": "one arm front plank",
+  "now": "single arm plank"
+ },
+ "3988": {
+  "was": "barbell incline reverse grip spider curl with chest support",
+  "now": "barbell incline pronated grip spider biceps curl"
+ },
+ "3989": {
+  "was": "ez bar incline front raise",
+  "now": "ez-barbell incline front raise"
+ },
+ "3990": {
+  "was": "ez bar seated close grip shoulder press",
+  "now": "ez-barbell seated close grip shoulder press"
+ },
+ "4015": {
+  "was": "dumbbell incline close grip press variation",
+  "now": "dumbbell incline close grip bench press"
+ },
+ "4017": {
+  "was": "dumbbell standing single spider curl",
+  "now": "dumbbell standing single arm spider biceps curl"
+ },
+ "4038": {
+  "was": "landmine one arm bent over row",
+  "now": "landmine bent over single arm row"
+ },
+ "4039": {
+  "was": "landmine one arm bent over bench row",
+  "now": "landmine bent over single arm bench row"
+ },
+ "4061": {
+  "was": "barbell banded bench squat",
+  "now": "barbell banded box squat"
+ },
+ "4062": {
+  "was": "lever lying banded t bar row",
+  "now": "machine prone banded t-bar row"
+ },
+ "4064": {
+  "was": "barbell squat with chains",
+  "now": "barbell squat chains"
+ },
+ "4071": {
+  "was": "dumbbell incline one arm front raise with chest support",
+  "now": "dumbbell incline single arm front raise chest supported"
+ },
+ "4100": {
+  "was": "sled wide hack squat",
+  "now": "sled wide stance hack squat"
+ },
+ "4103": {
+  "was": "trap bar standing shrug",
+  "now": "trap bar shrug"
+ },
+ "4105": {
+  "was": "trap bar deadlift from deficit",
+  "now": "trap bar deadlift deficit"
+ },
+ "4107": {
+  "was": "barbell sumo deadlift from blocks",
+  "now": "barbell block sumo deadlift"
+ },
+ "4111": {
+  "was": "cable seated horizontal shrug",
+  "now": "cable seated kelso shrug"
+ },
+ "4115": {
+  "was": "cable overhead tricep extension straight bar",
+  "now": "cable overhead triceps extension"
+ },
+ "4120": {
+  "was": "dumbbell seated one arm arnold press",
+  "now": "dumbbell seated single arm arnold press"
+ },
+ "4122": {
+  "was": "cable one arm reverse fly",
+  "now": "cable single arm rear delt fly"
+ },
+ "4130": {
+  "was": "ez bar california skullcrusher",
+  "now": "ez-barbell california skullcrusher"
+ },
+ "4150": {
+  "was": "dumbbell one arm low fly",
+  "now": "dumbbell single arm low fly"
+ },
+ "4152": {
+  "was": "dumbbell close grip curl",
+  "now": "dumbbell close grip biceps curl"
+ },
+ "4163": {
+  "was": "cable one arm wrist curl",
+  "now": "cable single arm wrist curl"
+ },
+ "4171": {
+  "was": "smith rack pull",
+  "now": "smith machine rack pull"
+ },
+ "4174": {
+  "was": "lever reverse shoulder press (plate loaded)",
+  "now": "plate loaded machine shoulder press"
+ },
+ "4179": {
+  "was": "smith banded full squat",
+  "now": "smith machine banded squat"
+ },
+ "4193": {
+  "was": "cable half kneeling pallof press",
+  "now": "cable kneeling pallof press"
+ },
+ "4194": {
+  "was": "cable half kneeling external rotation",
+  "now": "cable kneeling external shoulder rotation"
+ },
+ "4199": {
+  "was": "barbell deadlift against chains",
+  "now": "barbell deadlift chains"
+ },
+ "4201": {
+  "was": "barbell bench press against chains",
+  "now": "barbell bench press chains"
+ },
+ "4213": {
+  "was": "lever banded chest press",
+  "now": "machine banded chest press"
+ },
+ "4214": {
+  "was": "lever low row (plate loaded)",
+  "now": "plate loaded machine low row"
+ },
+ "4215": {
+  "was": "lever one arm low row (plate loaded)",
+  "now": "plate loaded machine single arm low row"
+ },
+ "4217": {
+  "was": "cable wide neutral grip pulldown",
+  "now": "cable wide grip neutral grip pulldown"
+ },
+ "4237": {
+  "was": "dumbbell seated close grip press",
+  "now": "dumbbell seated close grip shoulder press"
+ },
+ "4251": {
+  "was": "dumbbell straight arm twisting sit up",
+  "now": "dumbbell straight arm twist sit-up"
+ },
+ "4338": {
+  "was": "barbell spider curl",
+  "now": "barbell spider biceps curl"
+ },
+ "4340": {
+  "was": "barbell wide pullover",
+  "now": "barbell wide grip pullover"
+ },
+ "4344": {
+  "was": "barbell incline triceps extension skull crusher",
+  "now": "barbell incline skullcrusher"
+ },
+ "4345": {
+  "was": "cable incline close grip curl",
+  "now": "cable incline close grip biceps curl"
+ },
+ "4347": {
+  "was": "lever standing leg curl",
+  "now": "machine standing hamstring curl"
+ },
+ "4351": {
+  "was": "cable incline skull crusher",
+  "now": "cable incline skullcrusher"
+ },
+ "4353": {
+  "was": "cable lying triceps extension (with rope)",
+  "now": "cable skullcrusher rope attachment"
+ },
+ "4367": {
+  "was": "cable bent over reverse grip row",
+  "now": "cable bent over supinated grip row"
+ },
+ "4370": {
+  "was": "smith seated calf raise",
+  "now": "smith machine seated calf raise"
+ },
+ "4371": {
+  "was": "lever incline one arm chest press (plate loaded)",
+  "now": "plate loaded machine incline single arm chest press"
+ },
+ "4378": {
+  "was": "lever reverse grip high row (plate loaded)",
+  "now": "plate loaded machine supinated grip high row"
+ },
+ "4390": {
+  "was": "barbell front rack rear lunge",
+  "now": "barbell front rack reverse lunge"
+ },
+ "4391": {
+  "was": "cable low row with rope attachment",
+  "now": "cable low row rope attachment"
+ },
+ "4441": {
+  "was": "kettlebell front rack walking lunge",
+  "now": "kettlebell front rack walk lunge"
+ },
+ "4455": {
+  "was": "45 degrees back extension",
+  "now": "45 degree back extension"
+ },
+ "4456": {
+  "was": "glute ham raise v. 2",
+  "now": "glute ham raise"
+ },
+ "4521": {
+  "was": "kettlebell press up",
+  "now": "kettlebell push-up deficit"
+ },
+ "4535": {
+  "was": "kettlebell single arm sit up",
+  "now": "kettlebell single arm sit-up"
+ },
+ "4540": {
+  "was": "dumbbell one arm thruster",
+  "now": "dumbbell single arm thruster"
+ },
+ "4545": {
+  "was": "cable bent over single arm kickback",
+  "now": "cable bent over single arm triceps kickback"
+ },
+ "4546": {
+  "was": "smith drag curl",
+  "now": "smith machine drag curl"
+ },
+ "4562": {
+  "was": "dumbbell cossack squats",
+  "now": "dumbbell cossack squat"
+ },
+ "4567": {
+  "was": "cable bent over single arm neutral grip kickback with rope attachment",
+  "now": "cable bent over single arm triceps kickback rope attachment"
+ },
+ "4577": {
+  "was": "dumbbell half kneeling military press",
+  "now": "dumbbell kneeling shoulder press"
+ },
+ "4578": {
+  "was": "cable bent over neutral grip kickback with rope attachment",
+  "now": "cable bent over triceps kickback rope attachment"
+ },
+ "4730": {
+  "was": "dumbbell bent over single arm row v. 2",
+  "now": "dumbbell bent over single arm row"
+ },
+ "4733": {
+  "was": "dumbbell decline lying leg curl",
+  "now": "dumbbell decline hamstring curl"
+ },
+ "4734": {
+  "was": "dumbbell decline overhead sit up",
+  "now": "dumbbell decline overhead sit-up"
+ },
+ "4748": {
+  "was": "dumbbell overhead sit up",
+  "now": "dumbbell overhead sit-up"
+ },
+ "4752": {
+  "was": "dumbbell side bench squat",
+  "now": "dumbbell side box squat"
+ },
+ "4757": {
+  "was": "dumbbell staggered stance romanian deadlift",
+  "now": "dumbbell b-stance romanian deadlift"
+ },
+ "4760": {
+  "was": "elevated standing calf raise",
+  "now": "elevated calf raise"
+ },
+ "4761": {
+  "was": "elevated standing single leg calf raise",
+  "now": "elevated single leg calf raise"
+ },
+ "4770": {
+  "was": "inverted wide row",
+  "now": "inverted wide grip row"
+ },
+ "4810": {
+  "was": "standing side bend v. 2",
+  "now": "side bend"
+ },
+ "4833": {
+  "was": "dumbbell standing single arm arnold press",
+  "now": "dumbbell single arm arnold press"
+ },
+ "4847": {
+  "was": "weighted plate standing high front raise",
+  "now": "weight plate high front raise"
+ },
+ "4850": {
+  "was": "barbell single leg good morning",
+  "now": "barbell single leg goodmorning"
+ },
+ "4851": {
+  "was": "barbell pin good morning",
+  "now": "barbell pin goodmorning"
+ },
+ "4862": {
+  "was": "barbell standing snatch grip shrug",
+  "now": "barbell snatch grip shrug"
+ },
+ "4864": {
+  "was": "barbell sumo deadlift from deficit",
+  "now": "barbell sumo deadlift deficit"
+ },
+ "4866": {
+  "was": "barbell z press",
+  "now": "barbell z-press"
+ },
+ "4899": {
+  "was": "lever bent over wide row (plate loaded)",
+  "now": "plate loaded machine bent over wide grip row"
+ },
+ "4922": {
+  "was": "ring chest fly",
+  "now": "ring fly"
+ },
+ "4923": {
+  "was": "ring reverse fly",
+  "now": "ring rear delt fly"
+ },
+ "4948": {
+  "was": "cable kneeling one arm lat pulldown",
+  "now": "cable kneeling single arm pulldown"
+ },
+ "4951": {
+  "was": "lever pendulum squat (plate loaded)",
+  "now": "plate loaded machine pendulum squat"
+ },
+ "4958": {
+  "was": "cable overhead single arm triceps extension (rope attachment)",
+  "now": "cable overhead single arm triceps extension rope attachment"
+ },
+ "4971": {
+  "was": "bodyweight single leg rdl",
+  "now": "bodyweight single leg romanian deadlift"
+ },
+ "5002": {
+  "was": "dumbbell one arm y elevation",
+  "now": "dumbbell single arm y-raise"
+ },
+ "5033": {
+  "was": "cable single arm triceps pushdown (rope attachment)",
+  "now": "cable single arm triceps pushdown rope attachment"
+ },
+ "5065": {
+  "was": "dumbbell shoulder internal rotation at 90 abduction",
+  "now": "dumbbell internal shoulder rotation at 90 abduction"
+ },
+ "5074": {
+  "was": "landmine press",
+  "now": "landmine shoulder press"
+ },
+ "5087": {
+  "was": "cable shoulder 90 degrees external rotation",
+  "now": "cable 90 degree external shoulder rotation"
+ },
+ "5088": {
+  "was": "cable shoulder internal rotation",
+  "now": "cable internal shoulder rotation"
+ },
+ "5089": {
+  "was": "cable shoulder 90 degrees internal rotation",
+  "now": "cable 90 degree internal shoulder rotation"
+ },
+ "5094": {
+  "was": "landmine single arm press",
+  "now": "landmine single arm shoulder press"
+ },
+ "5096": {
+  "was": "single arm overhead dumbbell squat",
+  "now": "dumbbell single arm overhead squat"
+ },
+ "5099": {
+  "was": "kettlebell unilateral farmers walk",
+  "now": "kettlebell carry single hand farmers"
+ },
+ "5178": {
+  "was": "lever single leg extension (plate loaded)",
+  "now": "plate loaded machine single leg leg extension"
+ },
+ "5223": {
+  "was": "smith wide shrug",
+  "now": "smith machine wide grip shrug"
+ },
+ "5224": {
+  "was": "barbell wide shrug",
+  "now": "barbell wide grip shrug"
+ },
+ "5225": {
+  "was": "smith back wide shrug",
+  "now": "smith machine back wide grip shrug"
+ },
+ "5226": {
+  "was": "barbell back wide shrug",
+  "now": "barbell back wide grip shrug"
+ },
+ "5243": {
+  "was": "cable lying triceps extension (low)",
+  "now": "cable lying low triceps extension"
+ },
+ "5261": {
+  "was": "dumbbell incline shoulders press",
+  "now": "dumbbell incline shoulder press"
+ },
+ "5282": {
+  "was": "landmine kneeling thruster press",
+  "now": "landmine kneeling thruster"
+ },
+ "5287": {
+  "was": "barbell full clean",
+  "now": "barbell clean"
+ },
+ "5297": {
+  "was": "cable kneeling preacher curl",
+  "now": "cable kneeling preacher biceps curl"
+ },
+ "5301": {
+  "was": "kettlebell full squat from deficit",
+  "now": "kettlebell squat deficit"
+ },
+ "5307": {
+  "was": "landmine one leg stiff leg deadlift",
+  "now": "landmine single leg stiff leg deadlift"
+ },
+ "5327": {
+  "was": "lever t bar romanian deadlift",
+  "now": "machine t-bar romanian deadlift"
+ },
+ "5369": {
+  "was": "cable kneeling one arm row",
+  "now": "cable kneeling single arm row"
+ },
+ "5370": {
+  "was": "cable standing one arm hammer curl (with rope)",
+  "now": "cable single arm hammer curl rope attachment"
+ },
+ "5448": {
+  "was": "lever pronated grip seated scapular retraction shrug (plate loaded)",
+  "now": "plate loaded machine pronated grip seated scapular retraction shrug"
+ },
+ "5450": {
+  "was": "ez bar 21s",
+  "now": "ez-barbell 21s biceps curl"
+ },
+ "5458": {
+  "was": "dumbbell standing single arm cross raise",
+  "now": "dumbbell single arm cross raise"
+ },
+ "5469": {
+  "was": "dumbbell 21s",
+  "now": "dumbbell 21s biceps curl"
+ },
+ "5476": {
+  "was": "barbell staggered stance hip thrust",
+  "now": "barbell b-stance hip thrust"
+ },
+ "5479": {
+  "was": "close grip pull up",
+  "now": "close grip pull-up"
+ },
+ "5516": {
+  "was": "lever hack squat",
+  "now": "machine hack squat"
+ },
+ "5522": {
+  "was": "ring pull up",
+  "now": "ring pull-up"
+ },
+ "5524": {
+  "was": "cable standing one arm face pull",
+  "now": "cable single arm face-pull"
+ },
+ "5528": {
+  "was": "cable standing crossover overhead tricep extension",
+  "now": "cable crossover overhead triceps extension"
+ },
+ "5577": {
+  "was": "barbell paused sumo deadlift",
+  "now": "barbell pause sumo deadlift"
+ },
+ "5579": {
+  "was": "ez bar seated wrist curl",
+  "now": "ez-barbell seated wrist curl"
+ },
+ "5583": {
+  "was": "lever ab coaster crunch",
+  "now": "machine ab coaster crunch"
+ },
+ "5609": {
+  "was": "cable standing face pull",
+  "now": "cable face-pull"
+ },
+ "5660": {
+  "was": "barbell pin chest press",
+  "now": "barbell pin bench press"
+ },
+ "5665": {
+  "was": "dumbbell bent over face pull",
+  "now": "dumbbell bent over face-pull"
+ },
+ "5667": {
+  "was": "dumbbell z press",
+  "now": "dumbbell z-press"
+ },
+ "5697": {
+  "was": "dumbbell lying row on rack",
+  "now": "dumbbell seal row"
+ },
+ "5702": {
+  "was": "barbell deadlift from deficit",
+  "now": "barbell deadlift deficit"
+ },
+ "5784": {
+  "was": "lever reverse vertical hack squat",
+  "now": "machine reverse vertical hack squat"
+ },
+ "5815": {
+  "was": "lever one arm side chest press",
+  "now": "machine single arm cross body chest press"
+ },
+ "5816": {
+  "was": "dumbbell one arm side lying bench press",
+  "now": "dumbbell side lying single arm bench press"
+ },
+ "5817": {
+  "was": "dumbbell side lying external rotation (on a bench)",
+  "now": "dumbbell side lying external shoulder rotation on a bench"
+ },
+ "5819": {
+  "was": "dumbbell empty can exercise",
+  "now": "dumbbell pronating y-raise"
+ },
+ "5820": {
+  "was": "dumbbell prone full can exercise",
+  "now": "dumbbell prone neutral grip y-raise"
+ },
+ "5821": {
+  "was": "cable kneeling shoulder 90 degrees external rotation press",
+  "now": "cable kneeling 90 degree external shoulder rotation press"
+ },
+ "5825": {
+  "was": "smith rear lunge v. 2",
+  "now": "smith machine reverse lunge"
+ },
+ "5843": {
+  "was": "lever incline fly",
+  "now": "machine incline fly"
+ },
+ "5911": {
+  "was": "safety bar good morning",
+  "now": "safety bar goodmorning"
+ },
+ "6034": {
+  "was": "barbell deadlift from blocks",
+  "now": "barbell block deadlift"
+ },
+ "6038": {
+  "was": "smith donkey kick",
+  "now": "smith machine donkey kick"
+ },
+ "6123": {
+  "was": "dumbbell unilateral scapula raise",
+  "now": "dumbbell single arm scapula raise"
+ },
+ "6215": {
+  "was": "dumbbell rollout",
+  "now": "dumbbell kneeling ab rollout"
+ },
+ "6221": {
+  "was": "dumbbell standing french press",
+  "now": "dumbbell french press"
+ },
+ "6234": {
+  "was": "ring arm curl",
+  "now": "ring biceps curl"
+ },
+ "6237": {
+  "was": "ring one arm biceps curl",
+  "now": "ring single arm biceps curl"
+ },
+ "6252": {
+  "was": "ring face pull",
+  "now": "ring face-pull"
+ },
+ "6268": {
+  "was": "ez barbell standing single arm neutral wrist curl",
+  "now": "ez-barbell single arm neutral wrist curl"
+ },
+ "6269": {
+  "was": "cable standing wrist roll",
+  "now": "cable wrist roll"
+ },
+ "6359": {
+  "was": "dumbbell standing wrist curl",
+  "now": "dumbbell wrist curl"
+ },
+ "6364": {
+  "was": "ez barbell seated wrist reverse curl",
+  "now": "ez-barbell seated wrist extension"
+ },
+ "6366": {
+  "was": "dumbbell standing back wrist curl",
+  "now": "dumbbell back wrist curl"
+ },
+ "6423": {
+  "was": "bodyweight triceps extension from plank position",
+  "now": "bodyweight triceps extension"
+ },
+ "6424": {
+  "was": "dumbbell good morning",
+  "now": "dumbbell goodmorning"
+ },
+ "6465": {
+  "was": "smith frog hip thrust",
+  "now": "smith machine frog hip thrust"
+ },
+ "6485": {
+  "was": "weighted plate standing lateral raise",
+  "now": "weight plate lateral raise"
+ },
+ "6513": {
+  "was": "lever bent over row (with chest support)",
+  "now": "machine bent over row chest supported"
+ },
+ "6514": {
+  "was": "lever bent over neutral grip row (with chest support)",
+  "now": "machine bent over neutral grip row chest supported"
+ },
+ "6515": {
+  "was": "lever bent over single arm neutral grip row (with chest support)",
+  "now": "machine bent over single arm neutral grip row chest supported"
+ },
+ "6516": {
+  "was": "lever bent over wide grip row (with chest support)",
+  "now": "machine bent over wide grip row chest supported"
+ },
+ "6517": {
+  "was": "lever bent over single arm wide grip row (with chest support)",
+  "now": "machine bent over single arm wide grip row chest supported"
+ },
+ "6542": {
+  "was": "cable kneeling high to low fly",
+  "now": "cable kneeling high-to-low fly"
+ },
+ "6550": {
+  "was": "incline push up on a smith bar",
+  "now": "smith machine incline push-up"
+ },
+ "6554": {
+  "was": "glute ham sit up",
+  "now": "glute ham sit-up"
+ },
+ "6558": {
+  "was": "dumbbell banded wall sit",
+  "now": "dumbbell banded wall-sit"
+ },
+ "6559": {
+  "was": "weighted plate tibialis anterior curl",
+  "now": "weight plate tibialis raise"
+ },
+ "6601": {
+  "was": "lever glute press",
+  "now": "machine glute press"
+ },
+ "6606": {
+  "was": "smith curtsey lunge",
+  "now": "smith machine curtsey lunge"
+ },
+ "6698": {
+  "was": "weight plate standing biceps curl",
+  "now": "weight plate biceps curl"
+ },
+ "6733": {
+  "was": "lever good morning on the hack squat machine",
+  "now": "machine goodmorning on the hack squat machine"
+ },
+ "6734": {
+  "was": "sled angled single leg press",
+  "now": "sled angled single leg leg press"
+ },
+ "6756": {
+  "was": "cable kneeling shoulder internal rotation",
+  "now": "cable kneeling internal shoulder rotation"
+ },
+ "6776": {
+  "was": "cable standing single delt row",
+  "now": "cable standing single arm rear delt row"
+ },
+ "6796": {
+  "was": "smith sumo chair squat",
+  "now": "smith machine box sumo squat"
+ },
+ "6797": {
+  "was": "barbell bench lateral step up",
+  "now": "barbell lateral step-up"
+ },
+ "6799": {
+  "was": "dumbbell lying oblique v up",
+  "now": "dumbbell lying oblique v-up"
+ },
+ "6964": {
+  "was": "dumbbell standing t spine press",
+  "now": "dumbbell behind the neck tate press"
+ },
+ "7107": {
+  "was": "lever seated single leg press v. 2",
+  "now": "machine seated single leg leg press"
+ },
+ "7155": {
+  "was": "cable seated reverse shrug",
+  "now": "cable scapular pulldown"
+ },
+ "7228": {
+  "was": "ring wide pull up",
+  "now": "ring wide grip pull-up"
+ },
+ "7231": {
+  "was": "dumbbell incline single arm y raise",
+  "now": "dumbbell incline single arm y-raise"
+ },
+ "7287": {
+  "was": "trap bar overhead press",
+  "now": "trap bar shoulder press"
+ },
+ "7326": {
+  "was": "dumbbell reverse lunge from deficit",
+  "now": "dumbbell reverse lunge deficit"
+ },
+ "7374": {
+  "was": "smith sumo deadlift",
+  "now": "smith machine sumo deadlift"
+ },
+ "7384": {
+  "was": "lever hip thrust (plate loaded)",
+  "now": "plate loaded machine hip thrust"
+ },
+ "7512": {
+  "was": "ring archer pull up",
+  "now": "ring archer pull-up"
+ },
+ "7517": {
+  "was": "ring one arm pull up",
+  "now": "ring single arm pull-up"
+ },
+ "7550": {
+  "was": "dumbbell bulgarian split squat from deficit",
+  "now": "dumbbell bulgarian split squat deficit"
+ },
+ "7559": {
+  "was": "dumbbell goblet wall sit",
+  "now": "dumbbell goblet wall-sit"
+ },
+ "7583": {
+  "was": "cable neutral grip lat pulldown",
+  "now": "cable neutral grip pulldown"
+ },
+ "7586": {
+  "was": "cable ipsilateral glute dominant step up",
+  "now": "cable ipsilateral glute dominant step-up"
+ },
+ "7587": {
+  "was": "cable single arm high row with chest support",
+  "now": "cable single arm high row chest supported"
+ },
+ "7591": {
+  "was": "cable lying face pull",
+  "now": "cable lying face-pull"
+ },
+ "7592": {
+  "was": "cable incline rear delt fly with back support",
+  "now": "cable incline rear delt fly back supported"
+ },
+ "7597": {
+  "was": "cable high row with chest support",
+  "now": "cable high row chest supported"
+ },
+ "7627": {
+  "was": "landmine overhead rear lunge",
+  "now": "landmine overhead reverse lunge"
+ },
+ "7648": {
+  "was": "dumbbell ipsilateral single leg stiff leg deadlift",
+  "now": "dumbbell ipsilateral stiff leg deadlift"
+ },
+ "7744": {
+  "was": "cable standing supinated face pull (with rope)",
+  "now": "cable supinated grip face-pull"
+ },
+ "7864": {
+  "was": "lever overhead triceps extension",
+  "now": "machine overhead triceps extension"
+ },
+ "7995": {
+  "was": "dumbbell bent over y raise",
+  "now": "dumbbell bent over y-raise"
+ },
+ "8076": {
+  "was": "weighted plate push up",
+  "now": "weight plate push-up"
+ },
+ "8191": {
+  "was": "cable standing hip flexion",
+  "now": "cable hip flexion"
+ },
+ "8222": {
+  "was": "dumbbell underhand renegade row",
+  "now": "dumbbell pronated grip renegade row"
+ },
+ "8375": {
+  "was": "lever angled leg press",
+  "now": "machine angled leg press"
+ },
+ "8604": {
+  "was": "lever seated leg curl (plate loaded)",
+  "now": "plate loaded machine seated hamstring curl"
+ },
+ "8614": {
+  "was": "cable standing single arm horizontal triceps extension",
+  "now": "cable single arm horizontal triceps extension"
+ },
+ "8661": {
+  "was": "cable incline y raise with back support",
+  "now": "cable incline y-raise"
+ },
+ "8662": {
+  "was": "cable incline close grip shoulder press with v bar",
+  "now": "cable incline close grip shoulder press v-bar"
+ },
+ "8712": {
+  "was": "lever romanian deadlift (plate loaded)",
+  "now": "plate loaded machine romanian deadlift"
+ },
+ "8799": {
+  "was": "leverage single leg deadlift on hack squat machine",
+  "now": "machine single leg deadlift on hack squat"
+ },
+ "8800": {
+  "was": "smith staggered stance romanian deadlift",
+  "now": "smith machine b-stance romanian deadlift"
+ },
+ "8876": {
+  "was": "cable lying hip flexion (reverse squat)",
+  "now": "cable lying hip flexion reverse squat"
+ },
+ "8879": {
+  "was": "cable half kneeling external rotation press",
+  "now": "cable kneeling external shoulder rotation press"
+ },
+ "8881": {
+  "was": "cable forearm pronation",
+  "now": "cable wrist pronation"
+ },
+ "8892": {
+  "was": "kettlebell staggered stance deadlift",
+  "now": "kettlebell b-stance deadlift"
+ },
+ "8990": {
+  "was": "lever side seated single arm rear delt fly",
+  "now": "machine side seated single arm rear delt fly"
+ },
+ "9041": {
+  "was": "smith front leg elevated split squat",
+  "now": "smith machine front leg elevated split squat"
+ },
+ "9042": {
+  "was": "smith elevated split squat",
+  "now": "smith machine elevated split squat"
+ },
+ "9213": {
+  "was": "dumbbell lying straight arm press on floor",
+  "now": "dumbbell floor chest shrug"
+ },
+ "9316": {
+  "was": "ring elevated pike push up from deficit",
+  "now": "ring elevated pike push-up deficit"
+ },
+ "9385": {
+  "was": "smith jm bench press",
+  "now": "smith machine jm press"
+ },
+ "9387": {
+  "was": "lever angled single leg press",
+  "now": "machine angled single leg leg press"
+ },
+ "9398": {
+  "was": "lever standing pec fly",
+  "now": "machine standing pec fly"
+ },
+ "9410": {
+  "was": "barbell standing bent knee calf raise from deficit",
+  "now": "barbell standing bent knee calf raise deficit"
+ },
+ "9493": {
+  "was": "lever belt sumo squat",
+  "now": "machine belt sumo squat"
+ },
+ "9494": {
+  "was": "lever belt romanian deadlift",
+  "now": "machine belt romanian deadlift"
+ },
+ "9509": {
+  "was": "lever sitting toe raise",
+  "now": "machine seated tibialis raise"
+ },
+ "9512": {
+  "was": "box single leg assisted pull up",
+  "now": "box single leg assisted pull-up"
+ },
+ "9515": {
+  "was": "dumbbell sitting good morning",
+  "now": "dumbbell seated goodmorning"
+ },
+ "9610": {
+  "was": "weighted plate overhead forward lunge",
+  "now": "weight plate overhead forward lunge"
+ },
+ "9693": {
+  "was": "dumbbell alternating arm thruster",
+  "now": "dumbbell alternate arm thruster"
+ },
+ "9694": {
+  "was": "barbell half kneeling shoulders press",
+  "now": "barbell kneeling shoulder press"
+ },
+ "9803": {
+  "was": "standing tibialis raise wall supported",
+  "now": "tibialis raise wall supported"
+ },
+ "9862": {
+  "was": "lever single arm preacher curl (plate loaded)",
+  "now": "plate loaded machine single arm preacher biceps curl"
+ },
+ "9863": {
+  "was": "cable side lying floor single leg kickback",
+  "now": "cable side lying single leg glute kickback"
+ },
+ "9866": {
+  "was": "lever belt deadlift (straight bar)",
+  "now": "machine belt deadlift"
+ },
+ "9869": {
+  "was": "cable 45 degrees single arm reverse grip reverse fly",
+  "now": "cable 45 degree single arm supinated grip rear delt fly"
+ },
+ "9870": {
+  "was": "cable incline single arm y raise with back support",
+  "now": "cable incline single arm y-raise"
+ },
+ "9875": {
+  "was": "cable sitting bench single arm twisting row",
+  "now": "cable seated bench single arm twist row"
+ },
+ "9927": {
+  "was": "cable lying incline side leg raise",
+  "now": "cable incline side leg raise"
+ },
+ "9928": {
+  "was": "cable lying incline single leg kickback",
+  "now": "cable incline single leg glute kickback"
+ },
+ "9929": {
+  "was": "leverage single leg squat on hack squat machine",
+  "now": "machine single leg squat on hack squat"
+ },
+ "9931": {
+  "was": "dumbbell spider curl",
+  "now": "dumbbell spider biceps curl"
+ }
+}

@@ -13,6 +13,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "0308",
   "description": "A chest fly form check that shows how to keep a soft elbow bend and a wide, smooth arc through the movement.",
   "instructions": [
     "Lie on a bench with a dumbbell in each hand above your chest.",
@@ -22,5 +23,17 @@
     "Bring the dumbbells back together above your chest.",
     "Repeat for the planned reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

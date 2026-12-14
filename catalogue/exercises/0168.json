@@ -23,9 +23,18 @@
       "adductors"
     ],
     "secondaries": [
+      "quadriceps",
       "gluteal",
-      "hamstring"
-    ]
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "adductors": 1,
+      "quadriceps": 0.3,
+      "gluteal": 0.2,
+      "hamstring": 0.2,
+      "lower-back": 0.2
+    }
   },
   "femaleVariant": "2313",
   "textSource": "exercisedb"

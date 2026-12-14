@@ -20,5 +20,35 @@
     "Push through your whole foot to stand back up.",
     "Keep your elbows tucked and the load close to your body."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "lower-back",
+      "hamstring",
+      "abs",
+      "obliques",
+      "upper-back",
+      "biceps",
+      "calves",
+      "trapezius"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "lower-back": 0.6,
+      "hamstring": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.3,
+      "biceps": 0.2,
+      "calves": 0.2,
+      "trapezius": 0.2
+    }
+  },
   "textSource": "opengym"
 }

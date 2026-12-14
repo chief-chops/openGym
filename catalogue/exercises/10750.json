@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A smooth transition from kneeling to standing. It builds leg strength and control.",
   "instructions": [
     "Kneel with your torso upright.",

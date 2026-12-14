@@ -11,6 +11,7 @@
     "side delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A band-resisted overhead press from behind the neck. It trains the shoulders and triceps with rising tension.",
   "instructions": [
     "Stand on the band and hold the ends at the back of your shoulders.",
@@ -19,5 +20,25 @@
     "Lower slowly back behind your head to shoulder level.",
     "Only use this variation if your shoulders move comfortably in that position."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "opengym"
 }

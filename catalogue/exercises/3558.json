@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Lie on your back and curl a towel held in both hands toward your chest, using your own resistance to work the biceps.",
   "instructions": [
     "Lie on your back and hold a towel in both hands, arms extended.",
@@ -17,5 +18,19 @@
     "Squeeze at the top, then lower slowly to the start.",
     "Repeat for the planned reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

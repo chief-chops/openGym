@@ -9,6 +9,7 @@
     "upper back"
   ],
   "category": "strength",
+  "mergedInto": "8661",
   "description": "A cable Y raise using wrist straps to reduce grip demand, supported on an incline bench.",
   "instructions": [
     "Fasten the wrist straps to the cables and lie chest-down on an incline bench.",
@@ -17,5 +18,21 @@
     "Squeeze your shoulders at the top.",
     "Lower slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts",
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "side-delts": 1,
+      "trapezius": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated concentration curl braced against the thigh with a slow lowering phase. It emphasises the biceps through the negative.",
   "instructions": [
     "Sit with your legs apart and hold a weight in one hand.",
@@ -18,5 +19,19 @@
     "Keep your upper arm still against your leg.",
     "Do your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

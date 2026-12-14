@@ -123,7 +123,7 @@ describe('MuscleExplorer opened on a muscle', () => {
 // #669: the Add exercise picker's "By muscle" lost the Favourites chip its list view has.
 describe('MuscleExplorer Favourites chip', () => {
   it('lists the favourites that train the chosen muscle', async () => {
-    const { EXDB } = await import('../lib/exercises.js')
+    const { SHOWN_CATALOGUE: EXDB } = await import('../lib/exercises.js')
     const { musclesOf } = await import('../lib/muscles.js')
     const curl = EXDB.find(e => musclesOf(e).biceps === 1)
     const press = EXDB.find(e => !musclesOf(e).biceps && e.bp === 'chest')

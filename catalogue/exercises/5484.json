@@ -9,6 +9,7 @@
     "ankles"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "One-leg seated calf raise with weight on the knee, working the soleus with extra focus on each side.",
   "instructions": [
     "Sit with one forefoot on a raised edge and weight on that knee.",
@@ -17,5 +18,14 @@
     "Pause, then lower under control.",
     "Finish your reps and switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

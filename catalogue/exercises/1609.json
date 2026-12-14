@@ -1,6 +1,6 @@
 {
   "id": "1609",
-  "name": "cable one arm side triceps pushdown",
+  "name": "cable single arm side triceps pushdown",
   "bodyPart": "upper arms",
   "equipment": "cable",
   "target": "triceps",
@@ -16,5 +16,14 @@
     "Squeeze your triceps at the bottom.",
     "Return slowly, finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

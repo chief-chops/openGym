@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A neutral-grip curl against band tension that builds the biceps, brachialis and forearms.",
   "instructions": [
     "Stand on the band and hold the ends with palms facing each other.",
@@ -17,5 +18,19 @@
     "Pause briefly at the top.",
     "Lower slowly back to the start."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "1596",
   "description": "A squat on the Smith machine to a bench. The bench gives you a consistent depth and a stable path.",
   "instructions": [
     "Set a bench behind you and place the bar on your upper back.",
@@ -19,6 +20,32 @@
     "Keep your chest up and knees tracking over your toes.",
     "Drive through your heels to stand."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "femaleVariant": "11304",
   "textSource": "opengym"
 }

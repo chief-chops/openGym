@@ -1,6 +1,6 @@
 {
   "id": "0607",
-  "name": "lever triceps extension",
+  "name": "machine triceps extension",
   "bodyPart": "upper arms",
   "equipment": "leverage machine",
   "machineKind": "triceps-machine",
@@ -23,8 +23,7 @@
     ],
     "secondaries": [],
     "weights": {
-      "triceps": 1,
-      "front-delts": 0
+      "triceps": 1
     }
   },
   "femaleVariant": "3614",

@@ -11,6 +11,7 @@
     "calves"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "Steady walking motion on an elliptical trainer. It is a low-impact way to raise your heart rate and build endurance.",
   "instructions": [
     "Step onto the pedals and hold the handles lightly.",

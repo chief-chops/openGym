@@ -10,6 +10,7 @@
     "chest"
   ],
   "category": "combat",
+  "hidden": true,
   "description": "A rising punch with the left hand, thrown upward from the hips and legs.",
   "instructions": [
     "Stand in a boxing stance with hands up.",

@@ -9,6 +9,7 @@
     "grip muscles"
   ],
   "category": "strength",
+  "mergedInto": "0224",
   "description": "A standing wrist curl with a low cable behind you, giving steady tension on your forearm flexors.",
   "instructions": [
     "Stand with your back to a low cable and hold the handle behind you.",
@@ -17,5 +18,14 @@
     "Squeeze at the top.",
     "Lower with control and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

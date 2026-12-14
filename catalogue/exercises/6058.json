@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "3452",
   "description": "A standing press with a bottle squeezed between your palms. It keeps constant tension on the chest.",
   "instructions": [
     "Stand tall and press your palms together around a bottle at your chest.",
@@ -18,5 +19,17 @@
     "Pause with your arms extended.",
     "Bring it back to your chest slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

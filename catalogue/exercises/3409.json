@@ -10,6 +10,7 @@
     "chest"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Swim-style arm swings that loosen the shoulders and chest as a warm-up.",
   "instructions": [
     "Stand tall with feet shoulder-width apart.",

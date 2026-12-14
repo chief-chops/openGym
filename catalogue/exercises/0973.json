@@ -10,6 +10,7 @@
     "feet"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Rise onto your toes against band resistance. It builds calf strength and ankle stability.",
   "instructions": [
     "Sit or stand with the band looped under the balls of your feet.",
@@ -18,5 +19,14 @@
     "Pause at the top, then lower slowly.",
     "Keep your ankles straight and avoid rolling out."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

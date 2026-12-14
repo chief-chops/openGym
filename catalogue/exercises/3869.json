@@ -1,6 +1,6 @@
 {
   "id": "3869",
-  "name": "cable seated chest fly",
+  "name": "cable seated fly",
   "bodyPart": "chest",
   "equipment": "cable",
   "target": "pectorals",
@@ -19,5 +19,17 @@
     "Squeeze, then open your arms slowly.",
     "Stop when you feel a good stretch."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

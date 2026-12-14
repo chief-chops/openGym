@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Circles with a straight leg while standing. It loosens the hips and warms up the glutes.",
   "instructions": [
     "Stand tall and hold a support for balance.",

@@ -1,6 +1,6 @@
 {
   "id": "8990",
-  "name": "lever side seated single arm rear delt fly",
+  "name": "machine side seated single arm rear delt fly",
   "bodyPart": "shoulders",
   "equipment": "leverage machine",
   "machineKind": "pec-deck",
@@ -19,5 +19,19 @@
     "Return slowly without letting the weight stack touch down.",
     "Finish the reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

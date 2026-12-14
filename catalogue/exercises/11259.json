@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0228",
   "description": "A standing cable kickback that targets the glutes. It teaches you to extend the hip without arching your back.",
   "instructions": [
     "Attach an ankle strap to a low pulley and stand facing the machine, holding on for balance.",
@@ -17,5 +18,19 @@
     "Squeeze your glute at the top without arching.",
     "Return slowly, finish your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.4,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

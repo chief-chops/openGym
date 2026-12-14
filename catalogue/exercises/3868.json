@@ -1,6 +1,6 @@
 {
   "id": "3868",
-  "name": "cable fly with chest supported",
+  "name": "cable fly chest supported",
   "bodyPart": "chest",
   "equipment": "cable",
   "target": "pectorals",
@@ -18,5 +18,17 @@
     "Squeeze your chest as the handles meet.",
     "Return slowly until you feel a stretch across the chest."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

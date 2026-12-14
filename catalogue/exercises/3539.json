@@ -10,6 +10,7 @@
     "chest"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A lying rotation stretch for the upper back.",
   "instructions": [
     "Lie on your side with knees bent and arms in front.",

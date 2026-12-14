@@ -11,6 +11,7 @@
     "glutes"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A cone drill run in an L shape that sharpens sprinting, backpedaling and quick cuts.",
   "instructions": [
     "Place three cones in an L shape, about 5 yards apart.",

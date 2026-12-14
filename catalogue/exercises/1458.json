@@ -1,6 +1,6 @@
 {
   "id": "1458",
-  "name": "ez barbell seated curls",
+  "name": "ez-barbell seated biceps curl",
   "bodyPart": "upper arms",
   "equipment": "ez barbell",
   "target": "biceps",
@@ -18,5 +18,19 @@
     "Inhale and slowly lower the ez barbell back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

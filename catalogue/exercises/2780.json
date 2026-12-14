@@ -9,6 +9,7 @@
     "chest"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Rotating the upper arm inward, working the muscles that turn the shoulder in.",
   "instructions": [
     "Stand or sit tall with a relaxed posture and the joint in a neutral starting position.",
@@ -17,5 +18,17 @@
     "Pause briefly, then return slowly.",
     "Repeat for 10-15 smooth reps, then switch sides if you are working one side at a time."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "chest"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "chest": 0.4
+    }
+  },
   "textSource": "opengym"
 }

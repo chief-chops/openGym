@@ -11,6 +11,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "0276",
   "description": "Dead bug with a kettlebell held above the chest. The weight adds challenge to the core while the limbs move.",
   "instructions": [
     "Lie on your back and hold a kettlebell by the horns above your chest.",
@@ -19,5 +20,23 @@
     "Bring the leg back and switch.",
     "Keep the kettlebell steady and breathe."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

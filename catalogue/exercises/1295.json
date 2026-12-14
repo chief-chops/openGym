@@ -9,6 +9,7 @@
     "latissimus dorsi"
   ],
   "category": "strength",
+  "mergedInto": "0375",
   "description": "A dumbbell pullover performed on a stability ball. The arc behind your head stretches the chest and lats and keeps your core busy.",
   "instructions": [
     "Sit on an exercise ball and hold a dumbbell with both hands above your chest, arms extended.",
@@ -16,6 +17,24 @@
     "Pause for a moment, then raise the dumbbell back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "lats"
+    ],
+    "secondaries": [
+      "abs",
+      "triceps",
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "lats": 1,
+      "abs": 0.4,
+      "triceps": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "femaleVariant": "2621",
   "textSource": "exercisedb"
 }

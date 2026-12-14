@@ -11,6 +11,7 @@
     "lower back"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "An easier knee-supported version of the hindu push up. The flowing dip and sweep trains the chest, shoulders and triceps and opens the spine.",
   "instructions": [
     "Start on your knees and hands with hips high, like a pike.",
@@ -19,5 +20,23 @@
     "Reverse the path, pushing your hips back up to the start.",
     "Move smoothly and keep your core engaged."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

@@ -8,6 +8,7 @@
     "obliques"
   ],
   "category": "strength",
+  "mergedInto": "0226",
   "description": "A standing cable crunch with a rope held behind the head, curling the torso forward. It strengthens the abs.",
   "instructions": [
     "Attach a rope to a cable machine at chest height.",
@@ -17,6 +18,18 @@
     "Pause for a moment at the top of the crunch, then slowly return to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "femaleVariant": "2674",
   "textSource": "exercisedb"
 }

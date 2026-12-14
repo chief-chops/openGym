@@ -10,6 +10,7 @@
     "rotator cuff"
   ],
   "category": "strength",
+  "mergedInto": "9870",
   "description": "A single-arm cable Y raise using wrist straps, so your grip does not limit the shoulder work.",
   "instructions": [
     "Lie face down on an incline bench with the strap on one wrist.",
@@ -18,5 +19,21 @@
     "Pause at the top.",
     "Lower slowly, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts",
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "side-delts": 1,
+      "trapezius": 0.4,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

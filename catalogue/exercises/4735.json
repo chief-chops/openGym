@@ -10,6 +10,7 @@
     "obliques"
   ],
   "category": "strength",
+  "mergedInto": "0282",
   "description": "A decline sit-up with a dumbbell held on your chest to add resistance for the abs.",
   "instructions": [
     "Secure your feet on a decline bench and hold a dumbbell against your chest.",
@@ -18,5 +19,16 @@
     "Keep your neck relaxed and avoid pulling on your head.",
     "Lower slowly to the start."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

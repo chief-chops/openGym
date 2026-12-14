@@ -11,6 +11,7 @@
     "grip muscles"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Hanging from parallel bars, you shrug your shoulder blades up and down. It builds the traps and shoulder control.",
   "instructions": [
     "Grip the parallel bars and hang in an inverted position with arms straight.",
@@ -19,5 +20,21 @@
     "Lower back to a full hang under control.",
     "Repeat for controlled reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "trapezius"
+    ],
+    "secondaries": [
+      "forearm",
+      "upper-back",
+      "lower-back"
+    ],
+    "weights": {
+      "trapezius": 1,
+      "forearm": 0.4,
+      "upper-back": 0.4,
+      "lower-back": 0.3
+    }
+  },
   "textSource": "opengym"
 }

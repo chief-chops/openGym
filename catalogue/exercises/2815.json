@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A V up where you pass a stability ball between hands and feet. Works the abs and builds control.",
   "instructions": [
     "Lie on your back holding the stability ball overhead with straight arms.",
@@ -18,6 +19,17 @@
     "Lower back down slowly, holding the ball between your feet.",
     "Repeat, passing the ball back to your hands."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "femaleVariant": "2816",
   "textSource": "opengym"
 }

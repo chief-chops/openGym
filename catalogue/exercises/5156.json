@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "From a plank, slide your feet on towels to bring your knees to your chest. A core and cardio move that is easy on the joints.",
   "instructions": [
     "Place your feet on towels on a smooth floor and get into a plank.",
@@ -19,5 +20,23 @@
     "Slide it back and switch legs.",
     "Keep a steady pace and a flat back."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

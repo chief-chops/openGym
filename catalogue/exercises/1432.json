@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0017",
   "description": "A pull-up done on an assisted machine that takes part of your body weight. It builds the lats and upper back while you work up to full pull-ups.",
   "instructions": [
     "Adjust the machine to your desired weight and height settings.",
@@ -22,19 +23,24 @@
   ],
   "muscleMap": {
     "primaries": [
-      "lats"
+      "lats",
+      "upper-back"
     ],
     "secondaries": [
       "biceps",
+      "abs",
       "rear-delts",
+      "trapezius",
       "forearm"
     ],
     "weights": {
       "lats": 1,
-      "biceps": 0.4,
-      "rear-delts": 0.4,
-      "forearm": 0.4,
-      "triceps": 0
+      "upper-back": 1,
+      "biceps": 0.5,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
     }
   },
   "textSource": "exercisedb"

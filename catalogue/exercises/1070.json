@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Curl yourself toward the straps while leaning back. It works the biceps.",
   "instructions": [
     "Hold the handles and lean back with arms extended.",
@@ -18,5 +19,19 @@
     "Squeeze the biceps.",
     "Lower slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -1,6 +1,6 @@
 {
   "id": "0355",
-  "name": "dumbbell one arm lateral raise",
+  "name": "dumbbell single arm lateral raise",
   "bodyPart": "shoulders",
   "equipment": "dumbbell",
   "target": "side delts",
@@ -18,6 +18,24 @@
     "Pause for a moment at the top, then slowly lower the dumbbell back to the starting position.",
     "Repeat for the desired number of repetitions, then switch to the other arm."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "femaleVariant": "2591",
   "textSource": "exercisedb"
 }

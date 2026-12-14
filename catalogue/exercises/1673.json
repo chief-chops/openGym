@@ -8,6 +8,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A preacher curl kneeling behind an exercise ball with the upper arms draped over it. It trains the biceps with some balance demand.",
   "instructions": [
     "Kneel behind a stability ball and lean your chest against it.",
@@ -16,6 +17,20 @@
     "Squeeze at the top.",
     "Lower slowly until your arms are almost straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "femaleVariant": "3762",
   "textSource": "exercisedb"
 }

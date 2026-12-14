@@ -10,6 +10,7 @@
     "triceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "An incline bench press with a wide underhand grip that emphasizes the upper chest.",
   "instructions": [
     "Lie on an incline bench and grip the bar wide with palms facing you.",
@@ -18,5 +19,21 @@
     "Press back up to lockout.",
     "Use a spotter, as this grip is less stable."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts",
+      "triceps",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.4,
+      "triceps": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

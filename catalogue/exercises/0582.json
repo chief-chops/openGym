@@ -1,6 +1,6 @@
 {
   "id": "0582",
-  "name": "lever kneeling leg curl",
+  "name": "machine kneeling hamstring curl",
   "bodyPart": "upper legs",
   "equipment": "leverage machine",
   "machineKind": "leg-curl",
@@ -24,8 +24,16 @@
       "hamstring"
     ],
     "secondaries": [
-      "calves"
-    ]
+      "calves",
+      "gluteal",
+      "lower-back"
+    ],
+    "weights": {
+      "hamstring": 1,
+      "calves": 0.4,
+      "gluteal": 0.2,
+      "lower-back": 0.2
+    }
   },
   "femaleVariant": "3609",
   "textSource": "exercisedb"

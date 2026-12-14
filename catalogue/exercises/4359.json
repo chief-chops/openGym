@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A triceps extension with a band held overhead. It trains the long head of the triceps.",
   "instructions": [
     "Stand holding a band behind your head, one hand low and one hand high.",
@@ -17,5 +18,14 @@
     "Pause briefly.",
     "Lower slowly, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "opengym"
 }

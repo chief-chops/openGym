@@ -12,6 +12,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "hidden": true,
   "description": "A hold with your back to the floor, supported on your elbows. It strengthens the entire back of the body.",
   "instructions": [
     "Sit with legs extended and elbows under your shoulders.",
@@ -20,5 +21,23 @@
     "Squeeze your glutes and breathe steadily.",
     "Hold for 20-40 seconds."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

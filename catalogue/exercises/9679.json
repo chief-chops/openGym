@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A hopping drill where you drive a knee up and tap it with your hand. It raises the heart rate and builds coordination.",
   "instructions": [
     "Stand tall with one hand held out in front at waist height.",

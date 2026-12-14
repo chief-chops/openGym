@@ -1,6 +1,6 @@
 {
   "id": "7512",
-  "name": "ring archer pull up",
+  "name": "ring archer pull-up",
   "bodyPart": "back",
   "equipment": "suspension trainer",
   "target": "lats",
@@ -19,5 +19,27 @@
     "Lower under control.",
     "Alternate sides each rep."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

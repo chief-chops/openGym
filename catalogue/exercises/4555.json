@@ -10,6 +10,7 @@
     "obliques"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A flowing hip rotation drill that moves the hips through internal and external rotation.",
   "instructions": [
     "Sit on the floor with both knees bent at 90 degrees, feet wide.",
@@ -19,5 +20,19 @@
     "Keep your movements slow and controlled.",
     "Continue for 10-12 reps per side."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

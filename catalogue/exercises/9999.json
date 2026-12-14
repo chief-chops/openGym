@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "isometric",
+  "hidden": true,
   "description": "A plank with alternating knee taps to the floor. It trains the abs and anti-rotation control.",
   "instructions": [
     "Start in a forearm or high plank.",
@@ -19,5 +20,23 @@
     "Keep your hips level.",
     "Breathe steadily."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

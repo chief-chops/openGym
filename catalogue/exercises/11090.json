@@ -11,6 +11,7 @@
     "upper back"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "An advanced hanging move where you lower slowly toward a front lever. It builds serious core and lat strength.",
   "instructions": [
     "Hang from a bar and pull your body up so your hips and legs are above you.",
@@ -19,5 +20,21 @@
     "Stop when you cannot hold the line, then bend your knees to come back up.",
     "Rest and repeat for a few careful reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats"
+    ],
+    "secondaries": [
+      "rear-delts",
+      "triceps",
+      "upper-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "rear-delts": 0.4,
+      "triceps": 0.3,
+      "upper-back": 0.3
+    }
+  },
   "textSource": "opengym"
 }

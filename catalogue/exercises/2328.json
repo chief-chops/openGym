@@ -9,6 +9,7 @@
     "rear delts"
   ],
   "category": "calisthenics",
+  "mergedInto": "0259",
   "description": "A close-hand push-up with hands on a stability ball. Hits the triceps and chest while the ball challenges your balance.",
   "instructions": [
     "Place the stability ball on the ground and position yourself in a push-up position with your hands on the ball, slightly narrower than shoulder-width apart.",
@@ -17,5 +18,23 @@
     "Pause for a moment at the bottom, then push yourself back up to the starting position by straightening your arms.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [
+      "chest",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "triceps": 1,
+      "chest": 0.8,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "exercisedb"
 }

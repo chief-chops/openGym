@@ -10,6 +10,7 @@
     "trapezius"
   ],
   "category": "strength",
+  "mergedInto": "0192",
   "description": "A bent-over one-arm cable raise that hits the rear delts.",
   "instructions": [
     "Stand next to a low pulley and bend forward at the hips with a flat back.",
@@ -19,5 +20,23 @@
     "Lower slowly.",
     "Switch sides after your reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "side-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "front-delts",
+      "rear-delts",
+      "upper-back"
+    ],
+    "weights": {
+      "side-delts": 1,
+      "trapezius": 0.5,
+      "front-delts": 0.4,
+      "rear-delts": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

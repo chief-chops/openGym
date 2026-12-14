@@ -1,6 +1,6 @@
 {
   "id": "2666",
-  "name": "lever seated calf raise (plate loaded) v. 2",
+  "name": "plate loaded machine seated calf raise",
   "bodyPart": "lower legs",
   "equipment": "leverage machine",
   "machineKind": "calf-raise",
@@ -18,5 +18,14 @@
     "Pause and squeeze the calves.",
     "Lower slowly to full stretch."
   ],
+  "muscleMap": {
+    "primaries": [
+      "calves"
+    ],
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -8,6 +8,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "0354",
   "description": "Seated and bent forward, you straighten one arm behind you with a dumbbell. It isolates the triceps one side at a time.",
   "instructions": [
     "Sit on a bench with your feet flat on the ground and hold a dumbbell in one hand.",
@@ -16,5 +17,14 @@
     "Pause for a moment at the top, then slowly lower the dumbbell back to the starting position.",
     "Repeat for the desired number of repetitions, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "exercisedb"
 }

@@ -10,6 +10,7 @@
     "side delts"
   ],
   "category": "olympic",
+  "hidden": true,
   "description": "With two kettlebells, you dip your knees and drive the bells overhead. It builds the shoulders and legs.",
   "instructions": [
     "Start by standing with your feet shoulder-width apart, holding a kettlebell in each hand at shoulder height.",
@@ -19,6 +20,22 @@
     "Lower the kettlebells back to the starting position by bending your elbows and bringing them back down to shoulder height.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts",
+      "triceps"
+    ],
+    "secondaries": [
+      "side-delts",
+      "abs"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 1,
+      "side-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "femaleVariant": "2534",
   "textSource": "exercisedb"
 }

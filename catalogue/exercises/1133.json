@@ -9,6 +9,7 @@
     "biceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A one-arm strap row with the elbow flared, aimed at the rear shoulder.",
   "instructions": [
     "Hold one handle and lean back at an angle.",
@@ -18,5 +19,25 @@
     "Lower slowly to a straight arm.",
     "Finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back",
+      "biceps",
+      "trapezius",
+      "forearm",
+      "lats"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.6,
+      "biceps": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lats": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -9,6 +9,7 @@
     "triceps"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Press two dumbbells up while your upper back rests on a stability ball. A good way to train the chest with extra core and balance demand.",
   "instructions": [
     "Sit on an exercise ball with your feet flat on the ground and dumbbells in each hand, resting on your thighs.",
@@ -18,6 +19,22 @@
     "Pause for a moment at the top, then slowly lower the dumbbells back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "femaleVariant": "3081",
   "textSource": "exercisedb"
 }

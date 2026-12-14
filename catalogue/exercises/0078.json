@@ -10,6 +10,7 @@
     "calves"
   ],
   "category": "strength",
+  "mergedInto": "0077",
   "description": "A reverse lunge with the bar across the back. Easy on the knees and strong for the glutes.",
   "instructions": [
     "Start by standing with your feet shoulder-width apart and a barbell resting on your upper back.",
@@ -18,6 +19,32 @@
     "Push through your left heel to return to the starting position.",
     "Repeat with the other leg."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "femaleVariant": "2226",
   "textSource": "exercisedb"
 }

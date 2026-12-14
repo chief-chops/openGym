@@ -1,6 +1,6 @@
 {
   "id": "11800",
-  "name": "dumbbell lying single straight arm press on floor",
+  "name": "dumbbell floor single arm chest shrug",
   "bodyPart": "chest",
   "equipment": "dumbbell",
   "target": "pectorals",
@@ -19,5 +19,19 @@
     "Lower it back with control until your upper arm touches the floor.",
     "Complete the reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "serratus"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "serratus": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

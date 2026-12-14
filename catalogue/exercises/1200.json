@@ -20,5 +20,21 @@
     "Lock out with the bar over your mid foot, then lower it back to your chest.",
     "Brace your core and avoid leaning back."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts",
+      "triceps"
+    ],
+    "secondaries": [
+      "side-delts",
+      "abs"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 1,
+      "side-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

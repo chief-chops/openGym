@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Lying leg raise finished with a hip lift while the head stays raised, working the whole abdominal wall.",
   "instructions": [
     "Lie on your back with your legs straight and your hands by your sides.",
@@ -17,5 +18,17 @@
     "Push your hips a little off the floor, lifting your feet toward the ceiling.",
     "Lower your hips and legs slowly with control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "hip-flexors"
+    ],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 0.4
+    }
+  },
   "textSource": "opengym"
 }

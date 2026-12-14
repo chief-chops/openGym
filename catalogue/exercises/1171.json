@@ -10,6 +10,7 @@
     "obliques"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A back extension on a 45 degree bench with a rotation at the top that adds work for the obliques and lower back.",
   "instructions": [
     "Position yourself on the bench with your ankles under the pads and your hips just off the edge.",
@@ -18,5 +19,19 @@
     "At the top, rotate your upper body gently to one side, then return to center.",
     "Alternate sides each rep and keep the movement slow and controlled."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "lower-back",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "lower-back": 0.8,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

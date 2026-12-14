@@ -1,6 +1,6 @@
 {
   "id": "0458",
-  "name": "floor fly (with barbell)",
+  "name": "barbell floor fly",
   "bodyPart": "chest",
   "equipment": "barbell",
   "target": "pectorals",
@@ -18,5 +18,17 @@
     "Pause for a moment, then squeeze your chest muscles to bring the barbell back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "exercisedb"
 }

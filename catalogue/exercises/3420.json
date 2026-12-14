@@ -9,6 +9,7 @@
   ],
   "category": "isometric",
   "hold": true,
+  "hidden": true,
   "description": "A seated hold with both the legs and the upper body lifted into a V shape. It trains the abs, hip flexors and balance.",
   "instructions": [
     "Sit on the floor with your legs extended in front of you.",
@@ -17,5 +18,16 @@
     "Hold this position for a few seconds, then slowly lower your upper body and legs back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "exercisedb"
 }

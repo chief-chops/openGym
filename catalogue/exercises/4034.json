@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Standing kick-back against a band that works the glutes and the back of the thigh.",
   "instructions": [
     "Anchor the band low and loop it around one ankle.",
@@ -18,6 +19,20 @@
     "Squeeze your glute at the top without arching your back.",
     "Return slowly, finish the reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "hamstring",
+      "lower-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 0.4,
+      "lower-back": 0.2
+    }
+  },
   "femaleVariant": "0922",
   "textSource": "opengym"
 }

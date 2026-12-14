@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated move pushing the knees outward against a band. It strengthens the outer hips and glutes.",
   "instructions": [
     "Sit tall on a bench with a band around your thighs above the knees.",
@@ -17,6 +18,15 @@
     "Hold for a second at the widest point.",
     "Bring the knees back together slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [],
+    "weights": {
+      "gluteal": 1
+    }
+  },
   "femaleVariant": "6784",
   "textSource": "opengym"
 }

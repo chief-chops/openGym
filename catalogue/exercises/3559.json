@@ -10,6 +10,7 @@
     "rhomboids"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Lie face down with a towel held taut overhead, lift your chest and pull the towel toward you, training the upper back and spine.",
   "instructions": [
     "Lie face down with arms extended overhead, holding a towel taut.",
@@ -18,5 +19,19 @@
     "Extend your arms forward again with control.",
     "Keep your neck neutral and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lower-back"
+    ],
+    "secondaries": [
+      "gluteal",
+      "hamstring"
+    ],
+    "weights": {
+      "lower-back": 1,
+      "gluteal": 0.6,
+      "hamstring": 0.6
+    }
+  },
   "textSource": "opengym"
 }

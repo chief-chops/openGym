@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A standing one arm row with your body weight, leaning back from a wall bar and pulling yourself in. Good for the upper back and lats.",
   "instructions": [
     "Stand facing a wall bar with your feet near its base.",
@@ -17,6 +18,28 @@
     "Row your chest toward the bar, squeezing your shoulder blade.",
     "Lower slowly, finish the reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "femaleVariant": "3159",
   "textSource": "exercisedb"
 }

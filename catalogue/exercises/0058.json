@@ -12,6 +12,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "1060",
   "description": "A hip thrust style lift with the bar resting on your hips. Strong work for the glutes.",
   "instructions": [
     "Lie flat on your back on a bench with your feet flat on the ground and your knees bent.",
@@ -20,5 +21,21 @@
     "Pause for a moment at the top, then slowly lower your hips back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "abs",
+      "hamstring",
+      "quadriceps"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "abs": 0.4,
+      "hamstring": 0.4,
+      "quadriceps": 0.4
+    }
+  },
   "textSource": "exercisedb"
 }

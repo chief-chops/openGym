@@ -12,6 +12,7 @@
     "core"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "A hard push of a torque tank sled across the floor that fires up the legs and the heart.",
   "instructions": [
     "Grip the handles of the tank and lean forward.",

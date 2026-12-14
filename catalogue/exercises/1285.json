@@ -1,6 +1,6 @@
 {
   "id": "1285",
-  "name": "dumbbell one arm bench fly",
+  "name": "dumbbell single arm bench fly",
   "bodyPart": "chest",
   "equipment": "dumbbell",
   "target": "pectorals",
@@ -18,5 +18,17 @@
     "Pause when your arm is parallel to the ground, then reverse the movement and bring the dumbbell back to the starting position.",
     "Repeat for the desired number of repetitions, then switch arms and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "exercisedb"
 }

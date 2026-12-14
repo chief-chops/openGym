@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0183",
   "description": "A biceps curl performed lying on your back with a cable. The lying position keeps constant tension on the biceps.",
   "instructions": [
     "Lie on your back with your feet toward a low pulley and grab the bar with an underhand grip.",
@@ -17,5 +18,19 @@
     "Squeeze your biceps at the top.",
     "Lower the bar slowly until your arms are straight and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

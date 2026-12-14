@@ -1,6 +1,6 @@
 {
   "id": "6366",
-  "name": "dumbbell standing back wrist curl",
+  "name": "dumbbell back wrist curl",
   "bodyPart": "lower arms",
   "equipment": "dumbbell",
   "target": "forearms",
@@ -17,5 +17,14 @@
     "Squeeze at the top.",
     "Lower slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

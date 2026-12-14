@@ -1,6 +1,6 @@
 {
   "id": "3622",
-  "name": "v up",
+  "name": "v-up",
   "bodyPart": "waist",
   "equipment": "body weight",
   "target": "abs",
@@ -18,6 +18,17 @@
     "Lower with control without touching the floor.",
     "Keep your legs as straight as you can."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "femaleVariant": "0825",
   "textSource": "opengym"
 }

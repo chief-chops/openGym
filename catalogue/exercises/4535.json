@@ -1,6 +1,6 @@
 {
   "id": "4535",
-  "name": "kettlebell single arm sit up",
+  "name": "kettlebell single arm sit-up",
   "bodyPart": "waist",
   "equipment": "kettlebell",
   "target": "abs",
@@ -18,5 +18,16 @@
     "Control your descent back to the floor.",
     "Finish your reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

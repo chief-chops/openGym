@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A step up that flows into a lunge while holding dumbbells. Builds single leg strength and balance.",
   "instructions": [
     "Hold a dumbbell in each hand and stand facing a sturdy box or step.",
@@ -19,6 +20,32 @@
     "Push back up to the start, keeping your torso upright.",
     "Finish all reps on one leg, then switch sides."
   ],
-  "textSource": "opengym",
-  "femaleVariant": "2796"
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "calves",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "obliques": 0.3,
+      "upper-back": 0.2
+    }
+  },
+  "femaleVariant": "2796",
+  "textSource": "opengym"
 }

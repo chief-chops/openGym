@@ -8,6 +8,7 @@
     "rotator cuff"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "An internal rotation with a band. It strengthens the rotator cuff.",
   "instructions": [
     "Anchor the band at elbow height and stand sideways to it.",
@@ -16,5 +17,17 @@
     "Return slowly.",
     "Finish reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "chest"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "chest": 0.4
+    }
+  },
   "textSource": "opengym"
 }

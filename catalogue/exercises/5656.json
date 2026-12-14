@@ -9,6 +9,7 @@
     "upper back"
   ],
   "category": "strength",
+  "mergedInto": "5609",
   "description": "Face pull with a rope attachment to hit the rear delts.",
   "instructions": [
     "Attach a rope to a high pulley.",
@@ -17,5 +18,25 @@
     "Squeeze your shoulder blades.",
     "Return slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back",
+      "biceps",
+      "trapezius",
+      "forearm",
+      "lats"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.6,
+      "biceps": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lats": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -1,6 +1,6 @@
 {
   "id": "4213",
-  "name": "lever banded chest press",
+  "name": "machine banded chest press",
   "bodyPart": "chest",
   "equipment": "leverage machine",
   "machineKind": "chest-press",
@@ -20,5 +20,21 @@
     "Lower slowly until you feel a stretch across your chest.",
     "Keep your wrists straight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "brachialis"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "An underhand-grip hang under a bar between two chairs, curling your body up with the biceps. Bent knees keep it manageable.",
   "instructions": [
     "Place a sturdy bar across two stable chairs and lie underneath it.",
@@ -19,5 +20,19 @@
     "Lower with control until the arms are straight.",
     "Check the chairs are stable before each set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

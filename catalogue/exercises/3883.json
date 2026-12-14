@@ -10,6 +10,7 @@
     "hip flexors"
   ],
   "category": "strength",
+  "mergedInto": "3882",
   "description": "A seated machine crunch to the right side that trains the obliques.",
   "instructions": [
     "Sit in the machine with the pads positioned for a right side crunch.",
@@ -19,5 +20,17 @@
     "Return slowly to the start.",
     "Avoid using momentum."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 0.4
+    }
+  },
   "textSource": "opengym"
 }

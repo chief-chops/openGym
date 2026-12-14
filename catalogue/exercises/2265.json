@@ -11,6 +11,7 @@
     "biceps"
   ],
   "category": "strength",
+  "mergedInto": "1350",
   "description": "A plate-loaded seated row that trains the upper back and lats through a guided pulling path.",
   "instructions": [
     "Adjust the seat and chest pad, then sit with your chest against the pad.",
@@ -20,5 +21,27 @@
     "Return slowly until your arms are straight again.",
     "Repeat for the planned reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "rear-delts",
+      "biceps",
+      "trapezius",
+      "forearm",
+      "lower-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "rear-delts": 0.5,
+      "biceps": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

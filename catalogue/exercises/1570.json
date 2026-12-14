@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "An explosive vertical jump where you pull your knees into your chest at the top. Great for power and conditioning.",
   "instructions": [
     "Stand with feet shoulder-width apart and arms ready.",
@@ -18,5 +19,21 @@
     "Extend your legs again before landing.",
     "Land softly on bent knees and reset before the next jump."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

@@ -1,6 +1,6 @@
 {
   "id": "0030",
-  "name": "barbell close-grip bench press",
+  "name": "barbell close grip bench press",
   "bodyPart": "upper arms",
   "equipment": "barbell",
   "target": "triceps",
@@ -25,13 +25,13 @@
     "secondaries": [
       "chest",
       "front-delts",
-      "biceps"
+      "abs"
     ],
     "weights": {
       "triceps": 1,
-      "chest": 0.4,
+      "chest": 0.8,
       "front-delts": 0.4,
-      "biceps": 0
+      "abs": 0.2
     }
   },
   "femaleVariant": "2391",

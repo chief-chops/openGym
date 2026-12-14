@@ -10,6 +10,7 @@
     "brachialis"
   ],
   "category": "strength",
+  "mergedInto": "0592",
   "description": "A machine preacher curl with a slight torso turn. It keeps steady tension on the biceps.",
   "instructions": [
     "Sit at the machine and adjust the seat so your arms rest on the pad.",
@@ -18,5 +19,19 @@
     "Squeeze at the top.",
     "Lower slowly, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

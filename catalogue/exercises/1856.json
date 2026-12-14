@@ -1,6 +1,6 @@
 {
   "id": "1856",
-  "name": "lever lying leg raise (bent knee)",
+  "name": "machine lying knee raise",
   "bodyPart": "waist",
   "equipment": "leverage machine",
   "machineKind": "ab-machine",
@@ -18,5 +18,16 @@
     "Pause briefly at the top.",
     "Lower slowly until you feel tension, then repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

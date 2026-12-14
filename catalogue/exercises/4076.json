@@ -11,6 +11,7 @@
     "obliques"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Single arm band press that travels across the body, working the chest and core.",
   "instructions": [
     "Anchor the band behind you and hold the end in one hand.",
@@ -19,5 +20,21 @@
     "Return slowly while resisting rotation.",
     "Finish the reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

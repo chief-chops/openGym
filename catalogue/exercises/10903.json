@@ -10,6 +10,7 @@
     "grip muscles"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A one-arm pull-up where a band takes some of your body weight. It helps you work toward an unassisted rep.",
   "instructions": [
     "Hang a band from the bar and place a foot or knee in the loop.",
@@ -18,5 +19,27 @@
     "Pause at the top.",
     "Lower under control. Finish your reps and switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

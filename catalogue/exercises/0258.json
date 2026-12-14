@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push-up that moves around like a clock, with an arm reaching out to the side on each rep. It works the chest, shoulders and core.",
   "instructions": [
     "Start in a high plank position with your hands directly under your shoulders and your body in a straight line.",
@@ -19,5 +20,23 @@
     "Repeat the push-up, this time rotating your body to the right and extending your right arm out to the side.",
     "Continue alternating sides with each repetition."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "exercisedb"
 }

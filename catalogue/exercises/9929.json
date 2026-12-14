@@ -1,6 +1,6 @@
 {
   "id": "9929",
-  "name": "leverage single leg squat on hack squat machine",
+  "name": "machine single leg squat on hack squat",
   "bodyPart": "upper legs",
   "equipment": "leverage machine",
   "machineKind": "hack-squat",
@@ -20,5 +20,29 @@
     "Press back up through the working leg.",
     "Do your reps, then switch legs."
   ],
+  "muscleMap": {
+    "primaries": [
+      "quadriceps"
+    ],
+    "secondaries": [
+      "gluteal",
+      "adductors",
+      "calves",
+      "hamstring",
+      "obliques",
+      "abs",
+      "lower-back"
+    ],
+    "weights": {
+      "quadriceps": 1,
+      "gluteal": 0.9,
+      "adductors": 0.8,
+      "calves": 0.4,
+      "hamstring": 0.4,
+      "obliques": 0.3,
+      "abs": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

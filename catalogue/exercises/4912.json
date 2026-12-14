@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A hamstring curl with the heels in rings, second variation. It builds hamstrings and glutes with an unstable setup.",
   "instructions": [
     "Lie on your back with your heels in the rings.",
@@ -19,5 +20,21 @@
     "Extend your legs slowly back out.",
     "Keep your hips high throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "hamstring"
+    ],
+    "secondaries": [
+      "calves",
+      "gluteal",
+      "lower-back"
+    ],
+    "weights": {
+      "hamstring": 1,
+      "calves": 0.4,
+      "gluteal": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

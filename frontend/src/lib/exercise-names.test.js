@@ -2,6 +2,7 @@ import { afterEach, describe, expect, test } from 'vitest'
 import { readFileSync } from 'node:fs'
 import { EXDB } from './exercises-data.js'
 import V13_IDS from './catalogue-v13-ids.json' with { type: 'json' }
+import FORK_RENAMED from '../../../catalogue/fork-renames.json' with { type: 'json' }
 import { checkName, stagedExercises } from '../../../scripts/de-name-rules.mjs'
 import {
   EXERCISE_NAME_LANGS, RTL_LANGS, _setLangState, derivePack, exerciseNameFor, exerciseNameSearchText
@@ -13,8 +14,11 @@ import {
 // whose names were curated and reviewed. Names for the v1.4 additions only have to be well formed.
 const packs = import.meta.glob('../exercise-names/*.js', { eager: true, import: 'default' })
 const EXIDX = new Map(EXDB.map(exercise => [exercise.id, exercise]))
+// This fork renamed some English titles (catalogue/fork-renames.json) and retired others (hidden,
+// or merged into another): their translations were written for the old English, so the rules that
+// compare the two leave them out.
 const LEGACY_IDS = new Set(V13_IDS)
-const legacy = EXDB.filter(exercise => LEGACY_IDS.has(exercise.id))
+const legacy = EXDB.filter(exercise => LEGACY_IDS.has(exercise.id) && !FORK_RENAMED[exercise.id] && !exercise.hx && !exercise.mi)
 const catalogueNames = lang => {
   const rows = JSON.parse(readFileSync(new URL(`../../../catalogue/i18n/${lang}.json`, import.meta.url), 'utf8'))
   return Object.fromEntries(Object.entries(rows).filter(([, row]) => row.name).map(([id, row]) => [id, row.name]))
@@ -212,11 +216,11 @@ test('every curated language still ships a name pack, and every pack is enabled'
 // \"Beinbeugen\". Real catalogue entries both ways, so the rule is tested exactly as the
 // translator will meet it.
 test('the movement rule fires in both directions', () => {
-  const extension = EXIDX.get('0585')   // lever leg extension
+  const extension = { ...EXIDX.get('0585'), n: 'lever leg extension' }   // the upstream title, which the rule reads
   expect(checkName(extension, 'Beinstrecken an der Hebelmaschine')).toEqual([])
   expect(checkName(extension, 'Beinbeugen an der Hebelmaschine'))
     .toContainEqual({ rule: 'movement', fix: 'Write \"Beinstrecken\" in \"Beinbeugen an der Hebelmaschine\": a leg extension straightens the knee, and \"Beinbeugen\" is the leg curl.' })
-  const curl = EXIDX.get('0586')        // lever lying leg curl
+  const curl = { ...EXIDX.get('0586'), n: 'lever lying leg curl' }    // the upstream title
   expect(checkName(curl, 'Liegendes Beinbeugen an der Hebelmaschine')).toEqual([])
   expect(checkName(curl, 'Liegendes Beinstrecken an der Hebelmaschine'))
     .toContainEqual({ rule: 'movement', fix: 'Write \"Beinbeugen\" in \"Liegendes Beinstrecken an der Hebelmaschine\": a leg curl bends the knee, and \"Beinstrecken\" is the leg extension.' })

@@ -11,6 +11,7 @@
     "glutes"
   ],
   "category": "strength",
+  "mergedInto": "3921",
   "description": "A one-arm landmine press from a half-kneeling position, easy on the shoulder and tough on the core.",
   "instructions": [
     "Kneel on one knee and hold the end of the landmine at your shoulder.",
@@ -19,6 +20,26 @@
     "Lower slowly to your shoulder.",
     "Complete your reps, then switch sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "femaleVariant": "10767",
   "textSource": "opengym"
 }

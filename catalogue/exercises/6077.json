@@ -11,6 +11,7 @@
     "triceps"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A circular movement of a bottle around your head. It warms up the shoulders and upper back.",
   "instructions": [
     "Stand tall holding a bottle at chest height with both hands.",

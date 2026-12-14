@@ -1,6 +1,6 @@
 {
   "id": "4923",
-  "name": "ring reverse fly",
+  "name": "ring rear delt fly",
   "bodyPart": "shoulders",
   "equipment": "suspension trainer",
   "target": "rear delts",
@@ -18,5 +18,19 @@
     "Return slowly to the start.",
     "Keep your elbows only slightly bent."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "trapezius",
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "trapezius": 0.5,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

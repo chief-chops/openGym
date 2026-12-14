@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A sit-up performed with a sideways angle. It emphasizes the obliques.",
   "instructions": [
     "Lie on your back with knees bent.",
@@ -18,5 +19,16 @@
     "Keep your feet planted.",
     "Alternate sides."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

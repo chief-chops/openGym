@@ -1,6 +1,6 @@
 {
   "id": "3684",
-  "name": "dumbbell external rotation",
+  "name": "dumbbell external shoulder rotation",
   "bodyPart": "shoulders",
   "equipment": "dumbbell",
   "target": "rear delts",
@@ -17,5 +17,17 @@
     "Lower slowly.",
     "Switch sides after the set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "rear-delts"
+    ],
+    "secondaries": [
+      "upper-back"
+    ],
+    "weights": {
+      "rear-delts": 1,
+      "upper-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

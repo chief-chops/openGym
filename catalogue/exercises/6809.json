@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A sit-up holding a dumbbell overhead with the legs resting on a bench. The extra reach makes the abs work harder.",
   "instructions": [
     "Lie on the floor with calves resting on a bench, knees bent.",
@@ -18,5 +19,16 @@
     "Reach toward your knees at the top.",
     "Lower back down slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

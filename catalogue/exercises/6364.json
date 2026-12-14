@@ -1,6 +1,6 @@
 {
   "id": "6364",
-  "name": "ez barbell seated wrist reverse curl",
+  "name": "ez-barbell seated wrist extension",
   "bodyPart": "lower arms",
   "equipment": "ez barbell",
   "target": "forearms",
@@ -17,5 +17,14 @@
     "Squeeze at the top.",
     "Lower slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "forearm"
+    ],
+    "secondaries": [],
+    "weights": {
+      "forearm": 1
+    }
+  },
   "textSource": "opengym"
 }

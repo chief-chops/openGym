@@ -1,6 +1,6 @@
 {
   "id": "1616",
-  "name": "lever reverse grip preacher curl",
+  "name": "machine pronated grip preacher biceps curl",
   "bodyPart": "upper arms",
   "equipment": "leverage machine",
   "machineKind": "biceps-curl",
@@ -24,8 +24,14 @@
       "biceps"
     ],
     "secondaries": [
-      "forearm"
-    ]
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.6,
+      "front-delts": 0.2
+    }
   },
   "textSource": "exercisedb"
 }

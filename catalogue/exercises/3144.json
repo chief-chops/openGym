@@ -9,6 +9,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A seated straight-back row using a resistance band. Builds the upper back and lats.",
   "instructions": [
     "Sit on the floor with your legs extended and loop the resistance band around your feet.",
@@ -18,6 +19,28 @@
     "Pause for a moment at the top, then slowly release the tension and return to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "rear-delts",
+      "biceps",
+      "trapezius",
+      "forearm",
+      "lower-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "rear-delts": 0.5,
+      "biceps": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lower-back": 0.2
+    }
+  },
   "femaleVariant": "3143",
   "textSource": "exercisedb"
 }

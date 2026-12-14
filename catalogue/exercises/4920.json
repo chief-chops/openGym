@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "calisthenics",
+  "mergedInto": "0017",
   "description": "A ring pull up where your feet on the floor help you up. It is a good step toward full pull ups.",
   "instructions": [
     "Hold the rings with a firm grip and stand with a bend in the knees.",
@@ -19,5 +20,27 @@
     "Lower with control.",
     "Keep your core tight."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "abs",
+      "rear-delts",
+      "trapezius",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "abs": 0.3,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

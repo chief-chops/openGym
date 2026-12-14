@@ -11,6 +11,7 @@
     "hamstrings"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A step up with an explosive jump at the top, which builds leg power and raises your heart rate.",
   "instructions": [
     "Stand facing a sturdy box or step.",
@@ -19,6 +20,22 @@
     "Land softly on the box and step back down.",
     "Switch legs and keep a steady rhythm."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "obliques",
+      "calves"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "obliques": 0.4,
+      "calves": 0.2
+    }
+  },
   "femaleVariant": "0515",
   "textSource": "opengym"
 }

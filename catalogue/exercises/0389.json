@@ -8,6 +8,7 @@
     "front delts"
   ],
   "category": "strength",
+  "mergedInto": "6221",
   "description": "Seated, you extend the arms from behind the head or over the bench to work the triceps. A solid isolation move for the back of the arm.",
   "instructions": [
     "Sit on a bench with your back straight and feet flat on the ground.",
@@ -16,5 +17,14 @@
     "Pause for a moment, then raise the dumbbell back up to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "triceps"
+    ],
+    "secondaries": [],
+    "weights": {
+      "triceps": 1
+    }
+  },
   "textSource": "exercisedb"
 }

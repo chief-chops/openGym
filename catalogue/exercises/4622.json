@@ -8,6 +8,7 @@
     "front delts"
   ],
   "category": "isometric",
+  "mergedInto": "0310",
   "description": "A plank with one arm lifting a dumbbell forward, challenging your core to stay still.",
   "instructions": [
     "Start in a forearm or high plank with a dumbbell in one hand.",
@@ -16,5 +17,23 @@
     "Lower it with control.",
     "Alternate arms for the set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs"
+    ],
+    "secondaries": [
+      "front-delts",
+      "gluteal",
+      "lower-back",
+      "obliques"
+    ],
+    "weights": {
+      "abs": 1,
+      "front-delts": 0.2,
+      "gluteal": 0.2,
+      "lower-back": 0.2,
+      "obliques": 0.2
+    }
+  },
   "textSource": "opengym"
 }

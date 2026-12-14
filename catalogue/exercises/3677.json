@@ -10,6 +10,7 @@
     "quadriceps"
   ],
   "category": "cardio",
+  "hidden": true,
   "description": "Jump rope while driving your knees high for a hard cardio effort.",
   "instructions": [
     "Hold the rope handles and swing the rope overhead.",
@@ -18,6 +19,22 @@
     "Stay on the balls of your feet.",
     "Keep your torso upright."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "femaleVariant": "8370",
   "textSource": "opengym"
 }

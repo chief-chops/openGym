@@ -9,6 +9,7 @@
     "forearms"
   ],
   "category": "strength",
+  "mergedInto": "0190",
   "description": "A seated biceps curl with a cable, working one arm at a time. It gives constant tension throughout the movement.",
   "instructions": [
     "Sit facing a low cable and hold the handle with one hand.",
@@ -17,5 +18,19 @@
     "Squeeze at the top.",
     "Lower slowly and switch arms after your set."
   ],
+  "muscleMap": {
+    "primaries": [
+      "biceps"
+    ],
+    "secondaries": [
+      "forearm",
+      "front-delts"
+    ],
+    "weights": {
+      "biceps": 1,
+      "forearm": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

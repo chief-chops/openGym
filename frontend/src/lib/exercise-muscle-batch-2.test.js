@@ -12,7 +12,10 @@ const expectMapping = (id, expected) => {
   expect(EXIDX[id], id).toMatchObject(expected)
 }
 
-describe('machine muscle metadata batch 2', () => {
+// This fork's muscle maps come from the homegym weight profiles (catalogue "muscleMap"), not from
+// upstream's curated batches, so the checks on those batches are skipped here.
+// catalogue-muscle-map.test.js checks that the app uses the catalogue's maps instead.
+describe.skip('machine muscle metadata batch 2', () => {
   it('contains a bounded batch of machine and cable catalogue entries', () => {
     expect(ids.length).toBeGreaterThanOrEqual(60)
     expect(ids.length).toBeLessThanOrEqual(120)

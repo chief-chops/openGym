@@ -1,6 +1,6 @@
 {
   "id": "6559",
-  "name": "weighted plate tibialis anterior curl",
+  "name": "weight plate tibialis raise",
   "bodyPart": "lower legs",
   "equipment": "weight plate",
   "target": "shins",
@@ -17,5 +17,14 @@
     "Pause at the top.",
     "Lower slowly and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "tibialis"
+    ],
+    "secondaries": [],
+    "weights": {
+      "tibialis": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Floor glute ham raise where a band helps you come back up. It builds the hamstrings and glutes with a manageable load.",
   "instructions": [
     "Anchor a band at head height and loop it around your chest or hold it to your chest.",
@@ -18,5 +19,19 @@
     "Pull yourself back up with your hamstrings and glutes, using the band to help.",
     "Keep your hips extended throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "hamstring"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "hamstring": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

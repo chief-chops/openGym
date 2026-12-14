@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A back extension on a 45 degree bench with arms crossed at the chest. It strengthens the lower back and glutes.",
   "instructions": [
     "Set the pad at hip height and hook your heels under the rollers.",
@@ -18,6 +19,20 @@
     "Raise yourself until your body forms a straight line.",
     "Squeeze your glutes at the top and lower slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal"
+    ],
+    "secondaries": [
+      "lower-back",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "lower-back": 0.8,
+      "hamstring": 0.4
+    }
+  },
   "femaleVariant": "0877",
   "textSource": "opengym"
 }

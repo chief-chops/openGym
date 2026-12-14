@@ -14,6 +14,7 @@
   "needs": [
     "pull-up bar"
   ],
+  "hidden": true,
   "description": "An inverted row on a high bar, which makes the pull more upright and easier. It builds the back and arms.",
   "instructions": [
     "Set a bar at about chest height and grab it overhand.",
@@ -23,5 +24,27 @@
     "Squeeze your shoulder blades together.",
     "Lower yourself slowly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

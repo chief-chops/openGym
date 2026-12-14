@@ -12,6 +12,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A burpee with a squat finish that raises your heart rate and works the whole body.",
   "instructions": [
     "Stand with feet shoulder-width apart.",
@@ -21,5 +22,31 @@
     "Jump your feet forward to your hands.",
     "Stand and finish with a bodyweight squat before the next rep."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

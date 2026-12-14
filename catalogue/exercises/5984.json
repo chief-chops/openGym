@@ -11,6 +11,7 @@
     "glutes"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A cone drill with a set number of steps forward and back to sharpen speed and quick direction changes.",
   "instructions": [
     "Set a cone line a few yards apart.",

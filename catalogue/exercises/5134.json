@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A seated arm movement like a ballet arm sweep. It loosens the shoulders and warms up the upper body.",
   "instructions": [
     "Sit tall with arms by your sides.",

@@ -12,6 +12,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "0342",
   "description": "A one-arm dumbbell press on a flat bench. Working one side at a time shows up any imbalance.",
   "instructions": [
     "Lie flat on a bench with a dumbbell in one hand and your feet flat on the ground.",
@@ -20,6 +21,22 @@
     "Pause for a moment at the top, then slowly lower the dumbbell back to the starting position.",
     "Repeat for the desired number of repetitions, then switch to the other arm."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "femaleVariant": "2680",
   "textSource": "exercisedb"
 }

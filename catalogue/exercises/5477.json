@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "Hanging-style leg raise performed supported on parallel bars, taking the legs high to challenge the lower abs.",
   "instructions": [
     "Support yourself on parallel bars with straight arms and shoulders pushed down.",
@@ -18,5 +19,16 @@
     "Lower them slowly without swinging.",
     "Repeat for the target reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

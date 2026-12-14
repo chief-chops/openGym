@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A V-shaped crunch on a bosu ball with added weight, which challenges the abs and balance together.",
   "instructions": [
     "Sit on a bosu ball and lean back slightly, holding a weight in front of you.",
@@ -18,5 +19,16 @@
     "Lower back with control, keeping your spine long.",
     "Stay stable on the ball throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

@@ -1,6 +1,6 @@
 {
   "id": "0037",
-  "name": "barbell decline wide-grip pullover",
+  "name": "barbell decline wide grip pullover",
   "bodyPart": "back",
   "equipment": "barbell",
   "target": "lats",
@@ -17,5 +17,23 @@
     "Pause for a moment, then raise the barbell back to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "lats"
+    ],
+    "secondaries": [
+      "abs",
+      "triceps",
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "lats": 1,
+      "abs": 0.4,
+      "triceps": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "exercisedb"
 }

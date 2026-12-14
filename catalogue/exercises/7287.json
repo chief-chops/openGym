@@ -1,6 +1,6 @@
 {
   "id": "7287",
-  "name": "trap bar overhead press",
+  "name": "trap bar shoulder press",
   "bodyPart": "shoulders",
   "equipment": "trap bar",
   "target": "front delts",
@@ -20,5 +20,25 @@
     "Pause, then lower to your shoulders.",
     "Keep your ribs down and avoid leaning back."
   ],
+  "muscleMap": {
+    "primaries": [
+      "front-delts"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "side-delts",
+      "trapezius",
+      "serratus"
+    ],
+    "weights": {
+      "front-delts": 1,
+      "triceps": 0.7,
+      "abs": 0.4,
+      "side-delts": 0.4,
+      "trapezius": 0.4,
+      "serratus": 0.2
+    }
+  },
   "textSource": "opengym"
 }

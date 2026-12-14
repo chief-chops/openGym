@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A push-up with extra load and assistance so you can adjust difficulty while keeping good form.",
   "instructions": [
     "Get into a plank with hands under your shoulders and load placed on your upper back.",
@@ -18,5 +19,23 @@
     "Press back up until your elbows are straight.",
     "Use the assistance as needed to keep every rep clean."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

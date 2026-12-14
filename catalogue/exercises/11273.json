@@ -12,6 +12,7 @@
   "needs": [
     "bench"
   ],
+  "mergedInto": "0185",
   "description": "A lying cable fly that stretches and squeezes the chest. The cables keep tension on at the top.",
   "instructions": [
     "Lie on a bench between two low pulleys and hold a handle in each hand over your chest.",
@@ -20,5 +21,17 @@
     "Stop at a comfortable stretch.",
     "Bring the handles back together over your chest."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

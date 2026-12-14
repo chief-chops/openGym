@@ -1,6 +1,6 @@
 {
   "id": "1376",
-  "name": "cable standing one leg calf raise",
+  "name": "cable single leg calf raise",
   "bodyPart": "lower legs",
   "equipment": "cable",
   "target": "calves",
@@ -22,7 +22,10 @@
     "primaries": [
       "calves"
     ],
-    "secondaries": []
+    "secondaries": [],
+    "weights": {
+      "calves": 1
+    }
   },
   "textSource": "exercisedb"
 }

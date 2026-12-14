@@ -9,6 +9,7 @@
     "triceps"
   ],
   "category": "strength",
+  "mergedInto": "0171",
   "description": "An incline cable fly performed on a stability ball. Trains the chest and core stability.",
   "instructions": [
     "Set up a stability ball at an incline angle.",
@@ -21,5 +22,17 @@
     "Pause for a moment, then slowly return to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "exercisedb"
 }

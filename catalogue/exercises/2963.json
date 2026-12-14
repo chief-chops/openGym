@@ -8,6 +8,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A straight leg raise on a captain's chair, lifting your legs in front of you. Works the abs and hip flexors.",
   "instructions": [
     "Sit on the captain's chair with your back against the backrest and your forearms resting on the arm pads.",
@@ -17,6 +18,17 @@
     "Pause for a moment at the top, then slowly lower your legs back down to the starting position.",
     "Repeat for the desired number of repetitions."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "femaleVariant": "4614",
   "textSource": "exercisedb"
 }

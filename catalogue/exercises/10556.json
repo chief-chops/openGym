@@ -10,6 +10,7 @@
     "trapezius"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "Seated, you turn your head from side to side. It restores easy neck rotation.",
   "instructions": [
     "Sit tall on a chair with your shoulders relaxed.",
@@ -18,5 +19,19 @@
     "Turn to the other side.",
     "Repeat for several slow reps."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

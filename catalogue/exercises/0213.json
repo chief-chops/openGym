@@ -10,6 +10,7 @@
     "rear delts"
   ],
   "category": "strength",
+  "mergedInto": "11257",
   "description": "A seated cable row from a high position using a v-bar. You pull toward the torso to work the lats and the middle back.",
   "instructions": [
     "Sit on the cable machine with your feet flat on the floor and your knees slightly bent.",
@@ -25,10 +26,21 @@
       "upper-back"
     ],
     "secondaries": [
-      "biceps",
       "rear-delts",
-      "forearm"
-    ]
+      "biceps",
+      "trapezius",
+      "forearm",
+      "lower-back"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "rear-delts": 0.5,
+      "biceps": 0.4,
+      "trapezius": 0.4,
+      "forearm": 0.2,
+      "lower-back": 0.2
+    }
   },
   "femaleVariant": "3063",
   "textSource": "exercisedb"

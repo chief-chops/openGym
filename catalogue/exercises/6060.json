@@ -10,6 +10,7 @@
     "core"
   ],
   "category": "strength",
+  "mergedInto": "0375",
   "description": "A lying pullover with a bottle held in both hands. It stretches and works the lats and chest.",
   "instructions": [
     "Lie on your back, knees bent, holding a bottle with both hands over your chest.",
@@ -18,5 +19,23 @@
     "Stop when you feel a stretch in your sides.",
     "Pull it back over your chest."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "lats"
+    ],
+    "secondaries": [
+      "abs",
+      "triceps",
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "lats": 1,
+      "abs": 0.4,
+      "triceps": 0.4,
+      "front-delts": 0.2
+    }
+  },
   "textSource": "opengym"
 }

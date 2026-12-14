@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A small push-up movement with one arm that moves only the shoulder blades. It builds control of the serratus anterior.",
   "instructions": [
     "Start in a plank with one hand on the floor, the other behind your back or on your hip.",
@@ -19,5 +20,23 @@
     "Push the floor away to round your upper back slightly.",
     "Finish the reps, then switch arms."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A jumping lunge where you switch your legs in the air with hands on hips. It builds explosive leg power.",
   "instructions": [
     "Stand tall with hands on your hips.",
@@ -19,5 +20,21 @@
     "Land softly in a lunge on the other leg.",
     "Keep your chest up and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

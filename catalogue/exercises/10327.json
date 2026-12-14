@@ -10,6 +10,7 @@
     "lower back"
   ],
   "category": "strength",
+  "mergedInto": "0687",
   "description": "A seated Russian twist with a kettlebell, taking the weight side to side to work the obliques and abs.",
   "instructions": [
     "Sit on the floor with knees bent and lean back slightly.",
@@ -18,5 +19,19 @@
     "Rotate to the other side in a smooth motion.",
     "Keep your chest lifted and feet raised for more challenge."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "textSource": "opengym"
 }

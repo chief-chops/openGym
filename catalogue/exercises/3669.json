@@ -10,6 +10,7 @@
     "forearms"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "A standing movement that rotates the torso and draws one arm back like pulling a bow. It mobilises the upper back and shoulders.",
   "instructions": [
     "Stand with your feet shoulder-width apart and your knees slightly bent.",

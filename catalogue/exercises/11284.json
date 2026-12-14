@@ -10,6 +10,7 @@
     "upper chest"
   ],
   "category": "strength",
+  "mergedInto": "5098",
   "description": "A lying chest fly with a kettlebell, alternating arms. It trains the chest and challenges your control.",
   "instructions": [
     "Lie on your back holding a kettlebell over your chest in one hand.",
@@ -18,5 +19,17 @@
     "Bring it back over your chest.",
     "Switch hands and alternate."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "front-delts"
+    ],
+    "weights": {
+      "chest": 1,
+      "front-delts": 0.3
+    }
+  },
   "textSource": "opengym"
 }

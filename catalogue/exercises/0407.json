@@ -8,6 +8,7 @@
     "abdominals"
   ],
   "category": "strength",
+  "mergedInto": "4810",
   "description": "Standing with a dumbbell in one hand, you bend sideways and return. It works the side abs, the obliques.",
   "instructions": [
     "Stand up straight with your feet shoulder-width apart and hold a dumbbell in one hand, letting it hang down by your side.",
@@ -15,6 +16,20 @@
     "Pause for a moment, then slowly return to the starting position.",
     "Repeat for the desired number of repetitions, then switch sides and repeat."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "obliques"
+    ],
+    "secondaries": [
+      "lower-back"
+    ],
+    "weights": {
+      "abs": 1,
+      "obliques": 1,
+      "lower-back": 0.4
+    }
+  },
   "femaleVariant": "2597",
   "textSource": "exercisedb"
 }

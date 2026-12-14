@@ -1,6 +1,6 @@
 {
   "id": "1028",
-  "name": "assisted standing triceps dip",
+  "name": "assisted standing dip",
   "bodyPart": "upper arms",
   "equipment": "assisted",
   "machineKind": "assisted-pullup",
@@ -18,5 +18,23 @@
     "Press back up until your arms are straight.",
     "Avoid shrugging your shoulders and move smoothly."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest",
+      "triceps"
+    ],
+    "secondaries": [
+      "front-delts",
+      "abs",
+      "upper-back"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 1,
+      "front-delts": 0.5,
+      "abs": 0.3,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }

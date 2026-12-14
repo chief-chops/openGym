@@ -9,6 +9,7 @@
     "hip flexors"
   ],
   "category": "calisthenics",
+  "hidden": true,
   "description": "A leg raise with slightly bent knees, a gentler version for the lower abs.",
   "instructions": [
     "Lie on your back with your hands under your hips.",
@@ -17,5 +18,16 @@
     "Lower slowly without letting your back arch.",
     "Keep your core tight throughout."
   ],
+  "muscleMap": {
+    "primaries": [
+      "abs",
+      "hip-flexors"
+    ],
+    "secondaries": [],
+    "weights": {
+      "abs": 1,
+      "hip-flexors": 1
+    }
+  },
   "textSource": "opengym"
 }

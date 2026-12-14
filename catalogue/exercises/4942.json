@@ -9,6 +9,7 @@
     "core"
   ],
   "category": "mobility",
+  "hidden": true,
   "description": "An arm swing from a stationary stance. It warms up the shoulders and upper back.",
   "instructions": [
     "Stand with feet shoulder width apart and arms at your sides.",

@@ -11,6 +11,7 @@
     "core"
   ],
   "category": "calisthenics",
+  "mergedInto": "3654",
   "description": "A bodyweight row hanging under a barbell set in a rack, using a close underhand grip to target the lats and biceps.",
   "instructions": [
     "Set a barbell in a rack at about waist height.",
@@ -19,5 +20,27 @@
     "Pull your chest to the bar.",
     "Lower yourself under control."
   ],
+  "muscleMap": {
+    "primaries": [
+      "lats",
+      "upper-back"
+    ],
+    "secondaries": [
+      "biceps",
+      "rear-delts",
+      "trapezius",
+      "abs",
+      "forearm"
+    ],
+    "weights": {
+      "lats": 1,
+      "upper-back": 1,
+      "biceps": 0.5,
+      "rear-delts": 0.3,
+      "trapezius": 0.3,
+      "abs": 0.2,
+      "forearm": 0.2
+    }
+  },
   "textSource": "opengym"
 }

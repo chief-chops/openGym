@@ -11,6 +11,7 @@
     "adductors"
   ],
   "category": "plyometrics",
+  "hidden": true,
   "description": "A side-to-side jump over a low hurdle. It builds explosive power and quick landings.",
   "instructions": [
     "Stand beside a low hurdle with feet together.",
@@ -19,5 +20,21 @@
     "Jump straight back over the other way.",
     "Keep your ground contact quick and controlled."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "calves",
+      "hamstring"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "calves": 0.6,
+      "hamstring": 0.4
+    }
+  },
   "textSource": "opengym"
 }

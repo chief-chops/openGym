@@ -11,6 +11,7 @@
     "calves"
   ],
   "category": "strength",
+  "mergedInto": "0770",
   "description": "A full-depth back squat on the smith machine, where the fixed bar path gives extra stability. It trains the glutes, quads and thighs.",
   "instructions": [
     "Set up the smith machine with the barbell at shoulder height.",
@@ -25,14 +26,29 @@
   ],
   "muscleMap": {
     "primaries": [
-      "quadriceps",
       "gluteal",
-      "adductors"
+      "quadriceps"
     ],
     "secondaries": [
+      "adductors",
       "hamstring",
-      "calves"
-    ]
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
   },
   "femaleVariant": "11305",
   "textSource": "exercisedb"

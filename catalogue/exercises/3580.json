@@ -1,6 +1,6 @@
 {
   "id": "3580",
-  "name": "kettlebell deep push up",
+  "name": "kettlebell deep push-up",
   "bodyPart": "chest",
   "equipment": "kettlebell",
   "target": "pectorals",
@@ -18,5 +18,23 @@
     "Press back up to straight arms.",
     "Keep your body in a straight line."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "abs",
+      "front-delts",
+      "gluteal"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "abs": 0.4,
+      "front-delts": 0.4,
+      "gluteal": 0.1
+    }
+  },
   "textSource": "opengym"
 }

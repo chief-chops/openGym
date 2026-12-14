@@ -10,6 +10,7 @@
     "front delts"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "Press two dumbbells held together, one arm at a time, while seated upright. It trains the chest with a strong inner squeeze.",
   "instructions": [
     "Sit upright with a dumbbell in each hand, pressed together in front of your chest.",
@@ -18,5 +19,21 @@
     "Bring it back and press with the other arm.",
     "Keep squeezing the weights together."
   ],
+  "muscleMap": {
+    "primaries": [
+      "chest"
+    ],
+    "secondaries": [
+      "triceps",
+      "front-delts",
+      "abs"
+    ],
+    "weights": {
+      "chest": 1,
+      "triceps": 0.6,
+      "front-delts": 0.4,
+      "abs": 0.2
+    }
+  },
   "textSource": "opengym"
 }

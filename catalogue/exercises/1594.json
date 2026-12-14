@@ -12,6 +12,7 @@
     "hamstrings"
   ],
   "category": "strength",
+  "hidden": true,
   "description": "A front-loaded squat on the smith machine with your arms stretched straight in front. It strongly challenges the quads and upper back posture.",
   "instructions": [
     "Set the bar at upper chest height and rest it on your front shoulders.",
@@ -20,5 +21,31 @@
     "Squat down with your chest up and your torso upright.",
     "Drive through your heels to stand and rerack when finished."
   ],
+  "muscleMap": {
+    "primaries": [
+      "gluteal",
+      "quadriceps"
+    ],
+    "secondaries": [
+      "adductors",
+      "hamstring",
+      "lower-back",
+      "abs",
+      "calves",
+      "obliques",
+      "upper-back"
+    ],
+    "weights": {
+      "gluteal": 1,
+      "quadriceps": 1,
+      "adductors": 0.8,
+      "hamstring": 0.4,
+      "lower-back": 0.4,
+      "abs": 0.3,
+      "calves": 0.2,
+      "obliques": 0.2,
+      "upper-back": 0.2
+    }
+  },
   "textSource": "opengym"
 }
