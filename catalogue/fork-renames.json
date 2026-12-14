@@ -1149,11 +1149,15 @@
  },
  "1281": {
   "was": "dumbbell incline one arm press",
-  "now": "dumbbell decline single arm bench press"
+  "now": "dumbbell incline single arm bench press"
  },
  "1285": {
   "was": "dumbbell one arm bench fly",
   "now": "dumbbell single arm bench fly"
+ },
+ "1287": {
+  "was": "dumbbell one arm decline chest press",
+  "now": "dumbbell decline single arm bench press"
  },
  "1289": {
   "was": "dumbbell one arm incline chest press",

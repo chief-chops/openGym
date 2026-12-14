@@ -1,6 +1,6 @@
 {
   "id": "1281",
-  "name": "dumbbell decline single arm bench press",
+  "name": "dumbbell incline single arm bench press",
   "bodyPart": "chest",
   "equipment": "dumbbell",
   "target": "pectorals",
@@ -23,14 +23,14 @@
     ],
     "secondaries": [
       "triceps",
-      "abs",
-      "front-delts"
+      "front-delts",
+      "abs"
     ],
     "weights": {
       "chest": 1,
       "triceps": 0.6,
-      "abs": 0.2,
-      "front-delts": 0.2
+      "front-delts": 0.5,
+      "abs": 0.2
     }
   },
   "textSource": "exercisedb"

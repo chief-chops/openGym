@@ -1,6 +1,6 @@
 {
   "id": "1287",
-  "name": "dumbbell one arm decline chest press",
+  "name": "dumbbell decline single arm bench press",
   "bodyPart": "chest",
   "equipment": "dumbbell",
   "target": "pectorals",
@@ -9,7 +9,6 @@
     "front delts"
   ],
   "category": "strength",
-  "mergedInto": "1281",
   "description": "Press a single dumbbell up from a decline bench. It focuses on the lower chest and lets you train each side separately.",
   "instructions": [
     "Lie on a decline bench with a dumbbell in one hand, resting on your chest.",
